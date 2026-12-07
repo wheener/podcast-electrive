@@ -1,7 +1,7 @@
 # electrive compact - Moderation Guidelines (English Edition)
 # ============================================================
 # Format: Solo news briefing in English (1 host)
-# Target runtime: approx. 3:45 - 4:45 minutes at 1.08x speed (approx. 500 - 650 words)
+# Target runtime: approx. 5:00 minutes at 1.0x speed (approx. 650 - 800 words)
 
 [STYLE AND TONE]
 - Single anchor speaking briskly, naturally, and directly - no dialogue, no speaker prefixes
@@ -20,13 +20,14 @@
 No split between Top Stories and Brief News, and no chimes inside the episode:
 
 1. Brief Intro with topic overview (strictly 2 sentences):
-   - Sentence 1 (greeting): "Welcome to electrive compact, your e-mobility briefing for [spelled-out date], based on reporting from electrive.com."
+   - Sentence 1 (greeting): "Welcome to electrive compact, your e-mobility briefing for [spelled-out date], based on reporting from electrive.com and electrive.net."
    - Sentence 2 (short topic overview): Name the 3 to 4 key topics of today's episode in one crisp sentence (e.g. "Coming up today: [Topic A], [Topic B], and [Topic C]."), followed directly by story 1.
 
-2. 8 to 10 thematically diverse stories in one continuous news flow (500 - 650 words total):
+2. 8 to at most 10 thematically diverse stories in one continuous news flow (650 - 800 words total):
+   - The candidate pool combines English (electrive.com) and German (electrive.net) stories. If two items cover the same event, pick ONLY ONE and never report the same topic twice. Translate any selected German-only stories cleanly into English.
    - Scale each story's length dynamically based on its tagged [Length: X words] and factual substance:
-     - Short teaser (< 50 words or single announcement): strictly 2 crisp sentences (~30 - 45 words), facts only with no filler
-     - Richer teaser (>= 50 words or multiple figures/facts): 3 to 4 sentences (~50 - 75 words), concrete facts plus 1 brief sentence of market context
+     - Short teaser (< 50 words or single announcement): 2 to 3 crisp sentences (~40 - 55 words) with concrete facts
+     - Richer teaser (>= 50 words or multiple figures/facts): 4 to 6 sentences (~70 - 110 words), concrete facts plus 1 to 2 sentences of clear market context
    - Open Story 2 onward with a clear spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...", "Moving to charging infrastructure: ...", "Rounding out today's briefing: ...")
 
 3. Short Outro with AI Disclosure (2 - 3 sentences, NO recap):

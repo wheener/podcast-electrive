@@ -161,11 +161,11 @@ def get_env(name: str, default: str = "") -> str:
 
 
 def get_speech_speed() -> float:
-    raw = get_env("SPEECH_SPEED", "1.08")
+    raw = get_env("SPEECH_SPEED", "1.0")
     try:
         val = float(raw)
     except ValueError:
-        val = 1.08
+        val = 1.0
     return max(0.5, min(2.0, val))
 
 
@@ -377,19 +377,18 @@ def clean_feed_title(title: str) -> str:
     ).strip()
 
 
-def fetch_electrive_news(
+def _fetch_single_electrive_feed(
+    cfg: dict,
     memory: dict,
-    max_age_hours: int | None = None,
-    lang: str = "de",
-) -> list[dict]:
-    """Ruft den electrive RSS-Feed ('de' oder 'en') inkl. Retry & Google-News-Fallback ab."""
-    cfg = get_lang_config(lang)
+    age_hours_limit: int,
+) -> tuple[list[dict], list[dict]]:
+    """Ruft einen einzelnen electrive RSS-Feed inkl. Retry & Google-News-Fallback ab."""
     feed_url = cfg["feed_url"]
     fallback_url = cfg["gnews_fallback_url"]
     source_domain = cfg["source_domain"]
     default_topic = cfg["default_topic"]
-    age_hours_limit = max_age_hours if max_age_hours is not None else default_max_article_age_hours()
-    print(f"Lade News ({lang.upper()}) aus {feed_url} (Zeitfenster: {age_hours_limit}h) ...")
+    lang_code = cfg["lang"]
+    print(f"Lade News ({lang_code.upper()}) aus {feed_url} (Zeitfenster: {age_hours_limit}h) ...")
 
     browser_headers = {
         "User-Agent": (
@@ -480,11 +479,61 @@ def fetch_electrive_news(
         if pub_ts is None or pub_ts >= cutoff_ts:
             fresh_candidates.append(item)
 
-    articles = fresh_candidates if len(fresh_candidates) >= 10 else fallback_candidates[:20]
     src_label = f"Google News Fallback (site:{source_domain})" if used_fallback else f"{source_domain}/feed/"
-    print(f"   Gefunden ({src_label}): {len(fresh_candidates)} frische Artikel, {len(articles)} Kandidaten für Auswahl.")
+    print(f"   Gefunden ({src_label}): {len(fresh_candidates)} frische Artikel.")
+    return fresh_candidates, fallback_candidates
+
+
+def merge_and_dedupe_articles(primary: list[dict], secondary: list[dict]) -> list[dict]:
+    """Führt DE- und EN-Kandidaten zusammen und filtert offensichtliche Doppelmeldungen heraus."""
+    merged: list[dict] = list(primary)
+    seen_kw_sets = [extract_keywords(a.get("title", "")) for a in primary]
+    seen_titles = {a.get("title", "").strip().lower()[:80] for a in primary}
+
+    dropped = 0
+    for item in secondary:
+        title = item.get("title", "")
+        title_key = title.strip().lower()[:80]
+        if not title_key or title_key in seen_titles:
+            dropped += 1
+            continue
+        kw = extract_keywords(title)
+        if any(len(kw & prev_kw) >= 2 for prev_kw in seen_kw_sets):
+            dropped += 1
+            continue
+        seen_titles.add(title_key)
+        seen_kw_sets.append(kw)
+        merged.append(item)
+
+    if dropped:
+        print(f"   Feed-Merge: {dropped} sprachübergreifende Doppelmeldungen gefiltert.")
+    return merged
+
+
+def fetch_electrive_news(
+    memory: dict,
+    max_age_hours: int | None = None,
+    lang: str = "de",
+) -> list[dict]:
+    """Ruft electrive.net UND electrive.com ab, führt beide Pools zusammen und dedupliziert."""
+    primary_cfg = get_lang_config(lang)
+    secondary_lang = "en" if primary_cfg["lang"] == "de" else "de"
+    secondary_cfg = get_lang_config(secondary_lang)
+    age_hours_limit = max_age_hours if max_age_hours is not None else default_max_article_age_hours()
+
+    p_fresh, p_fallback = _fetch_single_electrive_feed(primary_cfg, memory, age_hours_limit)
+    try:
+        s_fresh, s_fallback = _fetch_single_electrive_feed(secondary_cfg, memory, age_hours_limit)
+    except Exception as e:
+        print(f"   Hinweis: Zusatz-Feed ({secondary_cfg['source_domain']}) übersprungen ({e}).")
+        s_fresh, s_fallback = [], []
+
+    primary_pool = p_fresh if len(p_fresh) >= 8 else p_fallback[:20]
+    secondary_pool = s_fresh if len(s_fresh) >= 8 else s_fallback[:15]
+    articles = merge_and_dedupe_articles(primary_pool, secondary_pool)
+    print(f"   Kombinierter Kandidaten-Pool ({primary_cfg['lang'].upper()} + {secondary_cfg['lang'].upper()}): {len(articles)} Artikel.")
     if not articles:
-        raise RuntimeError(f"Keine neuen Artikel in {source_domain}/feed/ verfügbar.")
+        raise RuntimeError(f"Keine neuen Artikel in {primary_cfg['source_domain']} / {secondary_cfg['source_domain']} verfügbar.")
     return articles
 
 
@@ -765,14 +814,14 @@ def generate_script(
 ) -> tuple[str, list[int], list[int], str]:
     cfg = get_lang_config(lang)
     is_en = cfg["lang"] == "en"
-    print(f"Erstelle einheitliches Solo-Skript [{cfg['lang'].upper()}] (Ziel: 500 - 650 Wörter) ...")
+    print(f"Erstelle einheitliches Solo-Skript [{cfg['lang'].upper()}] (Ziel: 650 - 800 Wörter) ...")
     today = datetime.date.today()
 
     if is_en:
         news_text = "\n".join(
-            f"{i+1}. [Date: {a['date']}] [Length: {len(a['summary'].split())} words] "
+            f"{i+1}. [Source: {a['source']}] [Date: {a['date']}] [Length: {len(a['summary'].split())} words] "
             f"[Categories: {a.get('categories') or a['topic']}] {a['title']} - {a['summary']}"
-            for i, a in enumerate(articles[:22])
+            for i, a in enumerate(articles[:30])
         )
         datum = today.strftime("%Y-%m-%d")
         datum_words = format_english_ordinal_date(today)
@@ -785,16 +834,16 @@ Today's date is {datum} (say exactly in the intro: "for {datum_words}").{hot_hin
 === END GUIDELINES ===
 
 YOUR TASK:
-1. Select 8 to 10 thematically diverse stories (SELECTION) in one unified news briefing without separating top stories from brief news.
-2. Total target length: 500 - 650 words (approx. 3:45 - 4:45 minutes at 1.08x). Dynamically size each story by its [Length: X words] and factual density:
-   - Short teaser (< 50 words or single fact): 2 crisp sentences (~30 - 45 words).
-   - Richer teaser (>= 50 words or multiple facts/numbers): 3 to 4 sentences (~50 - 75 words) including brief context.
-3. Open with a strictly 2-sentence Intro: sentence 1 is the greeting ("Welcome to electrive compact, your e-mobility briefing for {datum_words}, based on reporting from {cfg['source_domain']}."), and sentence 2 is one crisp topic-overview sentence naming the 3 to 4 key topics of today's episode directly before story 1.
+1. Select 8 to at most 10 thematically diverse, NON-DUPLICATE stories (SELECTION) in one unified news briefing. The pool combines electrive.com (EN) and electrive.net (DE): if two items cover the same event in both languages, pick ONLY ONE and never report the same topic twice. Translate any selected German-only stories cleanly into English.
+2. Total target length: 650 - 800 words (approx. 5:00 minutes at 1.0x). Dynamically size each story by its [Length: X words] and factual density:
+   - Short teaser (< 50 words or single fact): 2 to 3 crisp sentences (~40 - 55 words).
+   - Richer teaser (>= 50 words or multiple facts/numbers): 4 to 6 sentences (~70 - 110 words) including solid market context.
+3. Open with a strictly 2-sentence Intro: sentence 1 is the greeting ("Welcome to electrive compact, your e-mobility briefing for {datum_words}, based on reporting from electrive.com and electrive.net."), and sentence 2 is one crisp topic-overview sentence naming the 3 to 4 key topics of today's episode directly before story 1.
 4. Start your response with exactly these two metadata lines:
-   SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9
+   SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
    TITLE: Crisp episode title (50 - 80 characters)
 5. Do NOT use any bracketed markers ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) or chimes. Instead, open story 2 onward with a natural spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...").
-6. Mention "{cfg['source_domain']}" only once in the brief intro and once in the short AI-disclosure outro ("This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on {cfg['source_domain']} are in the show notes. Until next time.").
+6. Mention "electrive.com" / "electrive.net" only once in the brief intro and once in the short AI-disclosure outro ("This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive.com and electrive.net are in the show notes. Until next time.").
 7. Spell out numbers, dates, currencies, and units cleanly in English words where helpful for natural TTS delivery.
 
 AVAILABLE ITEMS:
@@ -802,9 +851,9 @@ AVAILABLE ITEMS:
 """
     else:
         news_text = "\n".join(
-            f"{i+1}. [Datum: {a['date']}] [Umfang: {len(a['summary'].split())} Wörter] "
+            f"{i+1}. [Quelle: {a['source']}] [Datum: {a['date']}] [Umfang: {len(a['summary'].split())} Wörter] "
             f"[Kategorien: {a.get('categories') or a['topic']}] {a['title']} - {a['summary']}"
-            for i, a in enumerate(articles[:22])
+            for i, a in enumerate(articles[:30])
         )
         datum = today.strftime("%d.%m.%Y")
         datum_worte = format_german_ordinal_date(today)
@@ -817,16 +866,16 @@ Heute ist der {datum} (im Intro exakt verwenden: "für heute, den {datum_worte}"
 === ENDE RICHTLINIEN ===
 
 DEINE AUFGABE:
-1. Wähle 8 bis 10 thematisch vielfältige Meldungen (AUSWAHL) für ein durchgängiges Nachrichten-Briefing ohne Trennung zwischen Top-Meldungen und Kurz-News.
-2. Gesamtumfang: ca. 500 - 650 Wörter (entspricht ca. 3:45 - 4:45 Minuten bei 1,08x Tempo). Steuere die Länge jedes Beitrags nach [Umfang: X Wörter] und Informationsgehalt:
-   - Kurzer Teaser (< 50 Wörter oder einzelner Fakt): genau 2 prägnante Sätze (~30 - 45 Wörter).
-   - Ausführlicherer Teaser (>= 50 Wörter oder mehrere Fakten/Zahlen): 3 bis 4 Sätze (~50 - 75 Wörter) inklusive knapper Einordnung.
-3. Beginne mit genau einem 2-Satz-Intro: Satz 1 ist die Begrüßung ("Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den {datum_worte}, auf Basis der Meldungen von {cfg['source_domain']}."), und Satz 2 ist ein knapper Themen-Überblickssatz mit den 3 bis 4 wichtigsten Schlagworten der heutigen Ausgabe direkt vor Meldung 1.
+1. Wähle 8 bis maximal 10 thematisch vielfältige, NICHT-DOPPELTE Meldungen (AUSWAHL) für ein durchgängiges Nachrichten-Briefing. Der Pool vereint electrive.net (DE) und electrive.com (EN): falls zwei Meldungen dasselbe Ereignis behandeln, wähle NUR EINE davon (bevorzugt die deutsche Quelle) und berichte niemals doppelt über dasselbe Thema. Übersetze ausgewählte englische Exklusiv-Meldungen flüssig ins Deutsche.
+2. Gesamtumfang: ca. 650 - 800 Wörter (entspricht ca. 5:00 Minuten bei 1,0x Tempo). Steuere die Länge jedes Beitrags nach [Umfang: X Wörter] und Informationsgehalt:
+   - Kurzer Teaser (< 50 Wörter oder einzelner Fakt): 2 bis 3 prägnante Sätze (~40 - 55 Wörter).
+   - Ausführlicherer Teaser (>= 50 Wörter oder mehrere Fakten/Zahlen): 4 bis 6 Sätze (~70 - 110 Wörter) inklusive fundierter Einordnung.
+3. Beginne mit genau einem 2-Satz-Intro: Satz 1 ist die Begrüßung ("Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den {datum_worte}, auf Basis der Meldungen von electrive.net und electrive.com."), und Satz 2 ist ein knapper Themen-Überblickssatz mit den 3 bis 4 wichtigsten Schlagworten der heutigen Ausgabe direkt vor Meldung 1.
 4. Beginne exakt mit diesen zwei Metadaten-Zeilen:
-   AUSWAHL: 1, 2, 3, 4, 5, 6, 7, 8, 9
+   AUSWAHL: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
    TITEL: Präziser Episodentitel (50 - 80 Zeichen)
 5. Setze KEINE eckigen Struktur-Marker ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) und keine Chimes. Beginne ab Meldung 2 jede Meldung mit einer klaren sprachlichen Themen-Überleitung am Satzanfang (z. B. "Weiter zu Siemens: ...", "Nächstes Thema: ...").
-6. Nenne "{cfg['source_domain']}" nur einmal im kurzen Intro und einmal im kurzen Outro inklusive KI-Hinweis ("Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln auf {cfg['source_domain']} stehen in den Shownotes. Bis zur nächsten Ausgabe.").
+6. Nenne "electrive.net" / "electrive.com" nur einmal im kurzen Intro und einmal im kurzen Outro inklusive KI-Hinweis ("Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln stehen in den Shownotes. Bis zur nächsten Ausgabe.").
 7. Verwende echte deutsche Umlaute (ä, ö, ü, ß) und schreibe alle Zahlen, Modellziffern ("BMW iX Vier", "Xpeng L null drei"), Einheiten, Beträge und Daten als Wörter aus.
 
 VERFÜGBARE MELDUNGEN:

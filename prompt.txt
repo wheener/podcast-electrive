@@ -1,7 +1,7 @@
 # electrive kompakt - Moderations-Richtlinien
 # ==========================================
 # Format: Solo-Nachrichten-Podcast auf Deutsch (1 Sprecher)
-# Zielzeit: ca. 3:45 - 4:45 Minuten (ca. 500 - 650 Wörter reiner Sprechtext bei 1,08x)
+# Zielzeit: ca. 5:00 Minuten (ca. 650 - 800 Wörter reiner Sprechtext bei 1,0x Tempo)
 
 [STIL UND TONALITÄT]
 - Ein einzelner Moderator spricht flüssig, zügig und direkt - kein Dialog, keine Sprechernamen vor den Absätzen
@@ -20,13 +20,14 @@
 Keine Trennung mehr zwischen Hauptmeldungen und Kurz-News, und keine Chimes innerhalb der Folge:
 
 1. Kurzes Intro mit Themen-Überblick (genau 2 Sätze):
-   - Satz 1 (Begrüßung): "Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den [ausgeschriebenes Datum], auf Basis der Meldungen von electrive.net."
+   - Satz 1 (Begrüßung): "Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den [ausgeschriebenes Datum], auf Basis der Meldungen von electrive.net und electrive.com."
    - Satz 2 (kurze Themen-Übersicht): Nenne in genau einem knappen Satz die 3 bis 4 wichtigsten Schlagworte der heutigen Ausgabe (z. B. "Heute im Überblick: [Thema A], [Thema B] und [Thema C]." oder "Heute geht es unter anderem um [Thema A], [Thema B] und [Thema C]."), direkt gefolgt von der ersten Meldung.
 
-2. 8 bis 10 thematisch unterschiedliche Meldungen als durchgängiger Nachrichtenblock (ca. 500 - 650 Wörter gesamt):
+2. 8 bis maximal 10 thematisch unterschiedliche Meldungen als durchgängiger Nachrichtenblock (ca. 650 - 800 Wörter gesamt):
+   - Der Kandidaten-Pool vereint deutsche (electrive.net) und englische (electrive.com) Meldungen. Falls zwei Meldungen dasselbe Ereignis behandeln, wähle NUR EINE davon und berichte niemals doppelt. Übersetze ausgewählte englische Exklusiv-Meldungen flüssig ins Deutsche.
    - Richte die Länge jedes Beitrags nach dem angegebenen [Umfang: X Wörter] bzw. Informationsgehalt der Meldung:
-     - Kurzer Artikel-Teaser (unter 50 Wörter oder einzelner Fakt): genau 2 prägnante Sätze (~30 - 45 Wörter), nur die konkreten Fakten ohne Füllsätze
-     - Ausführlicherer Artikel-Teaser (ab 50 Wörter oder mehrere Zahlen/Fakten): 3 bis 4 Sätze (~50 - 75 Wörter), alle konkreten Fakten plus 1 Satz knappe Branchen-Einordnung
+     - Kurzer Artikel-Teaser (unter 50 Wörter oder einzelner Fakt): 2 bis 3 prägnante Sätze (~40 - 55 Wörter) mit allen konkreten Fakten
+     - Ausführlicherer Artikel-Teaser (ab 50 Wörter oder mehrere Zahlen/Fakten): 4 bis 6 Sätze (~70 - 110 Wörter), alle konkreten Fakten plus 1 bis 2 Sätze fundierte Branchen-Einordnung
    - Ab Meldung 2 beginnt JEDE Meldung mit einer klaren sprachlichen Themen-Überleitung am Satzanfang (z. B. "Weiter zu Siemens: ...", "Nächstes Thema, BMW in Debrecen: ...", "Beim Ladeinfrastruktur-Ausbau: ...", "Und zur Batterie-Lieferkette: ...")
 
 3. Kurzes Outro mit KI-Hinweis (genau 2 - 3 Sätze, KEINE Zusammenfassung):

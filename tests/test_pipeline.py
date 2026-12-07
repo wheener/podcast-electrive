@@ -201,6 +201,22 @@ class ElectrivePipelineTests(unittest.TestCase):
         self.assertNotIn("EV", matched_phrases)
         self.assertNotIn("GM", matched_phrases)
 
+    def test_merge_and_dedupe_cross_language_articles(self):
+        primary = [
+            {"title": "BYD will ehemaliges Smart-Werk in Hambach kaufen", "source": "electrive.net"},
+            {"title": "KEBA: Flottenladen muss zum Selbstläufer werden", "source": "electrive.net"},
+        ]
+        secondary = [
+            {"title": "BYD in talks to buy former Smart plant in Hambach", "source": "electrive.com"},
+            {"title": "General Motors switches to native NACS port in South Korea", "source": "electrive.com"},
+        ]
+        merged = pg.merge_and_dedupe_articles(primary, secondary)
+        titles = [a["title"] for a in merged]
+        self.assertEqual(len(merged), 3)
+        self.assertIn("BYD will ehemaliges Smart-Werk in Hambach kaufen", titles)
+        self.assertNotIn("BYD in talks to buy former Smart plant in Hambach", titles)
+        self.assertIn("General Motors switches to native NACS port in South Korea", titles)
+
     def test_rebuild_rss_feed_xml_valid(self):
         with tempfile.TemporaryDirectory() as tmp:
             docs_dir = Path(tmp) / "docs"
