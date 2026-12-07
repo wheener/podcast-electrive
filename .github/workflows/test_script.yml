@@ -1,0 +1,44 @@
+name: Testlauf Skript - electrive kompakt & compact
+
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: "Sprache (all, de oder en)"
+        required: false
+        default: "all"
+        type: choice
+        options:
+          - all
+          - de
+          - en
+
+jobs:
+  test-script:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Python-Pakete installieren
+        run: pip install -r requirements.txt
+
+      - name: Skript-Test ausfuehren
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+        run: python podcast_generator.py --test --lang ${{ inputs.lang || 'all' }}
+
+      - name: Test-Skripte als Artefakt hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-script-electrive
+          path: test-output/*.txt

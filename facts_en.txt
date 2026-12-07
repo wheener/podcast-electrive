@@ -1,0 +1,24 @@
+# electrive compact - Verified Fact Baseline (English Edition)
+# Updated: November 2026
+# Note: Use only for plausibility checking and context when directly relevant to a story.
+
+[CHARGING STANDARDS AND INFRASTRUCTURE]
+- AC charging: Alternating current, typically eleven to twenty-two kilowatts for destination and workplace charging
+- DC fast charging / HPC: Direct current via CCS (Combined Charging System), typically one hundred fifty to four hundred kilowatts for passenger EVs, specialized systems up to one megawatt
+- MCS (Megawatt Charging System): Unified high-power charging standard for heavy-duty electric trucks and coaches rated up to three thousand seven hundred fifty kilowatts
+- Bidirectional charging / V2G (Vehicle-to-Grid): Feeding electricity back from a vehicle battery into home systems or the public grid
+
+[BATTERY TECHNOLOGY]
+- LFP (Lithium Iron Phosphate): Cobalt- and nickel-free cell chemistry, lower cost and high cycle life, lower gravimetric energy density than NMC
+- NMC (Nickel Manganese Cobalt): Higher energy density, widely used in long-range passenger EVs and commercial vehicles
+- Sodium-Ion: Lithium-free chemistry suited for entry-level EVs and stationary energy storage
+- Cell formats: Cylindrical cells (e.g. forty-six eighty or forty-six one-twenty), prismatic cells, pouch cells
+- EU Battery Regulation: Mandatory digital battery passport for industrial and EV traction batteries starting in twenty twenty-seven
+
+[POLICY AND MARKET CONTEXT]
+- EU CO2 fleet emission targets for passenger cars: Tightening milestones toward twenty thirty and zero tailpipe grams per kilometer for new registrations from twenty thirty-five under current EU rules
+
+[RULES FOR PEOPLE, COMPANIES, AND NUMBERS]
+- Name individuals and titles only when explicitly mentioned in the source article
+- Never invent market shares, pricing, or range estimates not stated in the feed item
+- Spell out numbers, percentages, currencies, units, and dates naturally for spoken English audio

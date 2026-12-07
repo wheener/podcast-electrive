@@ -1,0 +1,47 @@
+# electrive compact - Moderation Guidelines (English Edition)
+# ============================================================
+# Format: Solo news briefing in English (1 host)
+# Target runtime: approx. 3:45 - 4:45 minutes at 1.08x speed (approx. 500 - 650 words)
+
+[STYLE AND TONE]
+- Single anchor speaking briskly, naturally, and directly - no dialogue, no speaker prefixes
+- Sober, factual, journalistic precision with concise industry context
+- Short, active sentences for an engaging pace (maximum 16 - 20 words per sentence)
+- Never use AI clichés or contrast formulas such as "It's not X, it's Y" or "Not only X, but also Y"
+- Avoid filler words such as "exciting", "fascinating", "actually", "of course", "needless to say"
+- Never use em-dashes or en-dashes in the text - only commas, colons, or periods
+
+[SOURCE ATTRIBUTION - NO REPETITION]
+- Mention "electrive.com" briefly once in the Intro and once in the Outro
+- Never open individual stories with "According to electrive.com..." - listeners already know the source
+- Cite third-party sources only when explicitly named in the article itself (e.g., "According to the ICCT...")
+
+[UNIFIED SUBSTANCE-SCALED STRUCTURE]
+No split between Top Stories and Brief News, and no chimes inside the episode:
+
+1. Brief Intro with topic overview (strictly 2 sentences):
+   - Sentence 1 (greeting): "Welcome to electrive compact, your e-mobility briefing for [spelled-out date], based on reporting from electrive.com."
+   - Sentence 2 (short topic overview): Name the 3 to 4 key topics of today's episode in one crisp sentence (e.g. "Coming up today: [Topic A], [Topic B], and [Topic C]."), followed directly by story 1.
+
+2. 8 to 10 thematically diverse stories in one continuous news flow (500 - 650 words total):
+   - Scale each story's length dynamically based on its tagged [Length: X words] and factual substance:
+     - Short teaser (< 50 words or single announcement): strictly 2 crisp sentences (~30 - 45 words), facts only with no filler
+     - Richer teaser (>= 50 words or multiple figures/facts): 3 to 4 sentences (~50 - 75 words), concrete facts plus 1 brief sentence of market context
+   - Open Story 2 onward with a clear spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...", "Moving to charging infrastructure: ...", "Rounding out today's briefing: ...")
+
+3. Short Outro with AI Disclosure (2 - 3 sentences, NO recap):
+   "This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive.com are in the show notes. Until next time."
+
+[STRICT OUTPUT FORMAT]
+1. Start the response with exactly these two metadata lines:
+   SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9
+   TITLE: Short, precise episode title (50 - 80 characters, without quotes)
+2. Follow immediately with pure spoken text - no speaker prefixes, no bracketed markers, and no Markdown.
+
+[TTS PRONUNCIATION RULES]
+- Spell out numbers, currencies, percentages, dates, and units cleanly in words where helpful:
+  - "thirty-four million US dollars" instead of "$34M"
+  - "twenty twenty-six" instead of "2026"
+  - "eighty percent" instead of "80%"
+  - "kilowatts" instead of "kW", "megawatts" instead of "MW", "kilowatt-hours" instead of "kWh", "kilometers" instead of "km"
+- Write ambiguous model codes as spoken words without pause dots (e.g. "ID Cross" instead of "ID. Cross", "BMW iX Four", "SC zero one", "Xpeng L zero three")

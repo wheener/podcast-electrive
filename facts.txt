@@ -1,0 +1,28 @@
+# electrive kompakt - Gesicherte Faktenbasis für den Faktencheck
+# Stand: November 2026
+# Hinweis: Diese Zahlen dienen der Plausibilitätsprüfung und dürfen nur genutzt werden,
+# wenn sie thematisch direkt zur jeweiligen Meldung passen.
+
+[LADESTANDARDS UND INFRASTRUKTUR]
+- AC-Laden: Wechselstrom, typisch elf bis zweiundzwanzig Kilowatt Leistung
+- DC-Schnellladen / HPC: Gleichstrom über CCS (Combined Charging System), typisch einhundertfünfzig bis vierhundert Kilowatt bei Pkw, einzelne Systeme bis eintausend Kilowatt
+- MCS (Megawatt Charging System): Einheitlicher Hochleistungsladestandard für schwere E-Lkw und Busse mit Ladeleistungen im Megawattbereich (bis dreitausendsiebenhundertfünfzig Kilowatt Spezifikation)
+- Bidirektionales Laden / V2G (Vehicle-to-Grid): Rückspeisung von Strom aus der Fahrzeugbatterie ins Hausnetz oder öffentliche Stromnetz
+
+[BATTERIETECHNOLOGIE]
+- LFP (Lithium-Eisenphosphat): Kobalt- und nickelfreie Zellchemie, kostengünstiger und zyklenfest, geringere Energiedichte als NMC
+- NMC (Nickel-Mangan-Kobalt): Hohe Energiedichte, weit verbreitet bei Langstrecken-Pkw und Nutzfahrzeugen
+- Natrium-Ionen (Sodium-Ion): Rohstoffunkritisch ohne Lithium, geeignet für Einstiegsfahrzeuge und stationäre Speicher
+- Zellformate: Rundzelle (zum Beispiel vierundsechzig-achtzig oder sechsundvierzig-einhundertzwanzig), prismatische Zelle, Pouch-Zelle
+- EU-Batterieverordnung: Verpflichtender digitaler Batteriepass für Industrie- und Traktionsbatterien ab zweitausendsiebenundzwanzig
+
+[REGULIERUNG UND POLITIK DEUTSCHLAND / EU]
+- Bundeskanzler Deutschland: Friedrich Merz (CDU, seit zweitausendfünfundzwanzig)
+- Bundeswirtschaftsministerin Deutschland: Katherina Reiche (CDU, seit zweitausendfünfundzwanzig)
+- EU-CO2-Flottengrenzwerte Pkw: Verschärfte Zielstufen ab zweitausendfünfundzwanzig und zweitausenddreißig, Ziel null Gramm CO2 pro Kilometer für Neuwagen ab zweitausendfünfunddreißig gemäß geltender EU-Verordnung
+
+[REGELN FÜR PERSONEN, FIRMEN UND ZAHLEN]
+- Personen und Positionen nur nennen, wenn sie im Quellartikel ausdrücklich genannt sind
+- Keine geschätzten Marktanteile, Preise oder Reichweiten ergänzen
+- Alle Zahlen, Prozentwerte, Währungen und Einheiten im Sprechtext vollständig ausschreiben
+- Datumsangaben immer vollständig in Worten ausschreiben (nie numerisch)

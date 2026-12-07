@@ -1,0 +1,12 @@
+.env
+test-output/
+__pycache__/
+*.pyc
+*.pyo
+*.wav
+*.pcm
+*_speech.mp3
+.venv/
+venv/
+.DS_Store
+Thumbs.db
