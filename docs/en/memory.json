@@ -1,4 +1,122 @@
 {
-  "archive": [],
-  "hot_topics": {}
+  "archive": [
+    {
+      "title": "Honda integrates four charging networks into app ahead of first Indian EV launch",
+      "source": "electrive.com",
+      "topic": "Infrastructure",
+      "url": "https://www.electrive.com/2026/12/07/honda-integrates-four-charging-networks-into-app-ahead-of-first-indian-ev-launch/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "NIO significantly boosts sales and revenue as it approaches profitability",
+      "source": "electrive.com",
+      "topic": "Automobile",
+      "url": "https://www.electrive.com/2026/12/07/nio-significantly-boosts-sales-and-revenue-as-it-approaches-profitability/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "Mini chief takes up seat on Porsche sales board",
+      "source": "electrive.com",
+      "topic": "People",
+      "url": "https://www.electrive.com/2026/12/07/mini-chief-takes-up-seat-on-porsche-sales-board/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "Moya opens charging corridor for electric trucks in Poland",
+      "source": "electrive.com",
+      "topic": "Commercial Vehicles",
+      "url": "https://www.electrive.com/2026/12/07/moya-opens-charging-corridor-for-electric-trucks-in-poland/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "Battery prices rise by five per cent in 2026",
+      "source": "electrive.com",
+      "topic": "Battery",
+      "url": "https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "Cyberattack on LG Energy Solution sees battery production grind to a halt",
+      "source": "electrive.com",
+      "topic": "Battery",
+      "url": "https://www.electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "Mercedes pledges billions to German plants",
+      "source": "electrive.com",
+      "topic": "Automobile",
+      "url": "https://www.electrive.com/2026/12/07/mercedes-pledges-billions-to-german-plants/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "EU Commission seeks to avoid Brexit tariffs on EVs",
+      "source": "electrive.com",
+      "topic": "Politics",
+      "url": "https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    },
+    {
+      "title": "UK BEV registrations reached record 34.3 per cent market share in November",
+      "source": "electrive.com",
+      "topic": "Automobile",
+      "url": "https://www.electrive.com/2026/12/04/uk-bev-registrations-reached-record-34-3-per-cent-market-share-in-november/",
+      "date": "2026-12-07",
+      "episode": "electrive compact - 2026-12-07"
+    }
+  ],
+  "hot_topics": {
+    "integrates": 1,
+    "launch": 1,
+    "networks": 1,
+    "honda": 1,
+    "ahead": 1,
+    "indian": 1,
+    "charging": 2,
+    "significantly": 1,
+    "profitability": 1,
+    "approaches": 1,
+    "boosts": 1,
+    "revenue": 1,
+    "sales": 2,
+    "chief": 1,
+    "takes": 1,
+    "board": 1,
+    "porsche": 1,
+    "poland": 1,
+    "corridor": 1,
+    "trucks": 1,
+    "opens": 1,
+    "prices": 1,
+    "battery": 2,
+    "energy": 1,
+    "grind": 1,
+    "production": 1,
+    "solution": 1,
+    "cyberattack": 1,
+    "german": 1,
+    "billions": 1,
+    "plants": 1,
+    "mercedes": 1,
+    "pledges": 1,
+    "brexit": 1,
+    "seeks": 1,
+    "tariffs": 1,
+    "commission": 1,
+    "avoid": 1,
+    "market": 1,
+    "november": 1,
+    "share": 1,
+    "registrations": 1,
+    "record": 1,
+    "reached": 1
+  }
 }

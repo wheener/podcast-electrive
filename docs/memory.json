@@ -1,4 +1,113 @@
 {
-  "archive": [],
-  "hot_topics": {}
+  "archive": [
+    {
+      "title": "BMW iX steht offenbar vor dem Aus",
+      "source": "electrive.net",
+      "topic": "Automobil",
+      "url": "https://www.electrive.net/2026/12/07/bmw-ix-deutschland-nicht-konfiguriert/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "November: Fast 100.000 neue Elektroautos in Deutschland",
+      "source": "electrive.net",
+      "topic": "Automobil",
+      "url": "https://www.electrive.net/2026/12/07/fast-100-000-neue-elektroautos-in-deutschland-im-november/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "Moya eröffnet Ladekorridor für E-Lkw in Polen",
+      "source": "electrive.net",
+      "topic": "Infrastruktur",
+      "url": "https://www.electrive.net/2026/12/07/moya-ladekorridor-e-lkw-in-polen/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "Nio steigert Absatz und Umsatz deutlich und nähert sich der Gewinnschwelle",
+      "source": "electrive.net",
+      "topic": "Automobil",
+      "url": "https://www.electrive.net/2026/12/07/nio-steigert-absatz-und-umsatz-deutlich-und-naehrt-sich-der-gewinnschwelle/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "EU-Kommission will Brexit-Zölle auf E-Autos abwenden",
+      "source": "electrive.net",
+      "topic": "Politik",
+      "url": "https://www.electrive.net/2026/12/07/eu-kommission-will-brexit-zoelle-auf-e-autos-abwenden/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "Batteriepreise steigen 2026 um fünf Prozent",
+      "source": "electrive.net",
+      "topic": "Batterie",
+      "url": "https://www.electrive.net/2026/12/07/batteriepreise-steigen-fuenf-prozent/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "Cyberangriff auf LG Energy Solution: Batterieproduktion steht still",
+      "source": "electrive.net",
+      "topic": "Batterie",
+      "url": "https://www.electrive.net/2026/12/07/cyberangriff-auf-lg-energy-solution-batterieproduktion-steht-still/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "Mercedes sagt deutschen Werken Milliarden zu",
+      "source": "electrive.net",
+      "topic": "Automobil",
+      "url": "https://www.electrive.net/2026/12/07/mercedes-sagt-deutschen-werken-milliardeninvestitionen-zu/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    },
+    {
+      "title": "Allego stellt 32.000 Ladepunkte auf Ampeco-Software um",
+      "source": "electrive.net",
+      "topic": "Infrastruktur",
+      "url": "https://www.electrive.net/2026/12/04/allego-stellt-auf-ampeco-software-um/",
+      "date": "2026-12-07",
+      "episode": "electrive kompakt - 07.12.2026"
+    }
+  ],
+  "hot_topics": {
+    "offenbar": 1,
+    "steht": 2,
+    "november": 1,
+    "elektroautos": 1,
+    "deutschland": 1,
+    "polen": 1,
+    "ladekorridor": 1,
+    "eröffnet": 1,
+    "absatz": 1,
+    "steigert": 1,
+    "deutlich": 1,
+    "umsatz": 1,
+    "gewinnschwelle": 1,
+    "nähert": 1,
+    "abwenden": 1,
+    "zölle": 1,
+    "brexit": 1,
+    "kommission": 1,
+    "steigen": 1,
+    "prozent": 1,
+    "batteriepreise": 1,
+    "energy": 1,
+    "still": 1,
+    "batterieproduktion": 1,
+    "cyberangriff": 1,
+    "solution": 1,
+    "deutschen": 1,
+    "milliarden": 1,
+    "werken": 1,
+    "mercedes": 1,
+    "stellt": 1,
+    "allego": 1,
+    "ampeco": 1,
+    "ladepunkte": 1,
+    "software": 1
+  }
 }

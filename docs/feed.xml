@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>electrive kompakt</title>
+    <link>https://wheener.github.io/podcast-electrive</link>
+    <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive.net - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
+    <language>de</language>
+    <lastBuildDate>Mon, 07 Dec 2026 23:03:58 GMT</lastBuildDate>
+    <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category>Technology</itunes:category>
+    <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+    <image>
+      <url>https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg</url>
+      <title>electrive kompakt</title>
+      <link>https://wheener.github.io/podcast-electrive</link>
+    </image>
+    <item>
+      <title>electrive kompakt - 07.12.2026: Rekordzulassungen in Deutschland, BMW iX vor dem Aus und Cyberangriff bei LG</title>
+      <description>Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den siebten Dezember zweitausendsechsundzwanzig, auf Basis der Meldungen von electrive.net. Heute geht es unter anderem um starke Neuzulassungen in Deutschland, das drohende Ende des BMW iX, IT-Probleme bei LG ...
+
+Quellen (electrive.net):
+- BMW iX steht offenbar vor dem Aus (https://www.electrive.net/2026/12/07/bmw-ix-deutschland-nicht-konfiguriert/)
+- November: Fast 100.000 neue Elektroautos in Deutschland (https://www.electrive.net/2026/12/07/fast-100-000-neue-elektroautos-in-deutschland-im-november/)
+- Moya eröffnet Ladekorridor für E-Lkw in Polen (https://www.electrive.net/2026/12/07/moya-ladekorridor-e-lkw-in-polen/)
+- Nio steigert Absatz und Umsatz deutlich und nähert sich der Gewinnschwelle (https://www.electrive.net/2026/12/07/nio-steigert-absatz-und-umsatz-deutlich-und-naehrt-sich-der-gewinnschwelle/)
+- EU-Kommission will Brexit-Zölle auf E-Autos abwenden (https://www.electrive.net/2026/12/07/eu-kommission-will-brexit-zoelle-auf-e-autos-abwenden/)
+- Batteriepreise steigen 2026 um fünf Prozent (https://www.electrive.net/2026/12/07/batteriepreise-steigen-fuenf-prozent/)
+- Cyberangriff auf LG Energy Solution: Batterieproduktion steht still (https://www.electrive.net/2026/12/07/cyberangriff-auf-lg-energy-solution-batterieproduktion-steht-still/)
+- Mercedes sagt deutschen Werken Milliarden zu (https://www.electrive.net/2026/12/07/mercedes-sagt-deutschen-werken-milliardeninvestitionen-zu/)
+- Allego stellt 32.000 Ladepunkte auf Ampeco-Software um (https://www.electrive.net/2026/12/04/allego-stellt-auf-ampeco-software-um/)
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.net.</description>
+      <pubDate>Mon, 07 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-07.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-07.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/episodes/2026-12-07.mp3" type="audio/mpeg" length="3410172" />
+      <itunes:title>electrive kompakt - 07.12.2026: Rekordzulassungen in Deutschland, BMW iX vor dem Aus und Cyberangriff bei LG</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>03:33</itunes:duration>
+    </item>
+  </channel>
+</rss>
