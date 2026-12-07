@@ -3,71 +3,139 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>electrive kompakt / compact - KI-Podcast</title>
+  <title>electrive kompakt / compact - Audio-Player</title>
   <style>
     :root {
       --bg: #0a1628;
       --card: #12213b;
+      --panel: #0d192e;
       --text: #f1f5f9;
       --muted: #94a3b8;
       --accent: #00e5ff;
       --accent2: #10b981;
     }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      display: flex;
-      min-height: 100vh;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
+      padding: 24px 16px 48px;
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
     }
     .card {
-      max-width: 680px;
-      width: 100%;
       background: var(--card);
       border: 1px solid rgba(0, 229, 255, 0.2);
       border-radius: 16px;
-      padding: 32px;
+      padding: 24px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      margin-bottom: 18px;
     }
     h1 {
-      margin: 0 0 8px;
-      font-size: 2rem;
+      margin: 0 0 6px;
+      font-size: 1.8rem;
       letter-spacing: -0.02em;
     }
     h2 {
-      margin: 20px 0 6px;
+      margin: 0 0 10px;
       font-size: 1.05rem;
       color: var(--accent);
     }
     .sub {
       color: var(--accent);
       font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .tab-btn, .speed-btn {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid #263b5e;
+      border-radius: 8px;
+      padding: 7px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.active, .speed-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #06101c;
+      border-color: transparent;
+    }
+    .ep-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 4px 0;
+    }
+    .ep-meta {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+    audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .speed-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .notes {
+      background: var(--panel);
+      border: 1px solid #213557;
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: #cbd5e1;
+      font-size: 0.9rem;
+      white-space: pre-wrap;
+    }
+    .notes a { color: var(--accent); }
+    .ep-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
       margin-bottom: 16px;
     }
-    p {
-      color: var(--muted);
-      line-height: 1.6;
+    .ep-item {
+      text-align: left;
+      width: 100%;
+      background: var(--panel);
+      border: 1px solid #213557;
+      border-radius: 10px;
+      padding: 10px 14px;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .ep-item.active {
+      border-color: var(--accent);
+      background: #142747;
     }
     .feed-box {
       display: flex;
       gap: 10px;
-      margin: 10px 0 18px;
+      margin: 8px 0 14px;
       flex-wrap: wrap;
     }
     input {
       flex: 1;
-      min-width: 240px;
+      min-width: 220px;
       background: #08101d;
       color: var(--text);
       border: 1px solid #263b5e;
       border-radius: 8px;
-      padding: 10px 12px;
+      padding: 9px 12px;
       font-family: monospace;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
     }
     .btn {
       background: linear-gradient(135deg, var(--accent), var(--accent2));
@@ -75,58 +143,191 @@
       font-weight: 700;
       border: none;
       border-radius: 8px;
-      padding: 10px 18px;
+      padding: 9px 16px;
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
     }
     .note {
-      margin-top: 20px;
-      font-size: 0.85rem;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.84rem;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
-      padding-top: 14px;
+      padding-top: 12px;
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <h1>electrive kompakt / compact</h1>
-    <div class="sub">Werktägliches E-Mobilitäts-Briefing auf Deutsch und Englisch</div>
-    <p>
-      Montags bis freitags am Morgen fasst dieser automatisierte KI-Podcast die wichtigsten
-      Nachrichten von <a href="https://www.electrive.net" style="color: var(--accent);">electrive.net</a> (DE)
-      und <a href="https://www.electrive.com" style="color: var(--accent);">electrive.com</a> (EN)
-      kompakt zusammen.
-    </p>
+  <main class="container">
+    <section class="card">
+      <h1>electrive kompakt / compact</h1>
+      <div class="sub">Werktägliches E-Mobilitäts-Briefing auf Deutsch und Englisch</div>
 
-    <h2>Deutsch - electrive kompakt</h2>
-    <div class="feed-box">
-      <input id="feedUrlDe" type="text" readonly value="" aria-label="Deutscher Podcast RSS Feed URL" />
-      <button class="btn" onclick="copyFeed('feedUrlDe', 'Deutsch')">URL kopieren</button>
-      <a class="btn" href="feed.xml">feed.xml öffnen</a>
-    </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-lang="de">Deutsch (electrive.net)</button>
+        <button class="tab-btn" data-lang="en">English (electrive.com)</button>
+      </div>
 
-    <h2>English - electrive compact</h2>
-    <div class="feed-box">
-      <input id="feedUrlEn" type="text" readonly value="" aria-label="English Podcast RSS Feed URL" />
-      <button class="btn" onclick="copyFeed('feedUrlEn', 'English')">Copy URL</button>
-      <a class="btn" href="en/feed.xml">Open en/feed.xml</a>
-    </div>
+      <div id="nowTitle" class="ep-title">Lade Episoden...</div>
+      <div id="nowMeta" class="ep-meta"></div>
 
-    <p id="copyHint" style="color: var(--accent2); min-height: 1.2em; margin: 0;"></p>
-    <p class="note">
-      Hinweis: Inoffizielles, privates KI-Audio-Projekt auf Basis öffentlicher RSS-Meldungen von
-      electrive.net und electrive.com. Alle Originalartikel sind direkt in den Shownotes jeder Episode verlinkt.
-    </p>
+      <audio id="player" controls preload="metadata"></audio>
+
+      <div class="speed-bar">
+        <span style="color: var(--muted); font-size: 0.85rem;">Tempo:</span>
+        <button class="speed-btn" data-speed="1">1.0x</button>
+        <button class="speed-btn active" data-speed="1.25">1.25x</button>
+        <button class="speed-btn" data-speed="1.5">1.5x</button>
+        <button class="speed-btn" data-speed="1.75">1.75x</button>
+        <button class="speed-btn" data-speed="2">2.0x</button>
+      </div>
+
+      <div id="nowNotes" class="notes"></div>
+    </section>
+
+    <section class="card">
+      <h2>Episoden &amp; RSS-Feeds</h2>
+      <div id="episodeList" class="ep-list"></div>
+
+      <div class="feed-box">
+        <input id="feedUrlDe" type="text" readonly value="" aria-label="Deutscher Podcast RSS Feed URL" />
+        <button class="btn" onclick="copyFeed('feedUrlDe', 'Deutsch')">DE kopieren</button>
+        <a class="btn" href="feed.xml">feed.xml</a>
+      </div>
+      <div class="feed-box">
+        <input id="feedUrlEn" type="text" readonly value="" aria-label="English Podcast RSS Feed URL" />
+        <button class="btn" onclick="copyFeed('feedUrlEn', 'English')">EN copy</button>
+        <a class="btn" href="en/feed.xml">en/feed.xml</a>
+      </div>
+      <p id="copyHint" style="color: var(--accent2); min-height: 1.2em; margin: 0;"></p>
+      <p class="note">
+        Hinweis: Inoffizielles, privates KI-Audio-Projekt auf Basis öffentlicher RSS-Meldungen von
+        electrive.net und electrive.com. Alle Originalartikel sind in den Shownotes verlinkt.
+      </p>
+    </section>
   </main>
+
   <script>
+    const player = document.getElementById("player");
+    const speedButtons = Array.from(document.querySelectorAll(".speed-btn"));
+    const tabButtons = Array.from(document.querySelectorAll(".tab-btn"));
+    let currentSpeed = 1.25;
+    let currentLang = "de";
+    let episodes = [];
+
     document.getElementById("feedUrlDe").value = new URL("feed.xml", window.location.href).href;
     document.getElementById("feedUrlEn").value = new URL("en/feed.xml", window.location.href).href;
+
+    function applySpeed(rate) {
+      currentSpeed = rate;
+      player.defaultPlaybackRate = rate;
+      player.playbackRate = rate;
+      speedButtons.forEach((btn) => {
+        btn.classList.toggle("active", Number(btn.dataset.speed) === rate);
+      });
+    }
+
+    speedButtons.forEach((btn) => {
+      btn.addEventListener("click", () => applySpeed(Number(btn.dataset.speed)));
+    });
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentLang = btn.dataset.lang;
+        tabButtons.forEach((b) => b.classList.toggle("active", b === btn));
+        loadFeed(currentLang);
+      });
+    });
+
+    player.addEventListener("loadedmetadata", () => {
+      player.defaultPlaybackRate = currentSpeed;
+      player.playbackRate = currentSpeed;
+    });
+    player.addEventListener("play", () => {
+      if (player.playbackRate !== currentSpeed) {
+        player.playbackRate = currentSpeed;
+      }
+    });
+
+    function linkify(text) {
+      const escaped = text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+      return escaped.replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+    }
+
+    function selectEpisode(index, autoPlay) {
+      const ep = episodes[index];
+      if (!ep) return;
+      document.getElementById("nowTitle").textContent = ep.title;
+      document.getElementById("nowMeta").textContent = [ep.dateLabel, ep.duration].filter(Boolean).join(" - ");
+      document.getElementById("nowNotes").innerHTML = linkify(ep.description || "");
+      if (player.src !== ep.audioUrl) {
+        player.src = ep.audioUrl;
+      }
+      applySpeed(currentSpeed);
+      if (autoPlay) {
+        player.play().catch(() => {});
+      }
+      document.querySelectorAll(".ep-item").forEach((el, idx) => {
+        el.classList.toggle("active", idx === index);
+      });
+    }
+
+    async function loadFeed(lang) {
+      const path = lang === "en" ? "en/feed.xml" : "feed.xml";
+      try {
+        const res = await fetch(path + "?t=" + Date.now());
+        const xmlText = await res.text();
+        const doc = new DOMParser().parseFromString(xmlText, "application/xml");
+        const items = Array.from(doc.querySelectorAll("channel > item"));
+        episodes = items.map((item) => {
+          const enc = item.querySelector("enclosure");
+          const pubRaw = item.querySelector("pubDate")?.textContent || "";
+          const d = pubRaw ? new Date(pubRaw) : null;
+          const dateLabel = d && !isNaN(d) ? d.toLocaleDateString(lang === "en" ? "en-US" : "de-DE") : "";
+          const durNode = item.getElementsByTagName("itunes:duration")[0];
+          return {
+            title: item.querySelector("title")?.textContent || "Episode",
+            description: item.querySelector("description")?.textContent || "",
+            audioUrl: enc ? enc.getAttribute("url") : "",
+            dateLabel,
+            duration: durNode ? durNode.textContent : "",
+          };
+        }).filter((e) => e.audioUrl);
+
+        const listEl = document.getElementById("episodeList");
+        listEl.innerHTML = "";
+        if (!episodes.length) {
+          document.getElementById("nowTitle").textContent = lang === "en" ? "No episodes yet" : "Noch keine Episoden im Feed";
+          document.getElementById("nowNotes").textContent = "";
+          return;
+        }
+        episodes.forEach((ep, idx) => {
+          const btn = document.createElement("button");
+          btn.className = "ep-item";
+          btn.innerHTML =
+            `<div><strong>${linkify(ep.title)}</strong></div>` +
+            `<div style="color: var(--muted); font-size: 0.82rem;">${[ep.dateLabel, ep.duration].filter(Boolean).join(" - ")}</div>`;
+          btn.addEventListener("click", () => selectEpisode(idx, true));
+          listEl.appendChild(btn);
+        });
+        selectEpisode(0, false);
+      } catch (err) {
+        document.getElementById("nowTitle").textContent = "Feed error";
+        document.getElementById("nowNotes").textContent = String(err);
+      }
+    }
+
     function copyFeed(inputId, label) {
       const val = document.getElementById(inputId).value;
       navigator.clipboard.writeText(val);
       document.getElementById("copyHint").textContent = label + "-RSS-URL in die Zwischenablage kopiert.";
     }
+
+    applySpeed(1.25);
+    loadFeed("de");
   </script>
 </body>
 </html>
