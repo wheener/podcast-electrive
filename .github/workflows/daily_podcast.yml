@@ -2,10 +2,11 @@ name: Werktaeglicher Podcast - electrive kompakt
 
 on:
   schedule:
-    # Doppelter Cron fuer Sommer- und Winterzeit -> 05:30 Uhr deutsche Zeit (Mo - Fr)
+    # Doppelter Cron fuer Sommer- und Winterzeit -> 05:23 Uhr deutsche Zeit (Mo - Fr)
+    # Krumme Minute (:23) umgeht den weltweiten :00/:30-Stau auf GitHub.
     # Das Python-Skript ueberspringt doppelte Laeufe automatisch anhand vorhandener MP3s.
-    - cron: "30 3 * * 1-5"  # 03:30 UTC = 05:30 MESZ (Sommerzeit)
-    - cron: "30 4 * * 1-5"  # 04:30 UTC = 05:30 MEZ  (Winterzeit)
+    - cron: "23 3 * * 1-5"  # 03:23 UTC = 05:23 MESZ (Sommerzeit)
+    - cron: "23 4 * * 1-5"  # 04:23 UTC = 05:23 MEZ  (Winterzeit)
 
   workflow_dispatch:
 

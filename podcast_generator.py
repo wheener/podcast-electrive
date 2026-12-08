@@ -553,10 +553,20 @@ def _call_gemini_text(prompt: str, max_tokens: int = 16384) -> str:
     api_key = get_env("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY ist nicht gesetzt.")
-    primary = get_env("GEMINI_LLM_MODEL", "gemini-3.6-flash")
-    candidates = [primary] + [
-        m for m in ("gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite") if m != primary
-    ]
+    primary = get_env("GEMINI_LLM_MODEL", "gemini-4-hydrogen")
+    fallback_models = (
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash",
+        "gemini-3.7-flash",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash",
+        "gemini-2.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemini-2.5-flash-lite",
+        "gemini-4-carbon",
+    )
+    candidates = [primary] + [m for m in fallback_models if m != primary]
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -584,8 +594,8 @@ def _call_gemini_text(prompt: str, max_tokens: int = 16384) -> str:
                 if r.status_code in (429, 500, 503):
                     last_err = f"{model} HTTP {r.status_code}: {r.text[:250]}"
                     if attempt == 1:
-                        print(f"   {model} HTTP {r.status_code} - kurzer Retry ...")
-                        time.sleep(6)
+                        print(f"   {model} HTTP {r.status_code} - kurzer Retry (10s) ...")
+                        time.sleep(10)
                         continue
                     print(f"   Wechsle von {model} auf nächstes Fallback-Modell ...")
                     break
