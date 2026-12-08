@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive.com - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:10:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:52:27 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-08: Audi restructuring, Canada holds subsidies, and BYD plans Brazil battery hub</title>
+      <description>Welcome to electrive compact, your e-mobility briefing for December eighth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: Audi's restructuring and US plant plans, Canada's decision to preserve EV subsidies, and BYD's major battery in ...
+
+Sources (electrive.com):
+- Michigan gets approval to invest remaining $51m in EV charging network (https://www.electrive.com/2026/12/08/michigan-gets-approval-to-invest-remaining-51m-in-ev-charging-network/)
+- Polektra takes over Designwerk’s mobile DC chargers (https://www.electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers/)
+- EU research project to explore LMFP battery technology (https://www.electrive.com/2026/12/08/eu-research-project-to-explore-lmfp-battery-technology/)
+- Toyota to expand electric Hilux production to Argentina (https://www.electrive.com/2026/12/08/toyota-to-expand-electric-hilux-production-to-argentina/)
+- Canada will not reduce EV incentives in 2027 after all (https://www.electrive.com/2026/12/08/canada-will-not-reduce-ev-incentives-in-2027-after-all/)
+- BYD likely to build new battery plant in Brazil (https://www.electrive.com/2026/12/08/byd-likely-to-build-new-battery-plant-in-brazil/)
+- ‘Operation Clear-Cut’: Works Council hits back at Audi’s cost-cutting drive (https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/)
+- BMW iX apparently facing the end of production (https://www.electrive.com/2026/12/07/bmw-ix-apparently-facing-the-end-of-production/)
+- Kia PV5 Cargo jetzt auch als Hochdachvariante L2H2 (https://www.electrive.net/2026/12/08/kia-pv5-cargo-jetzt-auch-als-hochdach-variante-l2h2/)
+
+Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
+      <pubDate>Tue, 08 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-08.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-08.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-08.mp3" type="audio/mpeg" length="4146198" />
+      <itunes:title>electrive compact - 2026-12-08: Audi restructuring, Canada holds subsidies, and BYD plans Brazil battery hub</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>2</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:19</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-07: Global Battery Trends, Mercedes Investments, and EU Tariff Proposals</title>
       <description>Welcome to electrive compact, your e-mobility briefing for December seventh, twenty twenty-six, based on reporting from electrive.com. Coming up today: global battery market shifts, major European policy and investment moves, and expanding charging networks across Europe and Asia ...
