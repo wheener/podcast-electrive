@@ -27,7 +27,7 @@ Keine Trennung mehr zwischen Hauptmeldungen und Kurz-News, und keine Chimes inne
    - Der Kandidaten-Pool vereint deutsche (electrive.net) und englische (electrive.com) Meldungen. Falls zwei Meldungen dasselbe Ereignis behandeln, wähle NUR EINE davon und berichte niemals doppelt. Übersetze ausgewählte englische Exklusiv-Meldungen flüssig ins Deutsche.
    - Richte die Länge jedes Beitrags nach dem angegebenen [Umfang: X Wörter] bzw. Informationsgehalt der Meldung:
      - Kurzer Artikel-Teaser (unter 50 Wörter oder einzelner Fakt): 2 bis 3 prägnante Sätze (~40 - 55 Wörter) mit allen konkreten Fakten
-     - Ausführlicherer Artikel-Teaser (ab 50 Wörter oder mehrere Zahlen/Fakten): 4 bis 6 Sätze (~70 - 110 Wörter), alle konkreten Fakten plus 1 bis 2 Sätze fundierte Branchen-Einordnung
+     - Ausführlicherer Artikel-Teaser (ab 50 Wörter oder mehrere Zahlen/Fakten): 4 bis 6 Sätze (~70 - 110 Wörter) - erst die konkreten Fakten, danach 1 bis 2 sachliche Sätze zur Frage "Was bedeutet das konkret?" (praktische Konsequenz für Markt, Technik, Flotten oder Regulierung, ohne eigene Meinung oder erfundene Zahlen)
    - Ab Meldung 2 beginnt JEDE Meldung mit einer klaren sprachlichen Themen-Überleitung am Satzanfang (z. B. "Weiter zu Siemens: ...", "Nächstes Thema, BMW in Debrecen: ...", "Beim Ladeinfrastruktur-Ausbau: ...", "Und zur Batterie-Lieferkette: ...")
 
 3. Kurzes Outro mit KI-Hinweis (genau 2 - 3 Sätze, KEINE Zusammenfassung):

@@ -27,7 +27,7 @@ No split between Top Stories and Brief News, and no chimes inside the episode:
    - The candidate pool combines English (electrive.com) and German (electrive.net) stories. If two items cover the same event, pick ONLY ONE and never report the same topic twice. Translate any selected German-only stories cleanly into English.
    - Scale each story's length dynamically based on its tagged [Length: X words] and factual substance:
      - Short teaser (< 50 words or single announcement): 2 to 3 crisp sentences (~40 - 55 words) with concrete facts
-     - Richer teaser (>= 50 words or multiple figures/facts): 4 to 6 sentences (~70 - 110 words), concrete facts plus 1 to 2 sentences of clear market context
+     - Richer teaser (>= 50 words or multiple figures/facts): 4 to 6 sentences (~70 - 110 words) - concrete facts first, followed by 1 to 2 sober sentences answering "What does this mean in practice?" (impact on market, tech, fleets, or regulation, with no opinion or invented numbers)
    - Open Story 2 onward with a clear spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...", "Moving to charging infrastructure: ...", "Rounding out today's briefing: ...")
 
 3. Short Outro with AI Disclosure (2 - 3 sentences, NO recap):

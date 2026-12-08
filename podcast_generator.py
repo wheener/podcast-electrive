@@ -847,7 +847,7 @@ YOUR TASK:
 1. Select 8 to at most 10 thematically diverse, NON-DUPLICATE stories (SELECTION) in one unified news briefing. The pool combines electrive.com (EN) and electrive.net (DE): if two items cover the same event in both languages, pick ONLY ONE and never report the same topic twice. Translate any selected German-only stories cleanly into English.
 2. Total target length: 650 - 800 words (approx. 5:00 minutes at 1.0x). Dynamically size each story by its [Length: X words] and factual density:
    - Short teaser (< 50 words or single fact): 2 to 3 crisp sentences (~40 - 55 words).
-   - Richer teaser (>= 50 words or multiple facts/numbers): 4 to 6 sentences (~70 - 110 words) including solid market context.
+   - Richer teaser (>= 50 words or multiple facts/numbers): 4 to 6 sentences (~70 - 110 words) - concrete facts first, plus 1 to 2 sober sentences explaining what this means in practice for the market, tech, or fleets (no opinion, no invented figures).
 3. Open with a strictly 2-sentence Intro: sentence 1 is the greeting ("Welcome to electrive compact, your e-mobility briefing for {datum_words}, based on reporting from electrive.com and electrive.net."), and sentence 2 is one crisp topic-overview sentence naming the 3 to 4 key topics of today's episode directly before story 1.
 4. Start your response with exactly these two metadata lines:
    SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
@@ -879,7 +879,7 @@ DEINE AUFGABE:
 1. Wähle 8 bis maximal 10 thematisch vielfältige, NICHT-DOPPELTE Meldungen (AUSWAHL) für ein durchgängiges Nachrichten-Briefing. Der Pool vereint electrive.net (DE) und electrive.com (EN): falls zwei Meldungen dasselbe Ereignis behandeln, wähle NUR EINE davon (bevorzugt die deutsche Quelle) und berichte niemals doppelt über dasselbe Thema. Übersetze ausgewählte englische Exklusiv-Meldungen flüssig ins Deutsche.
 2. Gesamtumfang: ca. 650 - 800 Wörter (entspricht ca. 5:00 Minuten bei 1,0x Tempo). Steuere die Länge jedes Beitrags nach [Umfang: X Wörter] und Informationsgehalt:
    - Kurzer Teaser (< 50 Wörter oder einzelner Fakt): 2 bis 3 prägnante Sätze (~40 - 55 Wörter).
-   - Ausführlicherer Teaser (>= 50 Wörter oder mehrere Fakten/Zahlen): 4 bis 6 Sätze (~70 - 110 Wörter) inklusive fundierter Einordnung.
+   - Ausführlicherer Teaser (>= 50 Wörter oder mehrere Fakten/Zahlen): 4 bis 6 Sätze (~70 - 110 Wörter) - erst die konkreten Fakten, danach 1 bis 2 sachliche Sätze zu "Was bedeutet das konkret?" (Einordnung für Markt, Technik oder Flotten, ohne Wertung und ohne erfundene Zahlen).
 3. Beginne mit genau einem 2-Satz-Intro: Satz 1 ist die Begrüßung ("Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den {datum_worte}, auf Basis der Meldungen von electrive.net und electrive.com."), und Satz 2 ist ein knapper Themen-Überblickssatz mit den 3 bis 4 wichtigsten Schlagworten der heutigen Ausgabe direkt vor Meldung 1.
 4. Beginne exakt mit diesen zwei Metadaten-Zeilen:
    AUSWAHL: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
@@ -936,7 +936,7 @@ Perform a SURGICAL FACT CHECK - do NOT shorten or add filler paragraphs to chang
 
 === CHECK RULES ===
 1. Fix demonstrably wrong numbers, units, company names, locations, or dates/years against the source items.
-2. Remove or correct claims supported by neither the source items nor the fact baseline.
+2. Remove or correct claims supported by neither the source items nor the fact baseline, while keeping brief, sober industry-context explanations ("what this means in practice") intact as long as they state no unverified numbers or specific deals.
 3. Ensure numbers, units, percentages, and dates remain cleanly readable for English TTS.
 4. Keep pure spoken text without speaker prefixes, without Markdown, without bracketed chime markers, and without repeated "According to electrive.com" phrasing.
 5. Keep the 1-sentence topic overview in the Intro intact and verify that its topics match the stories actually covered in the script.
@@ -960,7 +960,7 @@ Führe eine CHIRURGISCHE FAKTENPRÜFUNG durch - kürze den Text NICHT pauschal e
 
 === PRÜFREGELN ===
 1. Korrigiere nachweislich falsche Zahlen, Einheiten, Firmennamen, Orte oder Datums- bzw. Jahreszahlen (z. B. Zahlendreher wie zweitausendsechsundvierzig statt zweitausendsechsundzwanzig) gegen die Original-Meldungen.
-2. Entferne oder korrigiere Behauptungen, die weder in den Original-Meldungen noch in der Faktenbasis belegt sind.
+2. Entferne oder korrigiere erfundene Behauptungen/Zahlen, behalte aber kurze, sachliche Branchen-Einordnungen ("Was bedeutet das konkret?") bei, solange darin keine unbelegten Zahlen oder Verträge behauptet werden.
 3. Stelle sicher, dass alle Zahlen, Einheiten, Prozentwerte und Daten als deutsche Wörter mit echten Umlauten (ä, ö, ü, ß) ausgeschrieben sind.
 4. Behalte reinen Sprechtext ohne Sprechernamen, ohne Markdown, ohne Chime-Marker und ohne wiederholte "Wie electrive.net berichtet"-Phrasen.
 5. Behalte den knappen 1-Satz-Themenüberblick im Intro bei und stelle sicher, dass die genannten Themen exakt zu den tatsächlich behandelten Meldungen im Skript passen.
