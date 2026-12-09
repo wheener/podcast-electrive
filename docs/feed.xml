@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive.net - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:08:05 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 09.12.2026: Elektrischer AMG C dreiundfünfzig, VW-Software und Norwegens E-Lkw-Milliarden</title>
+      <description>Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den neunten Dezember zweitausendsechsundzwanzig, auf Basis der Meldungen von electrive.net und electrive.com. Heute geht es unter anderem um den elektrischen AMG C dreiundfünfzig, Software-Diskussionen bei VW, ...
+
+Quellen (electrive.net):
+- Elektrischer AMG C 53 startet ab 81.991 Euro mit bis zu 666 Kilometern Reichweite (https://www.electrive.net/2026/12/09/elektrischer-amg-c-53-startet-ab-81-991-euro-mit-bis-zu-666-kilometern-reichweite/)
+- VW-Vorstand uneins über China-Software für Europa (https://www.electrive.net/2026/12/09/vw-vorstand-china-software-europa/)
+- Lucid zeigt Architektur und Antrieb für Mittelklasse-Modelle (https://www.electrive.net/2026/12/09/lucid-architektur-mittelklasse/)
+- Tesla verliert Leiter der Batterieproduktion (https://www.electrive.net/2026/12/09/tesla-kein-leiter-batterieproduktion/)
+- EU ernennt 19 weitere strategische Rohstoffprojekte (https://www.electrive.net/2026/12/09/eu-nennt-strategisch-rohstoffprojekte/)
+- Norwegen fördert elektrischen Schwerverkehr mit drei Milliarden Kronen (https://www.electrive.net/2026/12/09/norwegen-foerdert-elektrischen-schwerverkehr-mit-drei-milliarden-kronen/)
+- CVC-Bezieher in Luxemburg erhalten 300 Euro Leasingzuschuss auf E-Autos (https://www.electrive.net/2026/12/09/luxemburg-sozialleasing-e-autos/)
+- Monta und Bosch wollen Lkw-Ladepunkte buchbar machen (https://www.electrive.net/2026/12/09/monta-bosch-lkw-ladepunkte-buchbar/)
+- 48 neue E.ON-Ladepunkte im Westfield Hamburg-Überseequartier (https://www.electrive.net/2026/12/09/ladepunkte-westfield-ueberseequartier/)
+- Batterie-Recyclinganlage in Israel eröffnet (https://www.electrive.net/2026/12/09/batterie-recyclinganlage-in-israel-eroeffnet/)
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.net.</description>
+      <pubDate>Wed, 09 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-09.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-09.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/episodes/2026-12-09.mp3" type="audio/mpeg" length="4431664" />
+      <itunes:title>electrive kompakt - 09.12.2026: Elektrischer AMG C dreiundfünfzig, VW-Software und Norwegens E-Lkw-Milliarden</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>3</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:37</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 08.12.2026: Restrukturierung bei Audi, Kia PV5 mit Hochdach und Kanadas E-Auto-Prämie</title>
       <description>Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den achten Dezember zweitausendsechsundzwanzig, auf Basis der Meldungen von electrive.net und electrive.com. Heute geht es unter anderem um den Sparkurs bei Audi, neue Varianten des Kia PV5, stabile E-Auto-Prä ...

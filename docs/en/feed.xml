@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive.com - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:52:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:09:14 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-09: Electric AMG C 53, Norway Truck Subsidies, and Milence Price Cuts</title>
+      <description>Welcome to electrive compact, your e-mobility briefing for December ninth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: the electric Mercedes-AMG C fifty-three, Norway's push for electric heavy-duty transport, and lower truck chargi ...
+
+Sources (electrive.com):
+- The electric AMG C 53 starts at € 81,991 with a range of up to 666 km (https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/)
+- Tesla loses head of battery production (https://www.electrive.com/2026/12/09/tesla-loses-head-of-battery-production/)
+- EU designates 19 additional strategic raw material projects (https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/)
+- Norwegen fördert elektrischen Schwerverkehr mit drei Milliarden Kronen (https://www.electrive.net/2026/12/09/norwegen-foerdert-elektrischen-schwerverkehr-mit-drei-milliarden-kronen/)
+- VW Board divided over using Chinese software for European models (https://www.electrive.com/2026/12/09/vw-board-divided-over-using-chinese-software-for-european-models/)
+- Hydrogen fuel cell trucks: H2Haul project draws to an end after eight years (https://www.electrive.com/2026/12/08/hydrogen-fuel-cell-trucks-h2haul-project-draws-to-an-end-after-eight-years/)
+- Milence lowers charging prices in Germany and France (https://www.electrive.com/2026/12/08/milence-lowers-charging-prices-in-germany-and-france/)
+- Regionalbus Leipzig launches nine eCitaro buses and new electric depot (https://www.electrive.com/2026/12/09/regionalbus-leipzig-launches-nine-ecitaro-buses-and-new-electric-depot/)
+- Lithium de France plant to launch production in 2028 (https://www.electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028/)
+
+Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
+      <pubDate>Wed, 09 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-09.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-09.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-09.mp3" type="audio/mpeg" length="4509822" />
+      <itunes:title>electrive compact - 2026-12-09: Electric AMG C 53, Norway Truck Subsidies, and Milence Price Cuts</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>3</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:42</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-08: Audi restructuring, Canada holds subsidies, and BYD plans Brazil battery hub</title>
       <description>Welcome to electrive compact, your e-mobility briefing for December eighth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: Audi's restructuring and US plant plans, Canada's decision to preserve EV subsidies, and BYD's major battery in ...
