@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive.com - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:09:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:46:28 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-10: Vehicle to grid debut, ultra fast charging in Norway, and market policy shifts</title>
+      <description>Welcome to electrive compact, your e-mobility briefing for December tenth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: major V2G and ultra-fast charging rollouts in Europe, cybersecurity risks in battery manufacturing, autonomous c ...
+
+Sources (electrive.com):
+- Elli startet V2G-Angebot für VW, Skoda und Cupra (https://www.electrive.net/2026/12/10/elli-startet-v2g-angebot-fuer-vw-skoda-und-cupra/)
+- BYD bringt Flash Charging nach Norwegen – erster Standort an der E6 (https://www.electrive.net/2026/12/10/byd-bringt-flash-charging-nach-norwegen-erster-standort-an-der-e6/)
+- Cyberangriff bei LG Energy Solution stellt zentrale Werkssteuerung infrage (https://www.electrive.net/2026/12/10/cyberangriff-bei-lg-energy-solution-stellt-zentrale-werkssteuerung-infrage/)
+- Rivian unveils D2 robotaxi for Uber (https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/)
+- Daimler Truck concludes practical trials of GenH2 hydrogen truck (https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/)
+- Must the electric truck wait for grid expansion? (https://www.electrive.com/2026/12/10/must-the-electric-truck-wait-for-grid-expansion/)
+- Norway supports electric heavy-duty transport with three billion Kroner (https://www.electrive.com/2026/12/09/norway-supports-electric-heavy-duty-transport-with-three-billion-kroner/)
+- Pkw-Markt: Stromer überholen in Österreich erstmals Benzin-Hybride (https://www.electrive.net/2026/12/10/pkw-markt-stromer-ueberholen-in-oesterreich-erstmals-benzin-hybride/)
+- US House of Representatives votes for sweeping ban on Chinese cars (https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/)
+
+Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
+      <pubDate>Thu, 10 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-10.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-10.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-10.mp3" type="audio/mpeg" length="4369388" />
+      <itunes:title>electrive compact - 2026-12-10: Vehicle to grid debut, ultra fast charging in Norway, and market policy shifts</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>4</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:33</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-09: Electric AMG C 53, Norway Truck Subsidies, and Milence Price Cuts</title>
       <description>Welcome to electrive compact, your e-mobility briefing for December ninth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: the electric Mercedes-AMG C fifty-three, Norway's push for electric heavy-duty transport, and lower truck chargi ...

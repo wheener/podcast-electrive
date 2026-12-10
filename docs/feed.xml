@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive.net - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:42:10 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 10.12.2026: EU vertagt Verbrenner-Aus, V2G bei Elli und elektrischer AMG C dreiundfünfzig</title>
+      <description>Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den zehnten Dezember zweitausendsechsundzwanzig, auf Basis der Meldungen von electrive.net und electrive.com. Heute geht es um das vertagte Verbrenner-Aus in der Europäischen Union, das neue Bidirektional-Ange ...
+
+Quellen (electrive.net):
+- EU-Staaten vertagen Entscheidung über Lockerung des Verbrenner-Aus (https://www.electrive.net/2026/12/10/entscheidung-verbrenner-aus-vertagt/)
+- Pkw-Markt: Stromer überholen in Österreich erstmals Benzin-Hybride (https://www.electrive.net/2026/12/10/pkw-markt-stromer-ueberholen-in-oesterreich-erstmals-benzin-hybride/)
+- Elli startet V2G-Angebot für VW, Skoda und Cupra (https://www.electrive.net/2026/12/10/elli-startet-v2g-angebot-fuer-vw-skoda-und-cupra/)
+- BYD bringt Flash Charging nach Norwegen – erster Standort an der E6 (https://www.electrive.net/2026/12/10/byd-bringt-flash-charging-nach-norwegen-erster-standort-an-der-e6/)
+- Muss der Elektro-Lkw auf den Netzausbau warten? (https://www.electrive.net/2026/12/10/wird-der-netzausbau-zum-flaschenhals-fuer-elektro-lkw/)
+- Daimler Truck beendet Praxistests von Wasserstoff-Lkw GenH2 Truck (https://www.electrive.net/2026/12/10/praxistests-genh2-truck/)
+- US-Repräsentantenhaus stimmt für weitreichendes Verbot chinesischer Autos (https://www.electrive.net/2026/12/10/us-repraesentantenhaus-stimmt-fuer-weitreichendes-verbot-chinesischer-autos/)
+- Cyberattack on LG Energy Solution raises questions about centralised plant control (https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/)
+- Fortescue expands electric fleet with a thousand electric utility vehicles (https://www.electrive.com/2026/12/09/fortescue-expands-electric-fleet-with-a-thousand-electric-utility-vehicles/)
+- The electric AMG C 53 starts at € 81,991 with a range of up to 666 km (https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/)
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.net.</description>
+      <pubDate>Thu, 10 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-10.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-10.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/episodes/2026-12-10.mp3" type="audio/mpeg" length="4720474" />
+      <itunes:title>electrive kompakt - 10.12.2026: EU vertagt Verbrenner-Aus, V2G bei Elli und elektrischer AMG C dreiundfünfzig</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>4</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:55</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 09.12.2026: Elektrischer AMG C dreiundfünfzig, VW-Software und Norwegens E-Lkw-Milliarden</title>
       <description>Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den neunten Dezember zweitausendsechsundzwanzig, auf Basis der Meldungen von electrive.net und electrive.com. Heute geht es unter anderem um den elektrischen AMG C dreiundfünfzig, Software-Diskussionen bei VW, ...
