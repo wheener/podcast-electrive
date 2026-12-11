@@ -217,6 +217,21 @@ class ElectrivePipelineTests(unittest.TestCase):
         self.assertNotIn("BYD in talks to buy former Smart plant in Hambach", titles)
         self.assertIn("General Motors switches to native NACS port in South Korea", titles)
 
+    def test_short_titles_and_colon_hook_extraction(self):
+        raw = (
+            "AUSWAHL: 1, 2\n"
+            "TITEL: Neuer Honda-Chef und BYD in Frankreich\n"
+            "KURZTITEL: 1=Neuer junger Honda-Chef | 2=BYD prüft Werkskauf in Hambach\n\n"
+            "Willkommen bei electrive kompakt."
+        )
+        mapping = pg.parse_short_titles_from_raw(raw, 5)
+        self.assertEqual(mapping, {0: "Neuer junger Honda-Chef", 1: "BYD prüft Werkskauf in Hambach"})
+
+        hook = "Nach Milliardenverlusten: Jüngster Honda-Chef seit über 50 Jahren ernannt"
+        compact = pg._format_compact_source_line(f"- {hook} (https://www.electrive.net/test)")
+        self.assertTrue(compact.startswith("- Jüngster Honda-Chef"))
+        self.assertNotIn("Milliardenverlusten:", compact)
+
     def test_rebuild_rss_feed_xml_valid(self):
         with tempfile.TemporaryDirectory() as tmp:
             docs_dir = Path(tmp) / "docs"

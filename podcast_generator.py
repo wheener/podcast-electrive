@@ -737,6 +737,8 @@ def parse_script_metadata(
             quick_indices = [int(n) - 1 for n in nums if 1 <= int(n) <= article_count]
         elif upper.startswith(("TITEL:", "TITLE:")):
             title_tag = stripped.split(":", 1)[1].strip().strip('"').strip("'")
+        elif upper.startswith(("KURZTITEL:", "SHORT_TITLES:")):
+            continue
         else:
             body_lines.append(line)
 
@@ -744,6 +746,25 @@ def parse_script_metadata(
     quick_indices = [i for i in quick_indices if i not in selected_set]
 
     return selected_indices, quick_indices, title_tag, "\n".join(body_lines).strip()
+
+
+def parse_short_titles_from_raw(raw_output: str, article_count: int) -> dict[int, str]:
+    """Liest optionale KURZTITEL:/SHORT_TITLES:-Zuordnungen (1=Kurzthema | 3=...) aus."""
+    mapping: dict[int, str] = {}
+    for line in raw_output.splitlines():
+        stripped = line.strip()
+        if not stripped.upper().startswith(("KURZTITEL:", "SHORT_TITLES:")):
+            continue
+        payload = stripped.split(":", 1)[1].strip()
+        for part in re.split(r"[|;]", payload):
+            m = re.match(r"^\s*(\d+)\s*[:=]\s*(.+?)\s*$", part)
+            if not m:
+                continue
+            idx = int(m.group(1)) - 1
+            label = m.group(2).strip().strip('"').strip("'")
+            if 0 <= idx < article_count and label:
+                mapping[idx] = label
+    return mapping
 
 
 def num_to_de_under_100(n: int) -> str:
@@ -849,9 +870,10 @@ YOUR TASK:
    - Short teaser (< 50 words or single fact): 2 to 3 crisp sentences (~40 - 55 words).
    - Richer teaser (>= 50 words or multiple facts/numbers): 4 to 6 sentences (~70 - 110 words) - concrete facts first, plus 1 to 2 sober sentences explaining what this means in practice for the market, tech, or fleets (no opinion, no invented figures).
 3. Open with a strictly 2-sentence Intro: sentence 1 is the greeting ("Welcome to electrive compact, your e-mobility briefing for {datum_words}, based on reporting from electrive.com and electrive.net."), and sentence 2 is one crisp topic-overview sentence naming the 3 to 4 key topics of today's episode directly before story 1.
-4. Start your response with exactly these two metadata lines:
+4. Start your response with exactly these three metadata lines:
    SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
    TITLE: Crisp episode title with normal digits (e.g. "AMG C 53", 50 - 80 chars - NEVER spell out numbers in TITLE)
+   SHORT_TITLES: 1=Short core topic (2-5 words, normal digits) | 2=Short core topic | ... (one entry per selected number, skipping clickbait prefixes)
 5. Do NOT use any bracketed markers ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) or chimes. Instead, open story 2 onward with a natural spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...").
 6. Mention "electrive.com" / "electrive.net" only once in the brief intro and once in the short AI-disclosure outro ("This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive.com and electrive.net are in the show notes. Until next time.").
 7. Spell out numbers, dates, currencies, and units cleanly in English words where helpful for natural TTS delivery.
@@ -881,9 +903,10 @@ DEINE AUFGABE:
    - Kurzer Teaser (< 50 Wörter oder einzelner Fakt): 2 bis 3 prägnante Sätze (~40 - 55 Wörter).
    - Ausführlicherer Teaser (>= 50 Wörter oder mehrere Fakten/Zahlen): 4 bis 6 Sätze (~70 - 110 Wörter) - erst die konkreten Fakten, danach 1 bis 2 sachliche Sätze zu "Was bedeutet das konkret?" (Einordnung für Markt, Technik oder Flotten, ohne Wertung und ohne erfundene Zahlen).
 3. Beginne mit genau einem 2-Satz-Intro: Satz 1 ist die Begrüßung ("Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den {datum_worte}, auf Basis der Meldungen von electrive.net und electrive.com."), und Satz 2 ist ein knapper Themen-Überblickssatz mit den 3 bis 4 wichtigsten Schlagworten der heutigen Ausgabe direkt vor Meldung 1.
-4. Beginne exakt mit diesen zwei Metadaten-Zeilen:
+4. Beginne exakt mit diesen drei Metadaten-Zeilen:
    AUSWAHL: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
    TITEL: Präziser Episodentitel mit normalen Ziffern (z. B. "AMG C 53", 50 - 80 Zeichen - Zahlen im TITEL NICHT ausschreiben)
+   KURZTITEL: 1=Kern-Thema in 2-5 Wörtern (normale Ziffern) | 2=Kern-Thema | ... (für jede gewählte Nummer den echten Kern statt Aufhänger wie "Nach Verlusten:")
 5. Setze KEINE eckigen Struktur-Marker ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) und keine Chimes. Beginne ab Meldung 2 jede Meldung mit einer klaren sprachlichen Themen-Überleitung am Satzanfang (z. B. "Weiter zu Siemens: ...", "Nächstes Thema: ...").
 6. Nenne "electrive.net" / "electrive.com" nur einmal im kurzen Intro und einmal im kurzen Outro inklusive KI-Hinweis ("Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln stehen in den Shownotes. Bis zur nächsten Ausgabe.").
 7. Verwende echte deutsche Umlaute (ä, ö, ü, ß) und schreibe alle Zahlen, Modellziffern ("BMW iX Vier", "Xpeng L null drei"), Einheiten, Beträge und Daten als Wörter aus.
@@ -893,6 +916,9 @@ VERFÜGBARE MELDUNGEN:
 """
     raw = call_llm(prompt, max_tokens=16384)
     selected_indices, quick_indices, title_tag, body = parse_script_metadata(raw, len(articles))
+    short_titles = parse_short_titles_from_raw(raw, len(articles))
+    for idx, label in short_titles.items():
+        articles[idx]["short_title"] = label
     script = clean_solo_script(body)
     print(
         f"   Auswahl: {[i + 1 for i in selected_indices]}"
@@ -1773,13 +1799,30 @@ def _shorten_label(text: str, max_chars: int = 40) -> str:
     return (cut or clean[: max_chars - 3]).rstrip(" ,;:-") + "..."
 
 
-def _format_compact_source_line(raw_line: str, max_title_chars: int = 40) -> str:
+def _extract_core_headline(title_part: str) -> str:
+    """Entfernt typische Aufhänger vor einem Doppelpunkt zugunsten der eigentlichen Kernmeldung."""
+    text = re.sub(r"\s+", " ", (title_part or "").strip())
+    if ":" not in text:
+        return text
+    left, right = [p.strip() for p in text.split(":", 1)]
+    if not left or not right:
+        return text
+    hook_prefixes = (
+        "nach ", "bei ", "für ", "mit ", "wegen ", "trotz ", "warum ", "wie ",
+        "erste ausfahrt", "bericht", "exklusiv", "after ", "why ", "how ", "report",
+    )
+    if left.lower().startswith(hook_prefixes) or (len(left) < 28 and len(right) >= len(left)):
+        return right
+    return text
+
+
+def _format_compact_source_line(raw_line: str, max_title_chars: int = 42) -> str:
     line = raw_line.strip()
     m = re.match(r"^-\s*(.+?)\s*\((https?://[^)]+)\)\s*(.*)$", line)
     if not m:
         return line
     title_part, url_part, suffix = m.group(1).strip(), m.group(2).strip(), m.group(3).strip()
-    short_title = _shorten_label(title_part, max_chars=max_title_chars)
+    short_title = _shorten_label(_extract_core_headline(title_part), max_chars=max_title_chars)
     tail = f" {suffix}" if suffix else ""
     return f"- {short_title}: {url_part}{tail}"
 
@@ -1791,8 +1834,7 @@ def _extract_short_topics_from_sources(sources: list[str], max_items: int = 10) 
         title_part = m.group(1).strip() if m else raw.lstrip("- ").strip()
         if not title_part:
             continue
-        head = title_part.split(":", 1)[0].strip() if ":" in title_part and len(title_part.split(":", 1)[0]) >= 8 else title_part
-        topics.append(_shorten_label(head, max_chars=34))
+        topics.append(_shorten_label(_extract_core_headline(title_part), max_chars=34))
     return ", ".join(t for t in topics if t)
 
 
@@ -1983,10 +2025,18 @@ def format_episode_txt(
         header.append(f"{'TITLE' if is_en else 'TITEL'}: {title_tag}")
     if top_articles:
         header.append("TOP STORIES:" if is_en else "TOP-THEMEN:")
-        header.extend(f"- {a['title']} ({a['link']})" for a in top_articles if a.get("link"))
+        header.extend(
+            f"- {a.get('short_title') or a['title']} ({a['link']})"
+            for a in top_articles
+            if a.get("link")
+        )
     if quick_articles:
         header.append("BRIEF NEWS:" if is_en else "KURZ-NEWS:")
-        header.extend(f"- {a['title']} ({a['link']})" for a in quick_articles if a.get("link"))
+        header.extend(
+            f"- {a.get('short_title') or a['title']} ({a['link']})"
+            for a in quick_articles
+            if a.get("link")
+        )
     if header:
         return "\n".join(header) + "\n===\n" + script
     return script
