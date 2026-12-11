@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive.com - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:46:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:03:11 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,19 +17,47 @@
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
     <item>
-      <title>electrive compact - 2026-12-10: Vehicle to grid debut, ultra fast charging in Norway, and market policy shifts</title>
-      <description>Welcome to electrive compact, your e-mobility briefing for December tenth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: major V2G and ultra-fast charging rollouts in Europe, cybersecurity risks in battery manufacturing, autonomous c ...
+      <title>electrive compact - 2026-12-11: EU combustion debate stalls, US auto ban, and BYD flash charging</title>
+      <description>Topics: EU states postpone decision on..., US-Repräsentantenhaus stimmt..., BYD brings Flash Charging to..., Audi Q4 successor, Elektromotorradhersteller..., Eve Energy unveils 100C..., BMW shares insights into Gen6..., German government aims to..., Solaris secures order for 26...
 
 Sources (electrive.com):
-- Elli startet V2G-Angebot für VW, Skoda und Cupra (https://www.electrive.net/2026/12/10/elli-startet-v2g-angebot-fuer-vw-skoda-und-cupra/)
-- BYD bringt Flash Charging nach Norwegen – erster Standort an der E6 (https://www.electrive.net/2026/12/10/byd-bringt-flash-charging-nach-norwegen-erster-standort-an-der-e6/)
-- Cyberangriff bei LG Energy Solution stellt zentrale Werkssteuerung infrage (https://www.electrive.net/2026/12/10/cyberangriff-bei-lg-energy-solution-stellt-zentrale-werkssteuerung-infrage/)
-- Rivian unveils D2 robotaxi for Uber (https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/)
-- Daimler Truck concludes practical trials of GenH2 hydrogen truck (https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/)
-- Must the electric truck wait for grid expansion? (https://www.electrive.com/2026/12/10/must-the-electric-truck-wait-for-grid-expansion/)
-- Norway supports electric heavy-duty transport with three billion Kroner (https://www.electrive.com/2026/12/09/norway-supports-electric-heavy-duty-transport-with-three-billion-kroner/)
-- Pkw-Markt: Stromer überholen in Österreich erstmals Benzin-Hybride (https://www.electrive.net/2026/12/10/pkw-markt-stromer-ueberholen-in-oesterreich-erstmals-benzin-hybride/)
-- US House of Representatives votes for sweeping ban on Chinese cars (https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/)
+- EU states postpone decision on...: https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/
+- US-Repräsentantenhaus stimmt für...: https://www.electrive.net/2026/12/10/us-repraesentantenhaus-stimmt-fuer-weitreichendes-verbot-chinesischer-autos/
+- BYD brings Flash Charging to Norway: https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/
+- Audi Q4 successor: dispute over...: https://www.electrive.com/2026/12/10/audi-q4-successor-dispute-over-commitments-for-zwickau-and-neckarsulm/
+- Elektromotorradhersteller LiveWire...: https://www.electrive.net/2026/12/11/livewire-meldet-insolvenz-an/
+- Eve Energy unveils 100C battery cell...: https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/
+- BMW shares insights into Gen6...: https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/
+- German government aims to simplify...: https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/
+- Solaris secures order for 26...: https://www.electrive.com/2026/12/10/solaris-secures-order-for-26-electric-buses-from-los-angeles/
+
+Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
+      <pubDate>Fri, 11 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-11.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-11.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-11.mp3" type="audio/mpeg" length="4389868" />
+      <itunes:title>electrive compact - 2026-12-11: EU combustion debate stalls, US auto ban, and BYD flash charging</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>5</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:34</itunes:duration>
+    </item>
+    <item>
+      <title>electrive compact - 2026-12-10: Vehicle to grid debut, ultra fast charging in Norway, and market policy shifts</title>
+      <description>Topics: Elli startet V2G-Angebot für..., BYD bringt Flash Charging nach..., Cyberangriff bei LG Energy..., Rivian unveils D2 robotaxi for..., Daimler Truck concludes..., Must the electric truck wait..., Norway supports electric..., Pkw-Markt, US House of Representatives...
+
+Sources (electrive.com):
+- Elli startet V2G-Angebot für VW...: https://www.electrive.net/2026/12/10/elli-startet-v2g-angebot-fuer-vw-skoda-und-cupra/
+- BYD bringt Flash Charging nach...: https://www.electrive.net/2026/12/10/byd-bringt-flash-charging-nach-norwegen-erster-standort-an-der-e6/
+- Cyberangriff bei LG Energy Solution...: https://www.electrive.net/2026/12/10/cyberangriff-bei-lg-energy-solution-stellt-zentrale-werkssteuerung-infrage/
+- Rivian unveils D2 robotaxi for Uber: https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/
+- Daimler Truck concludes practical...: https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/
+- Must the electric truck wait for...: https://www.electrive.com/2026/12/10/must-the-electric-truck-wait-for-grid-expansion/
+- Norway supports electric heavy-duty...: https://www.electrive.com/2026/12/09/norway-supports-electric-heavy-duty-transport-with-three-billion-kroner/
+- Pkw-Markt: Stromer überholen in...: https://www.electrive.net/2026/12/10/pkw-markt-stromer-ueberholen-in-oesterreich-erstmals-benzin-hybride/
+- US House of Representatives votes...: https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/
 
 Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
       <pubDate>Thu, 10 Dec 2026 05:30:00 GMT</pubDate>
@@ -46,18 +74,18 @@ Note: AI-generated briefing based on public RSS reports from electrive.com.</des
     </item>
     <item>
       <title>electrive compact - 2026-12-09: Electric AMG C 53, Norway Truck Subsidies, and Milence Price Cuts</title>
-      <description>Welcome to electrive compact, your e-mobility briefing for December ninth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: the electric Mercedes-AMG C fifty-three, Norway's push for electric heavy-duty transport, and lower truck chargi ...
+      <description>Topics: The electric AMG C 53 starts..., Tesla loses head of battery..., EU designates 19 additional..., Norwegen fördert elektrischen..., VW Board divided over using..., Hydrogen fuel cell trucks, Milence lowers charging prices..., Regionalbus Leipzig launches..., Lithium de France plant to...
 
 Sources (electrive.com):
-- The electric AMG C 53 starts at € 81,991 with a range of up to 666 km (https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/)
-- Tesla loses head of battery production (https://www.electrive.com/2026/12/09/tesla-loses-head-of-battery-production/)
-- EU designates 19 additional strategic raw material projects (https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/)
-- Norwegen fördert elektrischen Schwerverkehr mit drei Milliarden Kronen (https://www.electrive.net/2026/12/09/norwegen-foerdert-elektrischen-schwerverkehr-mit-drei-milliarden-kronen/)
-- VW Board divided over using Chinese software for European models (https://www.electrive.com/2026/12/09/vw-board-divided-over-using-chinese-software-for-european-models/)
-- Hydrogen fuel cell trucks: H2Haul project draws to an end after eight years (https://www.electrive.com/2026/12/08/hydrogen-fuel-cell-trucks-h2haul-project-draws-to-an-end-after-eight-years/)
-- Milence lowers charging prices in Germany and France (https://www.electrive.com/2026/12/08/milence-lowers-charging-prices-in-germany-and-france/)
-- Regionalbus Leipzig launches nine eCitaro buses and new electric depot (https://www.electrive.com/2026/12/09/regionalbus-leipzig-launches-nine-ecitaro-buses-and-new-electric-depot/)
-- Lithium de France plant to launch production in 2028 (https://www.electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028/)
+- The electric AMG C 53 starts at €...: https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/
+- Tesla loses head of battery production: https://www.electrive.com/2026/12/09/tesla-loses-head-of-battery-production/
+- EU designates 19 additional...: https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/
+- Norwegen fördert elektrischen...: https://www.electrive.net/2026/12/09/norwegen-foerdert-elektrischen-schwerverkehr-mit-drei-milliarden-kronen/
+- VW Board divided over using Chinese...: https://www.electrive.com/2026/12/09/vw-board-divided-over-using-chinese-software-for-european-models/
+- Hydrogen fuel cell trucks: H2Haul...: https://www.electrive.com/2026/12/08/hydrogen-fuel-cell-trucks-h2haul-project-draws-to-an-end-after-eight-years/
+- Milence lowers charging prices in...: https://www.electrive.com/2026/12/08/milence-lowers-charging-prices-in-germany-and-france/
+- Regionalbus Leipzig launches nine...: https://www.electrive.com/2026/12/09/regionalbus-leipzig-launches-nine-ecitaro-buses-and-new-electric-depot/
+- Lithium de France plant to launch...: https://www.electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028/
 
 Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
       <pubDate>Wed, 09 Dec 2026 05:30:00 GMT</pubDate>
@@ -74,18 +102,18 @@ Note: AI-generated briefing based on public RSS reports from electrive.com.</des
     </item>
     <item>
       <title>electrive compact - 2026-12-08: Audi restructuring, Canada holds subsidies, and BYD plans Brazil battery hub</title>
-      <description>Welcome to electrive compact, your e-mobility briefing for December eighth, twenty twenty-six, based on reporting from electrive.com and electrive.net. Coming up today: Audi's restructuring and US plant plans, Canada's decision to preserve EV subsidies, and BYD's major battery in ...
+      <description>Topics: Michigan gets approval to..., Polektra takes over..., EU research project to explore..., Toyota to expand electric..., Canada will not reduce EV..., BYD likely to build new..., ‘Operation Clear-Cut’, BMW iX apparently facing the..., Kia PV5 Cargo jetzt auch als...
 
 Sources (electrive.com):
-- Michigan gets approval to invest remaining $51m in EV charging network (https://www.electrive.com/2026/12/08/michigan-gets-approval-to-invest-remaining-51m-in-ev-charging-network/)
-- Polektra takes over Designwerk’s mobile DC chargers (https://www.electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers/)
-- EU research project to explore LMFP battery technology (https://www.electrive.com/2026/12/08/eu-research-project-to-explore-lmfp-battery-technology/)
-- Toyota to expand electric Hilux production to Argentina (https://www.electrive.com/2026/12/08/toyota-to-expand-electric-hilux-production-to-argentina/)
-- Canada will not reduce EV incentives in 2027 after all (https://www.electrive.com/2026/12/08/canada-will-not-reduce-ev-incentives-in-2027-after-all/)
-- BYD likely to build new battery plant in Brazil (https://www.electrive.com/2026/12/08/byd-likely-to-build-new-battery-plant-in-brazil/)
-- ‘Operation Clear-Cut’: Works Council hits back at Audi’s cost-cutting drive (https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/)
-- BMW iX apparently facing the end of production (https://www.electrive.com/2026/12/07/bmw-ix-apparently-facing-the-end-of-production/)
-- Kia PV5 Cargo jetzt auch als Hochdachvariante L2H2 (https://www.electrive.net/2026/12/08/kia-pv5-cargo-jetzt-auch-als-hochdach-variante-l2h2/)
+- Michigan gets approval to invest...: https://www.electrive.com/2026/12/08/michigan-gets-approval-to-invest-remaining-51m-in-ev-charging-network/
+- Polektra takes over Designwerk’s...: https://www.electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers/
+- EU research project to explore LMFP...: https://www.electrive.com/2026/12/08/eu-research-project-to-explore-lmfp-battery-technology/
+- Toyota to expand electric Hilux...: https://www.electrive.com/2026/12/08/toyota-to-expand-electric-hilux-production-to-argentina/
+- Canada will not reduce EV incentives...: https://www.electrive.com/2026/12/08/canada-will-not-reduce-ev-incentives-in-2027-after-all/
+- BYD likely to build new battery...: https://www.electrive.com/2026/12/08/byd-likely-to-build-new-battery-plant-in-brazil/
+- ‘Operation Clear-Cut’: Works Council...: https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/
+- BMW iX apparently facing the end of...: https://www.electrive.com/2026/12/07/bmw-ix-apparently-facing-the-end-of-production/
+- Kia PV5 Cargo jetzt auch als...: https://www.electrive.net/2026/12/08/kia-pv5-cargo-jetzt-auch-als-hochdach-variante-l2h2/
 
 Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
       <pubDate>Tue, 08 Dec 2026 05:30:00 GMT</pubDate>
@@ -102,18 +130,18 @@ Note: AI-generated briefing based on public RSS reports from electrive.com.</des
     </item>
     <item>
       <title>electrive compact - 2026-12-07: Global Battery Trends, Mercedes Investments, and EU Tariff Proposals</title>
-      <description>Welcome to electrive compact, your e-mobility briefing for December seventh, twenty twenty-six, based on reporting from electrive.com. Coming up today: global battery market shifts, major European policy and investment moves, and expanding charging networks across Europe and Asia ...
+      <description>Topics: Honda integrates four charging..., NIO significantly boosts sales..., Mini chief takes up seat on..., Moya opens charging corridor..., Battery prices rise by five..., Cyberattack on LG Energy..., Mercedes pledges billions to..., EU Commission seeks to avoid..., UK BEV registrations reached...
 
 Sources (electrive.com):
-- Honda integrates four charging networks into app ahead of first Indian EV launch (https://www.electrive.com/2026/12/07/honda-integrates-four-charging-networks-into-app-ahead-of-first-indian-ev-launch/)
-- NIO significantly boosts sales and revenue as it approaches profitability (https://www.electrive.com/2026/12/07/nio-significantly-boosts-sales-and-revenue-as-it-approaches-profitability/)
-- Mini chief takes up seat on Porsche sales board (https://www.electrive.com/2026/12/07/mini-chief-takes-up-seat-on-porsche-sales-board/)
-- Moya opens charging corridor for electric trucks in Poland (https://www.electrive.com/2026/12/07/moya-opens-charging-corridor-for-electric-trucks-in-poland/)
-- Battery prices rise by five per cent in 2026 (https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/)
-- Cyberattack on LG Energy Solution sees battery production grind to a halt (https://www.electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt/)
-- Mercedes pledges billions to German plants (https://www.electrive.com/2026/12/07/mercedes-pledges-billions-to-german-plants/)
-- EU Commission seeks to avoid Brexit tariffs on EVs (https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/)
-- UK BEV registrations reached record 34.3 per cent market share in November (https://www.electrive.com/2026/12/04/uk-bev-registrations-reached-record-34-3-per-cent-market-share-in-november/)
+- Honda integrates four charging...: https://www.electrive.com/2026/12/07/honda-integrates-four-charging-networks-into-app-ahead-of-first-indian-ev-launch/
+- NIO significantly boosts sales and...: https://www.electrive.com/2026/12/07/nio-significantly-boosts-sales-and-revenue-as-it-approaches-profitability/
+- Mini chief takes up seat on Porsche...: https://www.electrive.com/2026/12/07/mini-chief-takes-up-seat-on-porsche-sales-board/
+- Moya opens charging corridor for...: https://www.electrive.com/2026/12/07/moya-opens-charging-corridor-for-electric-trucks-in-poland/
+- Battery prices rise by five per cent...: https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/
+- Cyberattack on LG Energy Solution...: https://www.electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt/
+- Mercedes pledges billions to German...: https://www.electrive.com/2026/12/07/mercedes-pledges-billions-to-german-plants/
+- EU Commission seeks to avoid Brexit...: https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/
+- UK BEV registrations reached record...: https://www.electrive.com/2026/12/04/uk-bev-registrations-reached-record-34-3-per-cent-market-share-in-november/
 
 Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
       <pubDate>Mon, 07 Dec 2026 05:30:00 GMT</pubDate>
