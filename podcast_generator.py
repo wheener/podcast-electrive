@@ -702,7 +702,7 @@ def clean_solo_script(raw_text: str) -> str:
         line = accidental_speaker_re.sub("", line)
         if re.fullmatch(r"[-*_•·\s]+", line):
             continue
-        if re.match(r"^(?:hier ist das .*skript|here is the .*script)\s*:?$", line, re.IGNORECASE):
+        if re.match(r"^(?:hier ist das .*skript|here is the .*script)\b.*:?$", line, re.IGNORECASE):
             continue
         line = line.replace("–", "-").replace("—", "-").replace("•", "-").replace("·", "-")
         line = re.sub(r"\bID\.\s*", "ID ", line)
@@ -851,7 +851,7 @@ YOUR TASK:
 3. Open with a strictly 2-sentence Intro: sentence 1 is the greeting ("Welcome to electrive compact, your e-mobility briefing for {datum_words}, based on reporting from electrive.com and electrive.net."), and sentence 2 is one crisp topic-overview sentence naming the 3 to 4 key topics of today's episode directly before story 1.
 4. Start your response with exactly these two metadata lines:
    SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
-   TITLE: Crisp episode title (50 - 80 characters)
+   TITLE: Crisp episode title with normal digits (e.g. "AMG C 53", 50 - 80 chars - NEVER spell out numbers in TITLE)
 5. Do NOT use any bracketed markers ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) or chimes. Instead, open story 2 onward with a natural spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...").
 6. Mention "electrive.com" / "electrive.net" only once in the brief intro and once in the short AI-disclosure outro ("This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive.com and electrive.net are in the show notes. Until next time.").
 7. Spell out numbers, dates, currencies, and units cleanly in English words where helpful for natural TTS delivery.
@@ -883,7 +883,7 @@ DEINE AUFGABE:
 3. Beginne mit genau einem 2-Satz-Intro: Satz 1 ist die Begrüßung ("Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den {datum_worte}, auf Basis der Meldungen von electrive.net und electrive.com."), und Satz 2 ist ein knapper Themen-Überblickssatz mit den 3 bis 4 wichtigsten Schlagworten der heutigen Ausgabe direkt vor Meldung 1.
 4. Beginne exakt mit diesen zwei Metadaten-Zeilen:
    AUSWAHL: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
-   TITEL: Präziser Episodentitel (50 - 80 Zeichen)
+   TITEL: Präziser Episodentitel mit normalen Ziffern (z. B. "AMG C 53", 50 - 80 Zeichen - Zahlen im TITEL NICHT ausschreiben)
 5. Setze KEINE eckigen Struktur-Marker ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) und keine Chimes. Beginne ab Meldung 2 jede Meldung mit einer klaren sprachlichen Themen-Überleitung am Satzanfang (z. B. "Weiter zu Siemens: ...", "Nächstes Thema: ...").
 6. Nenne "electrive.net" / "electrive.com" nur einmal im kurzen Intro und einmal im kurzen Outro inklusive KI-Hinweis ("Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln stehen in den Shownotes. Bis zur nächsten Ausgabe.").
 7. Verwende echte deutsche Umlaute (ä, ö, ü, ß) und schreibe alle Zahlen, Modellziffern ("BMW iX Vier", "Xpeng L null drei"), Einheiten, Beträge und Daten als Wörter aus.
@@ -1765,8 +1765,39 @@ def prepare_cover_in_docs(docs_dir: Path = Path("docs")) -> str:
     return existing[0].name if existing else "cover.jpg"
 
 
+def _shorten_label(text: str, max_chars: int = 40) -> str:
+    clean = re.sub(r"\s+", " ", (text or "").strip())
+    if len(clean) <= max_chars:
+        return clean
+    cut = clean[: max_chars - 3].rsplit(" ", 1)[0].strip()
+    return (cut or clean[: max_chars - 3]).rstrip(" ,;:-") + "..."
+
+
+def _format_compact_source_line(raw_line: str, max_title_chars: int = 40) -> str:
+    line = raw_line.strip()
+    m = re.match(r"^-\s*(.+?)\s*\((https?://[^)]+)\)\s*(.*)$", line)
+    if not m:
+        return line
+    title_part, url_part, suffix = m.group(1).strip(), m.group(2).strip(), m.group(3).strip()
+    short_title = _shorten_label(title_part, max_chars=max_title_chars)
+    tail = f" {suffix}" if suffix else ""
+    return f"- {short_title}: {url_part}{tail}"
+
+
+def _extract_short_topics_from_sources(sources: list[str], max_items: int = 10) -> str:
+    topics: list[str] = []
+    for raw in sources[:max_items]:
+        m = re.match(r"^-\s*(.+?)\s*\((https?://[^)]+)\)", raw.strip())
+        title_part = m.group(1).strip() if m else raw.lstrip("- ").strip()
+        if not title_part:
+            continue
+        head = title_part.split(":", 1)[0].strip() if ":" in title_part and len(title_part.split(":", 1)[0]) >= 8 else title_part
+        topics.append(_shorten_label(head, max_chars=34))
+    return ", ".join(t for t in topics if t)
+
+
 def parse_episode_txt(txt_path: Path, lang: str = "de") -> tuple[str, str]:
-    """Liest Titel und Shownotes/Quellen aus einer gespeicherten .txt-Datei."""
+    """Liest Titel und kompakte Shownotes (kommagetrennte Themen + gekürzte Links) aus .txt."""
     if not txt_path.exists():
         return "", ""
     cfg = get_lang_config(lang)
@@ -1775,28 +1806,32 @@ def parse_episode_txt(txt_path: Path, lang: str = "de") -> tuple[str, str]:
 
     content = txt_path.read_text(encoding="utf-8").strip()
     title = ""
+    topics_line = ""
     sources: list[str] = []
-    body = content
 
     if "===" in content:
-        meta, body = content.split("===", 1)
+        meta, _ = content.split("===", 1)
         for line in meta.splitlines():
             if line.startswith("TITEL:"):
                 title = line.replace("TITEL:", "", 1).strip()
             elif line.startswith("TITLE:"):
                 title = line.replace("TITLE:", "", 1).strip()
+            elif line.startswith(("THEMEN:", "TOPICS:")):
+                topics_line = line.split(":", 1)[1].strip()
             elif line.startswith("- ") or line.startswith("http"):
                 sources.append(line.strip())
 
-    clean_body = re.sub(r"\[(KAPITEL|NEWS_TRENNER|KURZNEWS_START|KURZ_TRENNER)\]", "", body).strip()
-    preview = re.sub(r"\s+", " ", clean_body)[:280].strip()
-    if len(clean_body) > 280:
-        preview += " ..."
+    if not topics_line and sources:
+        topics_line = _extract_short_topics_from_sources(sources)
 
-    desc_parts = [preview]
+    desc_parts: list[str] = []
+    if topics_line:
+        label = "Topics:" if is_en else "Themen:"
+        desc_parts.append(f"{label} {topics_line}")
     if sources:
         src_heading = f"Sources ({source_domain}):" if is_en else f"Quellen ({source_domain}):"
-        desc_parts.append(src_heading + "\n" + "\n".join(sources))
+        compact_sources = [_format_compact_source_line(s) for s in sources]
+        desc_parts.append(src_heading + "\n" + "\n".join(compact_sources))
     notice = (
         f"Note: AI-generated briefing based on public RSS reports from {source_domain}."
         if is_en

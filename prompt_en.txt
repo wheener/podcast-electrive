@@ -36,10 +36,11 @@ No split between Top Stories and Brief News, and no chimes inside the episode:
 [STRICT OUTPUT FORMAT]
 1. Start the response with exactly these two metadata lines:
    SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9
-   TITLE: Short, precise episode title (50 - 80 characters, without quotes)
+   TITLE: Short, precise episode title using normal digits and model codes (e.g. "AMG C 53", 50 - 80 characters, without quotes - do NOT spell out numbers in TITLE)
 2. Follow immediately with pure spoken text - no speaker prefixes, no bracketed markers, and no Markdown.
 
 [TTS PRONUNCIATION RULES]
+(Apply ONLY to the spoken script body, NEVER to the TITLE metadata line!)
 - Spell out numbers, currencies, percentages, dates, and units cleanly in words where helpful:
   - "thirty-four million US dollars" instead of "$34M"
   - "twenty twenty-six" instead of "2026"

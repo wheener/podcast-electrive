@@ -36,10 +36,11 @@ Keine Trennung mehr zwischen Hauptmeldungen und Kurz-News, und keine Chimes inne
 [STRIKTES AUSGABEFORMAT]
 1. Beginne die Antwort exakt mit diesen zwei Metadaten-Zeilen:
    AUSWAHL: 1, 2, 3, 4, 5, 6, 7, 8, 9
-   TITEL: Kurzer, präziser Episodentitel (50 - 80 Zeichen, ohne Anführungszeichen)
+   TITEL: Kurzer, präziser Episodentitel in normaler Schreibweise mit Ziffern (z. B. "AMG C 53", 50 - 80 Zeichen, ohne Anführungszeichen - Zahlen hier NICHT ausschreiben)
 2. Danach folgt direkt der reine Sprechtext ohne Sprecher-Präfixe, ohne Struktur-Marker und ohne Markdown (kein Fett, keine Sternchen, keine Überschriften, keine Listen).
 
 [UMLAUTE UND AUSSPRACHE]
+(Diese Regeln gelten NUR für den Sprechtext, NICHT für die Metadaten-Zeile TITEL!)
 - Verwende immer echte deutsche Umlaute (ä, ö, ü, ß), niemals ae, oe, ue oder ss
 - Schreibe alle Zahlen, Jahreszahlen, Beträge und Daten als deutsche Wörter aus:
   - "vierunddreißig Millionen US-Dollar" statt "34 Mio. $"

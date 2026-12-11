@@ -242,8 +242,11 @@ class ElectrivePipelineTests(unittest.TestCase):
             items = root.findall("./channel/item")
             self.assertEqual(len(items), 1)
             self.assertIn("Alpitronic baut in den USA", items[0].findtext("title"))
-            self.assertIn("https://www.electrive.net/test", items[0].findtext("description"))
-            self.assertIn("https://www.electrive.net/kurz", items[0].findtext("description"))
+            desc_de = items[0].findtext("description")
+            self.assertNotIn("Willkommen bei electrive kompakt", desc_de)
+            self.assertIn("Themen:", desc_de)
+            self.assertIn("https://www.electrive.net/test", desc_de)
+            self.assertIn("https://www.electrive.net/kurz", desc_de)
 
             docs_en = Path(tmp) / "docs_en"
             ep_en = docs_en / "episodes"
