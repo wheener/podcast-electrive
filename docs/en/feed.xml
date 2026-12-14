@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive.com - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:54:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:19:52 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-14: China NEV Record, VW ID.7 Price Cut, and Magnet-Free Motor</title>
+      <description>Topics: China NEV sales record, VW ID.7 UK price cut, Lidl Spain charging expansion, Ionity Plug and Charge Austria, BorgWarner magnet-free motor, Lithium-sulphur battery boost, VW Dresden chip development, Engie Vianeo truck charging, Germany grid connection package, LiveWire Chapter 11 bankruptcy
+
+Sources (electrive.com):
+- China NEV sales record: https://www.electrive.com/2026/12/11/china-record-2-million-bevs-and-phevs-sold-in-a-single-month/
+- VW ID.7 UK price cut: https://www.electrive.com/2026/12/11/vw-uk-cuts-id-7-prices-by-up-to-5750-swerving-added-ev-taxes/
+- Lidl Spain charging expansion: https://www.electrive.com/2026/12/12/over-2500-charging-points-lidl-partners-with-iberdrola-and-bp-pulse/
+- Ionity Plug and Charge Austria: https://www.electrive.com/2026/12/12/ionity-introduces-plug-charge-direct-in-austria/
+- BorgWarner magnet-free motor: https://www.electrive.com/2026/12/12/ornl-and-borgwarner-develop-brushless-magnet-free-electric-motor/
+- Lithium-sulphur battery boost: https://www.electrive.com/2026/12/11/researchers-increase-energy-density-of-solid-state-lithium-sulphur-batteries/
+- VW Dresden chip development: https://www.electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles/
+- Engie Vianeo truck charging: https://www.electrive.net/2026/12/11/engie-vianeo-errichtet-30-e-lkw-ladepunkte-bei-euro-rastpark/
+- Germany grid connection package: https://www.electrive.net/2026/12/11/netzanschlusspaket-ladeanbieter/
+- LiveWire Chapter 11 bankruptcy: https://www.electrive.com/2026/12/11/electric-motorcycle-manufacturer-livewire-files-for-bankruptcy/
+
+Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
+      <pubDate>Mon, 14 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-14.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-14.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-14.mp3" type="audio/mpeg" length="3930531" />
+      <itunes:title>electrive compact - 2026-12-14: China NEV Record, VW ID.7 Price Cut, and Magnet-Free Motor</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>6</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:06</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-11: EU combustion debate stalls, US auto ban, and BYD flash charging</title>
       <description>Topics: EU states postpone decision on..., US-Repräsentantenhaus stimmt..., BYD brings Flash Charging to..., dispute over commitments for..., Elektromotorradhersteller..., Eve Energy unveils 100C..., BMW shares insights into Gen6..., German government aims to..., Solaris secures order for 26...

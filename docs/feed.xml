@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive.net - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:54:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:18:33 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 14.12.2026: Netzanschlusspaket, VW-Chips aus Dresden und elektrische C-Klasse</title>
+      <description>Themen: BYD Sealion 7 im Test, Magnetfreier E-Motor von..., Lidl baut Ladenetz in Spanien aus, VW entwickelt Chips in Dresden, Engie baut E-Lkw-Lader, Bundestag beschließt..., Rekordabsatz bei E-Autos in China, Elektrische C-Klasse ab 55.097..., VW senkt ID.7-Preise in..., Regierung vereinfacht...
+
+Quellen (electrive.net):
+- BYD Sealion 7 im Test: https://www.electrive.net/2026/12/13/byd-sealion-7-im-test-500-wltp-kilometer-zum-kampfpreis/
+- Magnetfreier E-Motor von BorgWarner: https://www.electrive.net/2026/12/12/ornl-borgwarner-magnetfreien-motor/
+- Lidl baut Ladenetz in Spanien aus: https://www.electrive.net/2026/12/11/ueber-2-500-ladepunkte-lidl-filialen-in-spanien-kooperieren-mit-iberdrola-und-bp-pulse/
+- VW entwickelt Chips in Dresden: https://www.electrive.net/2026/12/11/vw-plant-in-dresden-eigene-chip-entwicklung-fuer-softwaredefinierte-fahrzeuge/
+- Engie baut E-Lkw-Lader: https://www.electrive.net/2026/12/11/engie-vianeo-errichtet-30-e-lkw-ladepunkte-bei-euro-rastpark/
+- Bundestag beschließt Netzanschlusspaket: https://www.electrive.net/2026/12/11/netzanschlusspaket-ladeanbieter/
+- Rekordabsatz bei E-Autos in China: https://www.electrive.net/2026/12/11/erstmals-mehr-als-2-millionen-bev-und-phev-aus-china-in-einem-monat-abgesetzt/
+- Elektrische C-Klasse ab 55.097 Euro: https://www.electrive.net/2026/12/11/neuer-einstieg-in-die-elektrische-c-klasse-c-200-ab-55-097-euro/
+- VW senkt ID.7-Preise in Großbritannien: https://www.electrive.com/2026/12/11/vw-uk-cuts-id-7-prices-by-up-to-5750-swerving-added-ev-taxes/
+- Regierung vereinfacht autonomes Fahren: https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.net.</description>
+      <pubDate>Mon, 14 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-14.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-14.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/episodes/2026-12-14.mp3" type="audio/mpeg" length="4365208" />
+      <itunes:title>electrive kompakt - 14.12.2026: Netzanschlusspaket, VW-Chips aus Dresden und elektrische C-Klasse</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>6</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:33</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 11.12.2026: LiveWire insolvent, Audi-Streit um Q4-Nachfolger und BYD-Schnellladen</title>
       <description>Themen: Elektromotorradhersteller..., Jüngster Honda-Chef seit über..., Rivian stellt Robotaxi D2 für..., Solaris erhält Auftrag über 26..., Bund will autonomes Fahren im..., Streit um Zusagen für Zwickau..., BYD brings Flash Charging to..., EU states postpone decision on..., Must the electric truck wait..., US House of Representatives...
