@@ -35,8 +35,16 @@ Automatisierter Solo-KI-Podcast auf Deutsch und Englisch auf Basis von `electriv
    python -m unittest discover -s tests -v
    ```
 
+## API-Keys erstellen
+
+- **`GEMINI_API_KEY`:** in Google AI Studio (https://aistudio.google.com/apikey) neuen API-Key erzeugen
+- **`GOOGLE_CLOUD_TTS_JSON`:** in Google Cloud Console (https://console.cloud.google.com) im Projekt `speech2text-324420` unter **APIs & Dienste** die **Cloud Text-to-Speech API** aktivieren, dann unter **IAM & Verwaltung -> Dienstkonten** einen JSON-Schlüssel erstellen und den gesamten JSON-Inhalt als Secret (oder einzeilig in `.env`) hinterlegen
+- **`CLAUDE_API_KEY` (optional):** nur bei `LLM_PROVIDER=claude` über https://console.anthropic.com
+- **`PODCAST_EMAIL` (optional):** Kontakt-E-Mail für `<itunes:owner>` im RSS-Feed
+
 ## GitHub-Automatisierung
 
 - **Zeitplan:** `.github/workflows/daily_podcast.yml` startet Mo - Fr um `03:23 UTC` (`--lang all`)
-- **Secrets:** `GEMINI_API_KEY`, `GOOGLE_CLOUD_TTS_JSON`, optional `PODCAST_EMAIL` (für `<itunes:owner>`)
+- **Secrets:** `GEMINI_API_KEY`, `GOOGLE_CLOUD_TTS_JSON`, optional `PODCAST_EMAIL`
 - **GitHub Pages:** Branch `main`, Ordner `/docs`
+- **Chirp-3-Verbrauch:** Google Cloud Console -> Abrechnung -> Billing Account -> Berichte (Filter: Cloud Text-to-Speech API, Free-Tier-Abzüge ausblenden) sowie `chirp_chars` in `docs(/en)/memory.json`
