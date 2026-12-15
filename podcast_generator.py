@@ -1,15 +1,15 @@
 """
-electrive kompakt / electrive compact - Zweisprachiger KI-Podcast (DE & EN)
----------------------------------------------------------------------------
+electrive kompakt / compact - Zweisprachiger KI-Podcast (DE & EN)
+-----------------------------------------------------------------
 Ablauf:
   1. Datenbank laden (docs/memory.json bzw. docs/en/memory.json) - 30-Tage-Sperrfrist
-  2. Aktuelle News aus electrive.net/feed/ (DE) oder electrive.com/feed/ (EN) abrufen
+  2. Aktuelle News aus electrive.net/feed/ und electrive.com/feed/ abrufen und deduplizieren
   3. Moderations-Richtlinien (prompt.txt / prompt_en.txt) & Faktenbasis laden
-  4. KI (Gemini 3.6 Flash, optional Claude) wählt 5 Top-Meldungen plus
-     5 - 6 Kurz-News mit flüssigen sprachlichen Überleitungen (4 - 5,5 Min.)
+  4. KI (gemini-4-hydrogen mit Fallback-Kette, optional Claude) wählt 8 - 10 Meldungen
+     inkl. 5-Tage-DE/EN-Sperrliste und dynamischer Länge nach Artikel-Substanz
   5. Chirurgische Faktencheck-Schleife gegen Originalartikel und Faktenbasis
-  6. Audio in max. 2 TTS-Calls (MAX_CHUNK_BYTES=3500) über Gemini 3.8 TTS (DE: flash-tts,
-     EN: flash-lite-tts, Fallback: Edge-TTS) mit optionalem section_chime vor Kurz-News
+  6. Audio-Synthese über Google Cloud Chirp 3 HD (inkl. pronunciations_de.json)
+     mit Fallback auf Gemini TTS und Edge-TTS
   7. Mastering mit SPEECH_SPEED (atempo) + Jingle + loudnorm + docs(/en)/feed.xml
 """
 
