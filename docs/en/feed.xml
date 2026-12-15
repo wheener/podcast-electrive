@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive.com - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:43:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:18:38 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-15: UK Auto Policy, Hyundai Czech Investment, and Munich Charging Tender</title>
+      <description>Topics: UK Auto Policy, Hyundai Czech Plant, Tesla Cybercab Grünheide, Nissan US Plant, Munich Charging Tender, Be.EV BYD Chargers, Electrify America Uber, Battery Rapid Test, CATL Changan Swap, Karsan Italy Buses
+
+Sources (electrive.com):
+- UK Auto Policy: https://www.electrive.com/2026/12/14/uk-likely-to-set-new-guardrails-around-automotive-policy/
+- Hyundai Czech Plant: https://www.electrive.com/2026/12/14/hyundai-to-invest-e820-million-in-czech-plant/
+- Tesla Cybercab Grünheide: https://www.electrive.com/2026/12/14/tesla-prepares-for-cybercab-production-in-grunheide/
+- Nissan US Plant: https://www.electrive.com/2026/12/14/nissan-converts-former-us-ev-plant-into-hub-for-v6-suvs-and-trucks/
+- Munich Charging Tender: https://www.electrive.com/2026/12/14/munich-tenders-2650-charging-points/
+- Be.EV BYD Chargers: https://www.electrive.com/2026/12/14/be-ev-to-deploy-byd-flash-chargers-across-the-uk/
+- Electrify America Uber: https://www.electrive.com/2026/12/14/electrify-america-brings-fast-charging-into-uber-driver-app/
+- Battery Rapid Test: https://www.electrive.com/2026/12/14/residual-capacity-of-battery-cells-researchers-develop-3-minute-rapid-test/
+- CATL Changan Swap: https://www.electrive.com/2026/12/14/catl-and-changan-join-forces-on-battery-swapping/
+- Karsan Italy Buses: https://www.electrive.com/2026/12/14/karsan-secures-new-electric-bus-framework-contracts-in-italy/
+
+Note: AI-generated briefing based on public RSS reports from electrive.com.</description>
+      <pubDate>Tue, 15 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-15.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-15.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-15.mp3" type="audio/mpeg" length="3701907" />
+      <itunes:title>electrive compact - 2026-12-15: UK Auto Policy, Hyundai Czech Investment, and Munich Charging Tender</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>7</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>03:51</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-14: China NEV Record, VW ID.7 Price Cut, and Magnet-Free Motor</title>
       <description>Topics: China NEV sales record, VW ID.7 UK price cut, Lidl Spain charging expansion, Ionity Plug and Charge Austria, BorgWarner magnet-free motor, Lithium-sulphur battery boost, VW Dresden chip development, Engie Vianeo truck charging, Germany grid connection package, LiveWire Chapter 11 bankruptcy
