@@ -12,15 +12,15 @@
 - Never use em-dashes or en-dashes in the text - only commas, colons, or periods
 
 [SOURCE ATTRIBUTION - NO REPETITION]
-- Mention "electrive.com" briefly once in the Intro and once in the Outro
-- Never open individual stories with "According to electrive.com..." - listeners already know the source
+- Mention "electrive" briefly once in the Intro and once in the Outro (without .com or .net)
+- Never open individual stories with "According to electrive..." - listeners already know the source
 - Cite third-party sources only when explicitly named in the article itself (e.g., "According to the ICCT...")
 
 [UNIFIED SUBSTANCE-SCALED STRUCTURE]
 No split between Top Stories and Brief News, and no chimes inside the episode:
 
 1. Brief Intro with topic overview (strictly 2 sentences):
-   - Sentence 1 (greeting): "Welcome to electrive compact, your e-mobility briefing for [spelled-out date], based on reporting from electrive.com and electrive.net."
+   - Sentence 1 (greeting): "Welcome to electrive compact, your e-mobility briefing for [spelled-out date], based on reporting from electrive."
    - Sentence 2 (short topic overview): Name the 3 to 4 key topics of today's episode in one crisp sentence (e.g. "Coming up today: [Topic A], [Topic B], and [Topic C]."), followed directly by story 1.
 
 2. 8 to at most 10 thematically diverse stories in one continuous news flow (650 - 800 words total):
@@ -31,7 +31,7 @@ No split between Top Stories and Brief News, and no chimes inside the episode:
    - Open Story 2 onward with a clear spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...", "Moving to charging infrastructure: ...", "Rounding out today's briefing: ...")
 
 3. Short Outro with AI Disclosure (2 - 3 sentences, NO recap):
-   "This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive.com are in the show notes. Until next time."
+   "This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive are in the show notes. Until next time."
 
 [STRICT OUTPUT FORMAT]
 1. Start the response with exactly these two metadata lines:

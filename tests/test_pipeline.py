@@ -193,13 +193,29 @@ class ElectrivePipelineTests(unittest.TestCase):
             self.assertEqual(set(item.keys()), {"phrase", "phoneticEncoding", "pronunciation"})
             self.assertEqual(item["phoneticEncoding"], "PHONETIC_ENCODING_IPA")
 
-        sample = "BYD-Pläne und der VW ID. Cross mit NACS, aber keine Idee, kein Event und keine GmbH."
+        sample = "Willkommen bei electrive kompakt: BYD-Pläne und der VW ID. Cross mit NACS, aber keine Idee, kein Event und keine GmbH."
         matched_phrases = {m["phrase"] for m in pg.select_matching_pronunciations(sample, entries)}
+        self.assertIn("electrive", matched_phrases)
         self.assertIn("BYD", matched_phrases)
         self.assertIn("ID", matched_phrases)
         self.assertIn("NACS", matched_phrases)
         self.assertNotIn("EV", matched_phrases)
         self.assertNotIn("GM", matched_phrases)
+
+    def test_recent_archive_titles_blocklist(self):
+        today = datetime.date.today().isoformat()
+        old_date = (datetime.date.today() - datetime.timedelta(days=12)).isoformat()
+        memory = {
+            "archive": [
+                {"title": "Alter Artikel", "date": old_date},
+                {"title": "Bund will autonomes Fahren erleichtern", "date": today},
+                {"title": "BYD bringt Flash Charging nach Norwegen", "date": today},
+            ]
+        }
+        recent = pg.get_recent_archive_titles(memory, days=5)
+        self.assertEqual(len(recent), 2)
+        self.assertTrue(any("autonomes Fahren" in r for r in recent))
+        self.assertFalse(any("Alter Artikel" in r for r in recent))
 
     def test_merge_and_dedupe_cross_language_articles(self):
         primary = [

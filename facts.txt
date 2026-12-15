@@ -13,7 +13,7 @@
 - LFP (Lithium-Eisenphosphat): Kobalt- und nickelfreie Zellchemie, kostengünstiger und zyklenfest, geringere Energiedichte als NMC
 - NMC (Nickel-Mangan-Kobalt): Hohe Energiedichte, weit verbreitet bei Langstrecken-Pkw und Nutzfahrzeugen
 - Natrium-Ionen (Sodium-Ion): Rohstoffunkritisch ohne Lithium, geeignet für Einstiegsfahrzeuge und stationäre Speicher
-- Zellformate: Rundzelle (zum Beispiel vierundsechzig-achtzig oder sechsundvierzig-einhundertzwanzig), prismatische Zelle, Pouch-Zelle
+- Zellformate: Rundzelle (zum Beispiel sechsundvierzig-achtzig oder sechsundvierzig-einhundertzwanzig), prismatische Zelle, Pouch-Zelle
 - EU-Batterieverordnung: Verpflichtender digitaler Batteriepass für Industrie- und Traktionsbatterien ab zweitausendsiebenundzwanzig
 
 [REGULIERUNG UND POLITIK DEUTSCHLAND / EU]

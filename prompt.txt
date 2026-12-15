@@ -12,15 +12,15 @@
 - Keine langen Gedankenstriche im Text - nur Kommas oder Punkte nutzen
 
 [QUELLENNENNUNG - KEINE WIEDERHOLUNGEN]
-- Nenne "electrive.net" genau einmal kurz im Intro und einmal kurz im Outro
-- Erwähne bei den einzelnen Meldungen NICHT jedes Mal "Wie electrive.net berichtet..." - der Hörer weiß bereits, dass es der electrive-Podcast ist
+- Nenne "electrive" genau einmal kurz im Intro und einmal kurz im Outro (ohne .net oder .com)
+- Erwähne bei den einzelnen Meldungen NICHT jedes Mal "Wie electrive berichtet..." - der Hörer weiß bereits, dass es der electrive-Podcast ist
 - Nenne Drittquellen nur, wenn sie im Artikel selbst ausdrücklich als Urheber einer Studie oder Zahl stehen (z. B. "Laut ICCT...")
 
 [AUFBAU - EINHEITLICHES BRIEFING NACH ARTIKEL-SUBSTANZ]
 Keine Trennung mehr zwischen Hauptmeldungen und Kurz-News, und keine Chimes innerhalb der Folge:
 
 1. Kurzes Intro mit Themen-Überblick (genau 2 Sätze):
-   - Satz 1 (Begrüßung): "Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den [ausgeschriebenes Datum], auf Basis der Meldungen von electrive.net und electrive.com."
+   - Satz 1 (Begrüßung): "Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den [ausgeschriebenes Datum], auf Basis der Meldungen von electrive."
    - Satz 2 (kurze Themen-Übersicht): Nenne in genau einem knappen Satz die 3 bis 4 wichtigsten Schlagworte der heutigen Ausgabe (z. B. "Heute im Überblick: [Thema A], [Thema B] und [Thema C]." oder "Heute geht es unter anderem um [Thema A], [Thema B] und [Thema C]."), direkt gefolgt von der ersten Meldung.
 
 2. 8 bis maximal 10 thematisch unterschiedliche Meldungen als durchgängiger Nachrichtenblock (ca. 650 - 800 Wörter gesamt):
@@ -31,7 +31,7 @@ Keine Trennung mehr zwischen Hauptmeldungen und Kurz-News, und keine Chimes inne
    - Ab Meldung 2 beginnt JEDE Meldung mit einer klaren sprachlichen Themen-Überleitung am Satzanfang (z. B. "Weiter zu Siemens: ...", "Nächstes Thema, BMW in Debrecen: ...", "Beim Ladeinfrastruktur-Ausbau: ...", "Und zur Batterie-Lieferkette: ...")
 
 3. Kurzes Outro mit KI-Hinweis (genau 2 - 3 Sätze, KEINE Zusammenfassung):
-   "Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln auf electrive.net stehen in den Shownotes. Bis zur nächsten Ausgabe."
+   "Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln auf electrive stehen in den Shownotes. Bis zur nächsten Ausgabe."
 
 [STRIKTES AUSGABEFORMAT]
 1. Beginne die Antwort exakt mit diesen zwei Metadaten-Zeilen:

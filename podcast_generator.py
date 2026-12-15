@@ -60,7 +60,7 @@ load_dotenv_file()
 
 PODCAST_TITLE = "electrive kompakt"
 PODCAST_DESC = (
-    "Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive.net - "
+    "Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - "
     "kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt."
 )
 PODCAST_LANG = "de"
@@ -86,7 +86,7 @@ LANG_CONFIGS = {
         "lang": "de",
         "podcast_title": "electrive kompakt",
         "podcast_desc": (
-            "Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive.net - "
+            "Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - "
             "kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt."
         ),
         "podcast_author": "electrive kompakt (KI-Briefing)",
@@ -110,7 +110,7 @@ LANG_CONFIGS = {
         "lang": "en",
         "podcast_title": "electrive compact",
         "podcast_desc": (
-            "Weekday e-mobility news briefing based on current reporting from electrive.com - "
+            "Weekday e-mobility news briefing based on current reporting from electrive - "
             "concise and paced by story substance. All original articles are linked in the show notes."
         ),
         "podcast_author": "electrive compact (AI Briefing)",
@@ -284,6 +284,18 @@ def load_memory(memory_file: str = MEMORY_FILE) -> dict:
 def save_memory(memory: dict, memory_file: str = MEMORY_FILE) -> None:
     path = Path(memory_file)
     path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        try:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+            existing_chirp = existing.get("chirp_chars", {})
+            if isinstance(existing_chirp, dict):
+                merged_chirp = dict(existing_chirp)
+                for k, v in (memory.get("chirp_chars") or {}).items():
+                    merged_chirp[k] = max(int(merged_chirp.get(k, 0)), int(v))
+                if merged_chirp:
+                    memory["chirp_chars"] = merged_chirp
+        except Exception:
+            pass
     path.write_text(json.dumps(memory, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Datenbank gespeichert - {len(memory['archive'])} Artikel im Archiv.")
 
@@ -354,6 +366,24 @@ def get_hot_topics(memory: dict, top_n: int = 5) -> list[str]:
     hot = memory.get("hot_topics", {})
     sorted_topics = sorted(hot.items(), key=lambda x: x[1], reverse=True)
     return [kw for kw, count in sorted_topics[:top_n] if count >= 2]
+
+
+def get_recent_archive_titles(memory: dict, days: int = 5, limit: int = 35) -> list[str]:
+    """Liefert die zuletzt behandelten Artikel-Titel als sprachübergreifende Duplikat-Sperrliste."""
+    cutoff = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    recent: list[str] = []
+    seen: set[str] = set()
+    for entry in reversed(memory.get("archive", [])):
+        if entry.get("date", "") < cutoff:
+            continue
+        title = (entry.get("title") or "").strip()
+        key = title.lower()
+        if title and key not in seen:
+            seen.add(key)
+            recent.append(f"[{entry.get('date', '')}] {title}")
+            if len(recent) >= limit:
+                break
+    return recent
 
 
 # ---------------------------------------------------------------------------
@@ -842,6 +872,7 @@ def generate_script(
     facts: str,
     hot_topics: list[str] | None = None,
     lang: str = "de",
+    recent_titles: list[str] | None = None,
 ) -> tuple[str, list[int], list[int], str]:
     cfg = get_lang_config(lang)
     is_en = cfg["lang"] == "en"
@@ -857,25 +888,32 @@ def generate_script(
         datum = today.strftime("%Y-%m-%d")
         datum_words = format_english_ordinal_date(today)
         hot_hint = f"\nRECURRING WEEKLY TOPICS (for context): {', '.join(hot_topics)}\n" if hot_topics else ""
+        recent_block = (
+            "\n=== RECENTLY COVERED STORIES (STRICT BLOCKLIST - DO NOT REPEAT IN ENGLISH OR AS TRANSLATION) ===\n"
+            + "\n".join(f"- {t}" for t in recent_titles)
+            + "\n=== END BLOCKLIST ===\n"
+            if recent_titles
+            else ""
+        )
         facts_block = f"\n=== VERIFIED FACT BASELINE ===\n{facts}\n=== END FACT BASELINE ===\n" if facts else ""
         prompt = f"""You are writing the complete solo spoken script for the English podcast "{cfg['podcast_title']}".
-Today's date is {datum} (say exactly in the intro: "for {datum_words}").{hot_hint}{facts_block}
+Today's date is {datum} (say exactly in the intro: "for {datum_words}").{hot_hint}{recent_block}{facts_block}
 === MODERATION GUIDELINES ===
 {prompt_config}
 === END GUIDELINES ===
 
 YOUR TASK:
-1. Select 8 to at most 10 thematically diverse, NON-DUPLICATE stories (SELECTION) in one unified news briefing. The pool combines electrive.com (EN) and electrive.net (DE): if two items cover the same event in both languages, pick ONLY ONE and never report the same topic twice. Translate any selected German-only stories cleanly into English.
+1. Select 8 to at most 10 thematically diverse, NON-DUPLICATE stories (SELECTION) in one unified news briefing. The pool combines electrive.com (EN) and electrive.net (DE): if two items cover the same event in both languages, pick ONLY ONE and never report the same topic twice. ALSO NEVER select any story whose event was already covered in RECENTLY COVERED STORIES above (even if it now appears in the other language). Translate any selected German-only stories cleanly into English.
 2. Total target length: 650 - 800 words (approx. 5:00 minutes at 1.0x). Dynamically size each story by its [Length: X words] and factual density:
    - Short teaser (< 50 words or single fact): 2 to 3 crisp sentences (~40 - 55 words).
    - Richer teaser (>= 50 words or multiple facts/numbers): 4 to 6 sentences (~70 - 110 words) - concrete facts first, plus 1 to 2 sober sentences explaining what this means in practice for the market, tech, or fleets (no opinion, no invented figures).
-3. Open with a strictly 2-sentence Intro: sentence 1 is the greeting ("Welcome to electrive compact, your e-mobility briefing for {datum_words}, based on reporting from electrive.com and electrive.net."), and sentence 2 is one crisp topic-overview sentence naming the 3 to 4 key topics of today's episode directly before story 1.
+3. Open with a strictly 2-sentence Intro: sentence 1 is the greeting ("Welcome to electrive compact, your e-mobility briefing for {datum_words}, based on reporting from electrive."), and sentence 2 is one crisp topic-overview sentence naming the 3 to 4 key topics of today's episode directly before story 1.
 4. Start your response with exactly these three metadata lines:
    SELECTION: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
    TITLE: Crisp episode title with normal digits (e.g. "AMG C 53", 50 - 80 chars - NEVER spell out numbers in TITLE)
    SHORT_TITLES: 1=Short core topic (2-5 words, normal digits) | 2=Short core topic | ... (one entry per selected number, skipping clickbait prefixes)
 5. Do NOT use any bracketed markers ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) or chimes. Instead, open story 2 onward with a natural spoken topic transition (e.g. "Turning to Siemens: ...", "Next up in Hungary: ...").
-6. Mention "electrive.com" / "electrive.net" only once in the brief intro and once in the short AI-disclosure outro ("This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive.com and electrive.net are in the show notes. Until next time.").
+6. Mention "electrive" (without .com or .net) only once in the brief intro and once in the short AI-disclosure outro ("This podcast was created entirely with artificial intelligence based on public reporting. All links to the full articles on electrive are in the show notes. Until next time.").
 7. Spell out numbers, dates, currencies, and units cleanly in English words where helpful for natural TTS delivery.
 
 AVAILABLE ITEMS:
@@ -890,25 +928,32 @@ AVAILABLE ITEMS:
         datum = today.strftime("%d.%m.%Y")
         datum_worte = format_german_ordinal_date(today)
         hot_hint = f"\nAKTUELLE DAUERTHEMEN DER WOCHE (für Kontext): {', '.join(hot_topics)}\n" if hot_topics else ""
+        recent_block = (
+            "\n=== BEREITS BEHANDELTE MELDUNGEN DER LETZTEN TAGE (STRIKTE SPERRLISTE - WEDER AUF DEUTSCH NOCH ALS ENGLISCHE ÜBERSETZUNG WIEDERHOLEN) ===\n"
+            + "\n".join(f"- {t}" for t in recent_titles)
+            + "\n=== ENDE SPERRLISTE ===\n"
+            if recent_titles
+            else ""
+        )
         facts_block = f"\n=== GESICHERTE FAKTENBASIS ===\n{facts}\n=== ENDE FAKTENBASIS ===\n" if facts else ""
         prompt = f"""Du schreibst das vollständige Solo-Sprechskript für den deutschen Podcast "{cfg['podcast_title']}".
-Heute ist der {datum} (im Intro exakt verwenden: "für heute, den {datum_worte}").{hot_hint}{facts_block}
+Heute ist der {datum} (im Intro exakt verwenden: "für heute, den {datum_worte}").{hot_hint}{recent_block}{facts_block}
 === MODERATIONS-RICHTLINIEN ===
 {prompt_config}
 === ENDE RICHTLINIEN ===
 
 DEINE AUFGABE:
-1. Wähle 8 bis maximal 10 thematisch vielfältige, NICHT-DOPPELTE Meldungen (AUSWAHL) für ein durchgängiges Nachrichten-Briefing. Der Pool vereint electrive.net (DE) und electrive.com (EN): falls zwei Meldungen dasselbe Ereignis behandeln, wähle NUR EINE davon (bevorzugt die deutsche Quelle) und berichte niemals doppelt über dasselbe Thema. Übersetze ausgewählte englische Exklusiv-Meldungen flüssig ins Deutsche.
+1. Wähle 8 bis maximal 10 thematisch vielfältige, NICHT-DOPPELTE Meldungen (AUSWAHL) für ein durchgängiges Nachrichten-Briefing. Der Pool vereint electrive.net (DE) und electrive.com (EN): falls zwei Meldungen dasselbe Ereignis behandeln, wähle NUR EINE davon (bevorzugt die deutsche Quelle) und berichte niemals doppelt über dasselbe Thema. Wähle AUSSERDEM KEINE Meldung aus, deren Ereignis bereits in der SPERRLISTE oben vorkam (auch dann nicht, wenn sie nun in der anderen Sprache erscheint). Übersetze ausgewählte englische Exklusiv-Meldungen flüssig ins Deutsche.
 2. Gesamtumfang: ca. 650 - 800 Wörter (entspricht ca. 5:00 Minuten bei 1,0x Tempo). Steuere die Länge jedes Beitrags nach [Umfang: X Wörter] und Informationsgehalt:
    - Kurzer Teaser (< 50 Wörter oder einzelner Fakt): 2 bis 3 prägnante Sätze (~40 - 55 Wörter).
    - Ausführlicherer Teaser (>= 50 Wörter oder mehrere Fakten/Zahlen): 4 bis 6 Sätze (~70 - 110 Wörter) - erst die konkreten Fakten, danach 1 bis 2 sachliche Sätze zu "Was bedeutet das konkret?" (Einordnung für Markt, Technik oder Flotten, ohne Wertung und ohne erfundene Zahlen).
-3. Beginne mit genau einem 2-Satz-Intro: Satz 1 ist die Begrüßung ("Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den {datum_worte}, auf Basis der Meldungen von electrive.net und electrive.com."), und Satz 2 ist ein knapper Themen-Überblickssatz mit den 3 bis 4 wichtigsten Schlagworten der heutigen Ausgabe direkt vor Meldung 1.
+3. Beginne mit genau einem 2-Satz-Intro: Satz 1 ist die Begrüßung ("Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den {datum_worte}, auf Basis der Meldungen von electrive."), und Satz 2 ist ein knapper Themen-Überblickssatz mit den 3 bis 4 wichtigsten Schlagworten der heutigen Ausgabe direkt vor Meldung 1.
 4. Beginne exakt mit diesen drei Metadaten-Zeilen:
    AUSWAHL: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
    TITEL: Präziser Episodentitel mit normalen Ziffern (z. B. "AMG C 53", 50 - 80 Zeichen - Zahlen im TITEL NICHT ausschreiben)
    KURZTITEL: 1=Kern-Thema in 2-5 Wörtern (normale Ziffern) | 2=Kern-Thema | ... (für jede gewählte Nummer den echten Kern statt Aufhänger wie "Nach Verlusten:")
 5. Setze KEINE eckigen Struktur-Marker ([NEWS_TRENNER], [KURZNEWS_START], [KURZ_TRENNER]) und keine Chimes. Beginne ab Meldung 2 jede Meldung mit einer klaren sprachlichen Themen-Überleitung am Satzanfang (z. B. "Weiter zu Siemens: ...", "Nächstes Thema: ...").
-6. Nenne "electrive.net" / "electrive.com" nur einmal im kurzen Intro und einmal im kurzen Outro inklusive KI-Hinweis ("Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln stehen in den Shownotes. Bis zur nächsten Ausgabe.").
+6. Nenne "electrive" (ohne .net oder .com) nur einmal im kurzen Intro und einmal im kurzen Outro inklusive KI-Hinweis ("Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln auf electrive stehen in den Shownotes. Bis zur nächsten Ausgabe.").
 7. Verwende echte deutsche Umlaute (ä, ö, ü, ß) und schreibe alle Zahlen, Modellziffern ("BMW iX Vier", "Xpeng L null drei"), Einheiten, Beträge und Daten als Wörter aus.
 
 VERFÜGBARE MELDUNGEN:
@@ -1542,6 +1587,14 @@ def synthesize_chirp3_tts(
         wf.writeframes(bytes(all_pcm))
 
     dur_sec = round(len(all_pcm) / (24000 * 2), 1)
+    try:
+        mem_data = json.loads(mem_path.read_text(encoding="utf-8")) if mem_path.exists() else {"archive": [], "hot_topics": {}}
+        chirp_map = mem_data.setdefault("chirp_chars", {})
+        chirp_map[month_key] = int(chirp_map.get(month_key, 0)) + episode_chars
+        mem_path.parent.mkdir(parents=True, exist_ok=True)
+        mem_path.write_text(json.dumps(mem_data, ensure_ascii=False, indent=2), encoding="utf-8")
+    except Exception:
+        pass
     print(f"   Chirp 3 HD ({voice_name}) Audio gespeichert: {output_wav_path} ({dur_sec}s roh, {episode_chars} Zeichen)")
 
 
@@ -1871,13 +1924,13 @@ def parse_episode_txt(txt_path: Path, lang: str = "de") -> tuple[str, str]:
         label = "Topics:" if is_en else "Themen:"
         desc_parts.append(f"{label} {topics_line}")
     if sources:
-        src_heading = f"Sources ({source_domain}):" if is_en else f"Quellen ({source_domain}):"
+        src_heading = "Sources (electrive):" if is_en else "Quellen (electrive):"
         compact_sources = [_format_compact_source_line(s) for s in sources]
         desc_parts.append(src_heading + "\n" + "\n".join(compact_sources))
     notice = (
-        f"Note: AI-generated briefing based on public RSS reports from {source_domain}."
+        "Note: AI-generated briefing based on public RSS reports from electrive."
         if is_en
-        else f"Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von {source_domain}."
+        else "Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive."
     )
     desc_parts.append(notice)
     return title, "\n\n".join(p for p in desc_parts if p)
@@ -2070,9 +2123,10 @@ def run_test_script(lang: str = "de") -> None:
     facts = load_text_file(cfg["facts_file"], required=False)
     articles = fetch_electrive_news(memory, lang=cfg["lang"])
     hot_topics = get_hot_topics(memory)
+    recent_titles = get_recent_archive_titles(memory)
 
     script, selected_indices, quick_indices, title_tag = generate_script(
-        articles, prompt_config, facts, hot_topics, lang=cfg["lang"]
+        articles, prompt_config, facts, hot_topics, lang=cfg["lang"], recent_titles=recent_titles
     )
     top_articles, quick_articles, all_covered = collect_covered_articles(
         articles, selected_indices, quick_indices
@@ -2161,9 +2215,10 @@ def run_daily(lang: str = "de") -> None:
     facts = load_text_file(cfg["facts_file"], required=False)
     articles = fetch_electrive_news(memory, lang=cfg["lang"])
     hot_topics = get_hot_topics(memory)
+    recent_titles = get_recent_archive_titles(memory)
 
     script, selected_indices, quick_indices, title_tag = generate_script(
-        articles, prompt_config, facts, hot_topics, lang=cfg["lang"]
+        articles, prompt_config, facts, hot_topics, lang=cfg["lang"], recent_titles=recent_titles
     )
     top_articles, quick_articles, all_covered = collect_covered_articles(
         articles, selected_indices, quick_indices
