@@ -194,6 +194,23 @@ def get_chime_between_news() -> bool:
     return get_env("CHIME_BETWEEN_NEWS", "false").lower() in ("1", "true", "yes")
 
 
+OP3_PREFIX = "https://op3.dev/e/"
+
+
+def get_enable_op3_tracking() -> bool:
+    return get_env("ENABLE_OP3_TRACKING", "true").lower() in ("1", "true", "yes")
+
+
+def apply_op3_prefix(audio_url: str, enabled: bool | None = None) -> str:
+    """Stellt optional das OP3-Tracking-Prefix vor eine MP3-URL (ohne doppeltes Prefix)."""
+    use_op3 = get_enable_op3_tracking() if enabled is None else enabled
+    if not use_op3 or not audio_url or audio_url.startswith("https://op3.dev/"):
+        return audio_url
+    if audio_url.startswith("https://"):
+        return f"{OP3_PREFIX}{audio_url[len('https://'):]}"
+    return f"{OP3_PREFIX}{audio_url}"
+
+
 def base_url(lang: str = "de") -> str:
     cfg = get_lang_config(lang)
     username = get_env("GITHUB_USERNAME", "wheener")
@@ -2016,6 +2033,7 @@ def rebuild_rss_feed(docs_dir: Path | None = None, lang: str = "de") -> None:
             )
 
         audio_url = f"{feed_base_url}/episodes/{mp3_path.name}"
+        enclosure_url = apply_op3_prefix(audio_url)
         audio_size = mp3_path.stat().st_size
         pub_date = formatdate(timeval=timegm(ep_date.replace(hour=5, minute=30).timetuple()), localtime=False, usegmt=True)
 
@@ -2026,7 +2044,7 @@ def rebuild_rss_feed(docs_dir: Path | None = None, lang: str = "de") -> None:
         guid = ET.SubElement(item, "guid", isPermaLink="true")
         guid.text = audio_url
         ET.SubElement(item, "link").text = audio_url
-        ET.SubElement(item, "enclosure", url=audio_url, type="audio/mpeg", length=str(audio_size))
+        ET.SubElement(item, "enclosure", url=enclosure_url, type="audio/mpeg", length=str(audio_size))
 
         itag(item, "title", ep_title)
         itag(item, "author", podcast_author)

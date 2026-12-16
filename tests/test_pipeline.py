@@ -278,6 +278,9 @@ class ElectrivePipelineTests(unittest.TestCase):
             self.assertIn("Themen:", desc_de)
             self.assertIn("https://www.electrive.net/test", desc_de)
             self.assertIn("https://www.electrive.net/kurz", desc_de)
+            enc_de = items[0].find("enclosure").get("url")
+            self.assertTrue(enc_de.startswith("https://op3.dev/e/wheener.github.io/podcast-electrive/"))
+            self.assertFalse(items[0].findtext("guid").startswith("https://op3.dev/"))
 
             docs_en = Path(tmp) / "docs_en"
             ep_en = docs_en / "episodes"
@@ -303,6 +306,16 @@ class ElectrivePipelineTests(unittest.TestCase):
             self.assertEqual(len(items_en), 1)
             self.assertIn("/en/episodes/2026-11-20.mp3", items_en[0].findtext("link"))
             self.assertIn("Tesla opens new Megacharger", items_en[0].findtext("title"))
+            enc_en = items_en[0].find("enclosure").get("url")
+            self.assertTrue(enc_en.startswith("https://op3.dev/e/wheener.github.io/podcast-electrive/en/"))
+            self.assertFalse(items_en[0].findtext("guid").startswith("https://op3.dev/"))
+
+    def test_op3_prefix_applied_to_enclosure_not_guid(self):
+        raw_url = "https://wheener.github.io/podcast-electrive/episodes/2026-12-15.mp3"
+        prefixed = pg.apply_op3_prefix(raw_url, enabled=True)
+        self.assertEqual(prefixed, "https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-15.mp3")
+        self.assertEqual(pg.apply_op3_prefix(raw_url, enabled=False), raw_url)
+        self.assertEqual(pg.apply_op3_prefix(prefixed, enabled=True), prefixed)
 
 
 if __name__ == "__main__":

@@ -5,12 +5,16 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:25:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:36:37 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category>Technology</itunes:category>
     <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+    <itunes:owner>
+      <itunes:name>electrive compact (AI Briefing)</itunes:name>
+      <itunes:email>i2c6fk39n@mozmail.com</itunes:email>
+    </itunes:owner>
     <image>
       <url>https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg</url>
       <title>electrive compact</title>
@@ -36,7 +40,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Wed, 16 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-16.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-16.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-16.mp3" type="audio/mpeg" length="4065532" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-16.mp3" type="audio/mpeg" length="4065532" />
       <itunes:title>electrive compact - 2026-12-16: UK and EU Soften EV Rules, Faraday Exits EVs, Volvo Electric Dumpers</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
@@ -65,7 +69,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Tue, 15 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-15.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-15.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-15.mp3" type="audio/mpeg" length="3701907" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-15.mp3" type="audio/mpeg" length="3701907" />
       <itunes:title>electrive compact - 2026-12-15: UK Auto Policy, Hyundai Czech Investment, and Munich Charging Tender</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
@@ -94,7 +98,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Mon, 14 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-14.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-14.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-14.mp3" type="audio/mpeg" length="3930531" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-14.mp3" type="audio/mpeg" length="3930531" />
       <itunes:title>electrive compact - 2026-12-14: China NEV Record, VW ID.7 Price Cut, and Magnet-Free Motor</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
@@ -122,7 +126,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Fri, 11 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-11.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-11.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-11.mp3" type="audio/mpeg" length="4389868" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-11.mp3" type="audio/mpeg" length="4389868" />
       <itunes:title>electrive compact - 2026-12-11: EU combustion debate stalls, US auto ban, and BYD flash charging</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
@@ -150,7 +154,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Thu, 10 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-10.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-10.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-10.mp3" type="audio/mpeg" length="4369388" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-10.mp3" type="audio/mpeg" length="4369388" />
       <itunes:title>electrive compact - 2026-12-10: Vehicle to grid debut, ultra fast charging in Norway, and market policy shifts</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
@@ -178,7 +182,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Wed, 09 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-09.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-09.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-09.mp3" type="audio/mpeg" length="4509822" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-09.mp3" type="audio/mpeg" length="4509822" />
       <itunes:title>electrive compact - 2026-12-09: Electric AMG C 53, Norway Truck Subsidies, and Milence Price Cuts</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
@@ -206,7 +210,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Tue, 08 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-08.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-08.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-08.mp3" type="audio/mpeg" length="4146198" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-08.mp3" type="audio/mpeg" length="4146198" />
       <itunes:title>electrive compact - 2026-12-08: Audi restructuring, Canada holds subsidies, and BYD plans Brazil battery hub</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
@@ -234,7 +238,7 @@ Note: AI-generated briefing based on public RSS reports from electrive.</descrip
       <pubDate>Mon, 07 Dec 2026 05:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-07.mp3</guid>
       <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-07.mp3</link>
-      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-07.mp3" type="audio/mpeg" length="3105061" />
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-07.mp3" type="audio/mpeg" length="3105061" />
       <itunes:title>electrive compact - 2026-12-07: Global Battery Trends, Mercedes Investments, and EU Tariff Proposals</itunes:title>
       <itunes:author>electrive compact (AI Briefing)</itunes:author>
       <itunes:explicit>false</itunes:explicit>
