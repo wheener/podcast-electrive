@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:30:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:25:05 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-16: UK and EU Soften EV Rules, Faraday Exits EVs, Volvo Electric Dumpers</title>
+      <description>Topics: UK 2030 EV target, EU post-2035 combustion rules, Tesla Assisted Driving EU, Asia dominates EU batteries, Faraday Future exits EVs, Mercedes EQB lawsuit, Maritime electric HGV milestone, Volvo CE electric dumpers, Portugal charging card fraud, eNeg Mobility plant in India
+
+Sources (electrive):
+- UK 2030 EV target: https://www.electrive.com/2026/12/15/uk-government-could-reduce-2030-ev-sales-target-by-30-per-cent/
+- EU post-2035 combustion rules: https://www.electrive.com/2026/12/15/eu-parliament-to-permit-new-combustion-engine-vehicles-post-2035/
+- Tesla Assisted Driving EU: https://www.electrive.com/2026/12/15/tesla-assisted-driving-set-to-gain-eu-wide-approval/
+- Asia dominates EU batteries: https://www.electrive.com/2026/12/15/study-asian-manufacturers-dominate-europes-ev-battery-supply/
+- Faraday Future exits EVs: https://www.electrive.com/2026/12/15/faraday-future-abandons-ev-business/
+- Mercedes EQB lawsuit: https://www.electrive.com/2026/12/15/mercedes-faces-class-action-lawsuit-over-fire-risk-in-eqb/
+- Maritime electric HGV milestone: https://www.electrive.com/2026/12/15/maritime-transports-electric-hgv-fleet-passes-1-2-million-miles/
+- Volvo CE electric dumpers: https://www.electrive.com/2026/12/15/five-electric-dumpers-from-volvo-ce-keep-norwegian-tunnel-project-on-track/
+- Portugal charging card fraud: https://www.electrive.com/2026/12/15/portugal-uncovers-multi-million-euro-ev-charging-card-fraud/
+- eNeg Mobility plant in India: https://www.electrive.com/2026/12/14/india-eneg-mobility-to-set-up-electric-car-plant-in-gujarat/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Wed, 16 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-16.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-16.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/en/episodes/2026-12-16.mp3" type="audio/mpeg" length="4065532" />
+      <itunes:title>electrive compact - 2026-12-16: UK and EU Soften EV Rules, Faraday Exits EVs, Volvo Electric Dumpers</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>8</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:14</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-15: UK Auto Policy, Hyundai Czech Investment, and Munich Charging Tender</title>
       <description>Topics: UK Auto Policy, Hyundai Czech Plant, Tesla Cybercab Grünheide, Nissan US Plant, Munich Charging Tender, Be.EV BYD Chargers, Electrify America Uber, Battery Rapid Test, CATL Changan Swap, Karsan Italy Buses

@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:30:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:24:13 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 16.12.2026: EU-Parlament will Verbrenner nach 2035 und Tesla TAD vor Zulassung</title>
+      <description>Themen: EU-Parlament zu Verbrennern..., Studie zu asiatischen..., Tesla TAD vor EU-Zulassung, Faraday Future gibt Autobau auf, Klage gegen Mercedes EQB, Milence Lkw-Ladepark Frankfurt..., Hochbahn eröffnet..., Microlino-Hersteller plant..., Volvo E-Dumper in Norwegen
+
+Quellen (electrive):
+- EU-Parlament zu Verbrennern nach 2035: https://www.electrive.net/2026/12/15/jetzt-offiziell-eu-parlament-will-auch-nach-2035-noch-neue-verbrenner-zulassen/
+- Studie zu asiatischen Batteriezellen: https://www.electrive.net/2026/12/15/fraunhofer-asien-batterien-europa/
+- Tesla TAD vor EU-Zulassung: https://www.electrive.net/2026/12/15/tesla-assisted-driving-eu-zulassung/
+- Faraday Future gibt Autobau auf: https://www.electrive.net/2026/12/15/faraday-future-gibt-elektroautogeschaeft-auf/
+- Klage gegen Mercedes EQB: https://www.electrive.net/2026/12/15/mercedes-sammelklage-brandgefahr-eqb/
+- Milence Lkw-Ladepark Frankfurt Oder: https://www.electrive.net/2026/12/15/milence-eroeffnet-lkw-ladepark-nahe-deutsch-polnischer-grenze/
+- Hochbahn eröffnet E-Bus-Betriebshof: https://www.electrive.net/2026/12/15/hamburger-hochbahn-betriebshof/
+- Microlino-Hersteller plant Microverdi: https://www.electrive.net/2026/12/15/microverdi-suv-bruder-microlino/
+- Volvo E-Dumper in Norwegen: https://www.electrive.net/2026/12/15/volvo-ce-elektro-dumper-tunnelbau/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Wed, 16 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-16.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-16.mp3</link>
+      <enclosure url="https://wheener.github.io/podcast-electrive/episodes/2026-12-16.mp3" type="audio/mpeg" length="5426407" />
+      <itunes:title>electrive kompakt - 16.12.2026: EU-Parlament will Verbrenner nach 2035 und Tesla TAD vor Zulassung</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>8</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>05:39</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 15.12.2026: München schreibt 2.650 Ladepunkte aus und Hyundai investiert in Tschechien</title>
       <description>Themen: München schreibt 2.650..., Hyundai investiert in Tschechien, Tesla Cybercab-Halle in Grünheide, UK-Autoindustriepolitik und..., Nissan baut US-Werk um, CATL und Changan Batteriewechsel, Drei-Minuten-Akku-Schnelltest, BYD Flash-Charger in..., Karsan E-Busse für Italien, 500 neue Ladepunkte in Duisburg
