@@ -12,9 +12,9 @@ Automatisierter Solo-KI-Podcast auf Deutsch und Englisch auf Basis von `electriv
 - **Aufbau:** 2-Satz-Intro mit Themen-Überblick, 8 - 10 Meldungen (2 - 6 Sätze nach Substanz), kurzes Outro
 - **Duplikat-Schutz:** 30-Tage-Archiv in `docs(/en)/memory.json` plus 5-Tage-DE/EN-Sperrliste im Prompt
 - **Skript & Faktencheck:** `gemini-4-hydrogen` mit Fallback-Kette (optional Claude via `LLM_PROVIDER=claude`)
-- **Primäre TTS:** Google Cloud Chirp 3 HD (`Charon`, 1 Mio. Gratis-Zeichen/Monat, Limit `950000`)
-- **Aussprache & Fallbacks:** `pronunciations_de.json` (29 IPA-Regeln) sowie Fallback auf Gemini TTS und Edge-TTS
-- **Mastering:** `ffmpeg` (`SPEECH_SPEED=1.0` + `jingle.mp3` + `loudnorm`) nach `docs(/en)/feed.xml`
+- **Primäre TTS:** Google Cloud Chirp 3 HD (`Orus`, `speakingRate=1.05`, 1 Mio. Gratis-Zeichen/Monat, Limit `950000`)
+- **Aussprache & Fallbacks:** `pronunciations_de.json` (30 IPA-Regeln) sowie Fallback auf Gemini TTS und Edge-TTS
+- **Mastering:** `ffmpeg` (`jingle.mp3` + `loudnorm`, natives `speakingRate=1.05` bei Chirp 3 HD ohne `atempo`) nach `docs(/en)/feed.xml`
 - **Web-Player (`docs/index.html`):** Sprachwechsel, kompakter RSS-Block, Jahr-/Monatsfilter, Suche, Impressum und Datenschutz
 
 ## Lokal testen

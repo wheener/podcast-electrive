@@ -1,10 +1,12 @@
 import datetime
 import io
+import os
 import tempfile
 import unittest
 import wave
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from unittest import mock
 
 import podcast_generator as pg
 
@@ -193,10 +195,11 @@ class ElectrivePipelineTests(unittest.TestCase):
             self.assertEqual(set(item.keys()), {"phrase", "phoneticEncoding", "pronunciation"})
             self.assertEqual(item["phoneticEncoding"], "PHONETIC_ENCODING_IPA")
 
-        sample = "Willkommen bei electrive kompakt: BYD-Pläne und der VW ID. Cross mit NACS, aber keine Idee, kein Event und keine GmbH."
+        sample = "Willkommen bei electrive kompakt: BYD-Pläne, Milence-Ladeparks und der VW ID. Cross mit NACS, aber keine Idee, kein Event und keine GmbH."
         matched_phrases = {m["phrase"] for m in pg.select_matching_pronunciations(sample, entries)}
         self.assertIn("electrive", matched_phrases)
         self.assertIn("BYD", matched_phrases)
+        self.assertIn("Milence", matched_phrases)
         self.assertIn("ID", matched_phrases)
         self.assertIn("NACS", matched_phrases)
         self.assertNotIn("EV", matched_phrases)
@@ -316,6 +319,17 @@ class ElectrivePipelineTests(unittest.TestCase):
         self.assertEqual(prefixed, "https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-15.mp3")
         self.assertEqual(pg.apply_op3_prefix(raw_url, enabled=False), raw_url)
         self.assertEqual(pg.apply_op3_prefix(prefixed, enabled=True), prefixed)
+
+    def test_default_chirp_voice_and_speech_speed(self):
+        cleaned_env = {
+            k: v
+            for k, v in os.environ.items()
+            if k not in ("CHIRP_VOICE_NAME_DE", "CHIRP_VOICE_NAME_EN", "CHIRP_VOICE_NAME", "SPEECH_SPEED")
+        }
+        with mock.patch.dict(os.environ, cleaned_env, clear=True):
+            self.assertEqual(pg.resolve_chirp_voice("de"), ("de-DE", "de-DE-Chirp3-HD-Orus"))
+            self.assertEqual(pg.resolve_chirp_voice("en"), ("en-US", "en-US-Chirp3-HD-Orus"))
+            self.assertEqual(pg.get_speech_speed(), 1.05)
 
 
 if __name__ == "__main__":

@@ -18,6 +18,7 @@
   {"phrase": "MCS", "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": "ɛm siː ɛs", "note": "Megawatt Charging System"},
   {"phrase": "CCS", "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": "siː siː ɛs", "note": "Combined Charging System"},
   {"phrase": "HPC", "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": "eɪtʃ piː siː", "note": "High Power Charging"},
+  {"phrase": "Milence", "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": "ˈmaɪləns", "note": "Englische Aussprache Mai-lens (wie Silence)"},
   {"phrase": "LiDAR", "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": "laɪdaːɐ", "note": "Lai-dar"},
   {"phrase": "EV", "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": "iː viː", "note": "Electric Vehicle"},
   {"phrase": "BEV", "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": "biː iː viː", "note": "Battery Electric Vehicle"},

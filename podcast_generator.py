@@ -10,7 +10,7 @@ Ablauf:
   5. Chirurgische Faktencheck-Schleife gegen Originalartikel und Faktenbasis
   6. Audio-Synthese über Google Cloud Chirp 3 HD (inkl. pronunciations_de.json)
      mit Fallback auf Gemini TTS und Edge-TTS
-  7. Mastering mit SPEECH_SPEED (atempo) + Jingle + loudnorm + docs(/en)/feed.xml
+  7. Mastering mit Jingle + loudnorm + docs(/en)/feed.xml (natives speakingRate bei Chirp 3 HD, atempo nur bei Gemini-Fallback)
 """
 
 import asyncio
@@ -102,8 +102,8 @@ LANG_CONFIGS = {
         "memory_file": "docs/memory.json",
         "default_tts_model": "gemini-3.8-flash-tts",
         "fallback_tts_models": ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"),
-        "default_gemini_voice": "Charon",
-        "default_chirp_voice": "de-DE-Chirp3-HD-Charon",
+        "default_gemini_voice": "Orus",
+        "default_chirp_voice": "de-DE-Chirp3-HD-Orus",
         "default_edge_voice": "de-DE-FlorianMultilingualNeural",
     },
     "en": {
@@ -126,8 +126,8 @@ LANG_CONFIGS = {
         "memory_file": "docs/en/memory.json",
         "default_tts_model": "gemini-3.8-flash-lite-tts",
         "fallback_tts_models": ("gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"),
-        "default_gemini_voice": "Charon",
-        "default_chirp_voice": "en-US-Chirp3-HD-Charon",
+        "default_gemini_voice": "Orus",
+        "default_chirp_voice": "en-US-Chirp3-HD-Orus",
         "default_edge_voice": "en-US-AndrewMultilingualNeural",
     },
 }
@@ -161,11 +161,11 @@ def get_env(name: str, default: str = "") -> str:
 
 
 def get_speech_speed() -> float:
-    raw = get_env("SPEECH_SPEED", "1.0")
+    raw = get_env("SPEECH_SPEED", "1.05")
     try:
         val = float(raw)
     except ValueError:
-        val = 1.0
+        val = 1.05
     return max(0.5, min(2.0, val))
 
 
@@ -1555,6 +1555,7 @@ def synthesize_chirp3_tts(
     sa = _load_gcp_service_account()
     token = _get_gcp_access_token(sa)
     lang_code, voice_name = resolve_chirp_voice(lang)
+    speed = get_speech_speed()
     all_pronunciations = load_custom_pronunciations(lang)
 
     pause_silence = b"\x00" * int(24000 * 2 * 0.35)
@@ -1567,7 +1568,7 @@ def synthesize_chirp3_tts(
         matched_pronunciations = select_matching_pronunciations(tts_text, all_pronunciations)
         pron_hint = f", +{len(matched_pronunciations)} Aussprache-Regeln" if matched_pronunciations else ""
         print(
-            f"   Chirp 3 HD ({voice_name}) Chunk {idx}/{len(text_chunks)} "
+            f"   Chirp 3 HD ({voice_name}, rate={speed:.2f}) Chunk {idx}/{len(text_chunks)} "
             f"({len(tts_text.encode('utf-8'))} Bytes, {len(tts_text)} Zeichen{pron_hint}) ..."
         )
         input_payload: dict = {"text": tts_text}
@@ -1577,7 +1578,7 @@ def synthesize_chirp3_tts(
         payload = {
             "input": input_payload,
             "voice": {"languageCode": lang_code, "name": voice_name},
-            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000},
+            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000, "speakingRate": speed},
         }
         r = requests.post(url, headers=headers, json=payload, timeout=60)
         if r.status_code == 400 and matched_pronunciations:
@@ -1585,7 +1586,7 @@ def synthesize_chirp3_tts(
             fallback_payload = {
                 "input": {"text": tts_text},
                 "voice": {"languageCode": lang_code, "name": voice_name},
-                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000},
+                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000, "speakingRate": speed},
             }
             r = requests.post(url, headers=headers, json=fallback_payload, timeout=60)
         if r.status_code != 200:
@@ -1810,7 +1811,7 @@ def generate_audio_pipeline(
                 raise RuntimeError("Keine Text-Chunks für Chirp 3 HD erzeugt.")
             try:
                 synthesize_chirp3_tts(sections, speech_tmp_wav, lang=lang)
-                return master_audio(speech_tmp_wav, final_output_path, apply_tempo=True)
+                return master_audio(speech_tmp_wav, final_output_path, apply_tempo=False)
             except Exception as chirp_err:
                 if get_env("GEMINI_API_KEY"):
                     print(f"   Chirp 3 HD nicht verfügbar ({chirp_err}) - wechsle auf Gemini TTS Fallback ...")
