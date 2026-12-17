@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:38:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:21:34 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-17: GM and Hyundai Van Scrap, Lucid Recall, and China's 100 GWh Milestone</title>
+      <description>Topics: GM and Hyundai Platform Scrap, Lucid Air North American Recall, BMW Fast Charging Throttling, VW Adapts China Architecture, Powerdot Secures €457M Funding, China Breaks 100 GWh Battery..., Mercedes-AMG Unveils GLC 53, Aral Pulse Price Cut, Kempower Job Cuts
+
+Sources (electrive):
+- GM and Hyundai Platform Scrap: https://www.electrive.com/2026/12/16/general-motors-and-hyundai-reportedly-scrap-joint-platform-collaboration/
+- Lucid Air North American Recall: https://www.electrive.com/2026/12/16/lucid-recalls-almost-28000-air-evs-in-north-america/
+- BMW Fast Charging Throttling: https://www.electrive.com/2026/12/16/bmw-throttles-charging-power-on-ix3-and-ix5/
+- VW Adapts China Architecture: https://www.electrive.com/2026/12/16/vw-to-adapt-china-electronic-architecture-for-europe/
+- Powerdot Secures €457M Funding: https://www.electrive.com/2026/12/16/powerdot-secures-up-to-e-457-5-million-for-expansion-and-acquisitions/
+- China Breaks 100 GWh Battery Record: https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/
+- Mercedes-AMG Unveils GLC 53: https://www.electrive.com/2026/12/16/electric-amg-glc-53-performance-suv-is-priced-at-e87346/
+- Aral Pulse Price Cut: https://www.electrive.net/2026/12/16/aral-pulse-senkt-preise-in-allen-tarifen-um-3-cent-pro-kilowattstunde/
+- Kempower Job Cuts: https://www.electrive.net/2026/12/16/kempower-streicht-jede-zehnte-stelle/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Thu, 17 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-17.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-17.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-17.mp3" type="audio/mpeg" length="5847292" />
+      <itunes:title>electrive compact - 2026-12-17: GM and Hyundai Van Scrap, Lucid Recall, and China's 100 GWh Milestone</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>9</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>06:05</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-16: UK and EU Soften EV Rules, Faraday Exits EVs, Volvo Electric Dumpers</title>
       <description>Topics: UK 2030 EV target, EU post-2035 combustion rules, Tesla Assisted Driving EU, Asia dominates EU batteries, Faraday Future exits EVs, Mercedes EQB lawsuit, Maritime electric HGV milestone, Volvo CE electric dumpers, Portugal charging card fraud, eNeg Mobility plant in India

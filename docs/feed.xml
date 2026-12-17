@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:38:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:19:31 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 17.12.2026: Aral Pulse senkt Preise, BMW drosselt Ladeleistung und VW plant China-Technik</title>
+      <description>Themen: Aral Pulse Preissenkung, Ionity bei Aldi Süd, Powerdot Finanzierung, BMW iX3 Ladeleistung, AMG GLC 53, VW China-Elektronik, China 100 GWh Batterien, Hamburg E-Auto-Parken, BAFA E-Lastenräder, GM und Hyundai Plattform
+
+Quellen (electrive):
+- Aral Pulse Preissenkung: https://www.electrive.net/2026/12/16/aral-pulse-senkt-preise-in-allen-tarifen-um-3-cent-pro-kilowattstunde/
+- Ionity bei Aldi Süd: https://www.electrive.net/2026/12/16/knapp-100-hpc-ladepunkte-ionity-baut-ladeparks-bei-aldi-sued/
+- Powerdot Finanzierung: https://www.electrive.net/2026/12/16/powerdot-sichert-millionfinanzierung/
+- BMW iX3 Ladeleistung: https://www.electrive.net/2026/12/16/bmw-drosselt-ladeleistung-ix3-ix5/
+- AMG GLC 53: https://www.electrive.net/2026/12/16/elektrischer-amg-glc-53-neues-performance-suv-fuer-87-300-euro/
+- VW China-Elektronik: https://www.electrive.net/2026/12/16/vw-china-elektronik-europa-anpassen/
+- China 100 GWh Batterien: https://www.electrive.net/2026/12/16/china-verbaut-100-gwh-e-auto-batterie/
+- Hamburg E-Auto-Parken: https://www.electrive.net/2026/12/16/kostenloses-parken-ade-hamburg-erhebt-ermaessigte-tarife-fuer-e-autos/
+- BAFA E-Lastenräder: https://www.electrive.net/2026/12/16/bund-stoppt-foerderung-e-lastenraeder/
+- GM und Hyundai Plattform: https://www.electrive.com/2026/12/16/general-motors-and-hyundai-reportedly-scrap-joint-platform-collaboration/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Thu, 17 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-17.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-17.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-17.mp3" type="audio/mpeg" length="4253195" />
+      <itunes:title>electrive kompakt - 17.12.2026: Aral Pulse senkt Preise, BMW drosselt Ladeleistung und VW plant China-Technik</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>9</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:26</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 16.12.2026: EU-Parlament will Verbrenner nach 2035 und Tesla TAD vor Zulassung</title>
       <description>Themen: EU-Parlament zu Verbrennern..., Studie zu asiatischen..., Tesla TAD vor EU-Zulassung, Faraday Future gibt Autobau auf, Klage gegen Mercedes EQB, Milence Lkw-Ladepark Frankfurt..., Hochbahn eröffnet..., Microlino-Hersteller plant..., Volvo E-Dumper in Norwegen
