@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:10:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:41:15 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-18: US Senate China Car Ban, EU-India Trade Deal, and Renault Twingo Euro NCAP</title>
+      <description>Topics: US Senate China car ban, EU and India trade deal, Renault Twingo Euro NCAP, Renault Douai plant output, Voltera US charging hubs, CATL solid-state patents, Janus Electric truck corridor, EnBW Giengen megawatt park, ACEA EU EV stock
+
+Sources (electrive):
+- US Senate China car ban: https://www.electrive.com/2026/12/17/us-senate-approves-tighter-ban-on-cars-from-china/
+- EU and India trade deal: https://www.electrive.com/2026/12/17/eu-and-india-sign-free-trade-agreement/
+- Renault Twingo Euro NCAP: https://www.electrive.com/2026/12/17/renault-twingo-misses-out-on-stars-in-euro-ncap-crash-test/
+- Renault Douai plant output: https://www.electrive.com/2026/12/17/renault-increases-production-in-douai-to-1130-vehicles-per-day/
+- Voltera US charging hubs: https://www.electrive.com/2026/12/17/voltera-adds-45-mw-of-charging-capacity-with-12-new-us-hubs/
+- CATL solid-state patents: https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/
+- Janus Electric truck corridor: https://www.electrive.com/2026/12/17/janus-electric-to-build-battery-swap-corridor-for-trucks-in-australia/
+- EnBW Giengen megawatt park: https://www.electrive.net/2026/12/17/26-neue-schnellladepunkte-enbw-nimmt-ladepark-in-giengen-in-betrieb/
+- ACEA EU EV stock: https://www.electrive.com/2026/12/17/acea-2-9-per-cent-of-eu-passenger-cars-were-battery-electric-in-2025/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Fri, 18 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-18.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-18.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-18.mp3" type="audio/mpeg" length="3959370" />
+      <itunes:title>electrive compact - 2026-12-18: US Senate China Car Ban, EU-India Trade Deal, and Renault Twingo Euro NCAP</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>10</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:07</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-17: GM and Hyundai Van Scrap, Lucid Recall, and China's 100 GWh Milestone</title>
       <description>Topics: GM and Hyundai Platform Scrap, Lucid Air North American Recall, BMW Fast Charging Throttling, VW Adapts China Architecture, Powerdot Secures €457M Funding, China Breaks 100 GWh Battery..., Mercedes-AMG Unveils GLC 53, Aral Pulse Price Cut, Kempower Job Cuts

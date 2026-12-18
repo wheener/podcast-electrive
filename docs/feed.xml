@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:10:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:34:46 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 18.12.2026: US-Verbot für China-Autos, Twingo im Crashtest und Megawatt-Laden bei EnBW</title>
+      <description>Themen: US-Verbot China-Autos, NCAP-Test Renault Twingo, Mennekes AFIR Wallboxen, Neuer Hyundai Entwicklungschef, Ladepreissenkung Leipzig, EnBW Megawatt-Ladepark, Hyundai Tesla Supercharger, Voltera Robotaxi-Laden USA, Green SM E-Taxis Stockholm
+
+Quellen (electrive):
+- US-Verbot China-Autos: https://www.electrive.net/2026/12/17/us-senat-stimmt-fuer-verschaerftes-verbot-von-autos-aus-china/
+- NCAP-Test Renault Twingo: https://www.electrive.net/2026/12/17/renault-twingo-zwei-sterne-euro-ncap/
+- Mennekes AFIR Wallboxen: https://www.electrive.net/2026/12/17/mennekes-stellt-amtron-angebot-ab-2027-auf-afir-konforme-geraete-um/
+- Neuer Hyundai Entwicklungschef: https://www.electrive.net/2026/12/17/hyundai-macht-porsche-manager-zum-neuen-entwicklungschef-fuer-europa/
+- Ladepreissenkung Leipzig: https://www.electrive.net/2026/12/17/stadtwerke-leipzig-reduzieren-ihre-ladepreise/
+- EnBW Megawatt-Ladepark: https://www.electrive.net/2026/12/17/26-neue-schnellladepunkte-enbw-nimmt-ladepark-in-giengen-in-betrieb/
+- Hyundai Tesla Supercharger: https://www.electrive.net/2026/12/17/hyundai-integriert-tesla-supercharger-in-seinen-ladedienst-in-europa/
+- Voltera Robotaxi-Laden USA: https://www.electrive.com/2026/12/17/voltera-adds-45-mw-of-charging-capacity-with-12-new-us-hubs/
+- Green SM E-Taxis Stockholm: https://www.electrive.com/2026/12/17/green-sm-launches-electric-taxi-service-in-stockholm/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Fri, 18 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-18.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-18.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-18.mp3" type="audio/mpeg" length="4986714" />
+      <itunes:title>electrive kompakt - 18.12.2026: US-Verbot für China-Autos, Twingo im Crashtest und Megawatt-Laden bei EnBW</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>10</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>05:12</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 17.12.2026: Aral Pulse senkt Preise, BMW drosselt Ladeleistung und VW plant China-Technik</title>
       <description>Themen: Aral Pulse Preissenkung, Ionity bei Aldi Süd, Powerdot Finanzierung, BMW iX3 Ladeleistung, AMG GLC 53, VW China-Elektronik, China 100 GWh Batterien, Hamburg E-Auto-Parken, BAFA E-Lastenräder, GM und Hyundai Plattform
