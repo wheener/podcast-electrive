@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:52:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:24:34 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 21.12.2026: Geely übernimmt Volvo-Werke, Gesetzespaket im Bundesrat und DHL-Lkw</title>
+      <description>Themen: Geely übernimmt Volvo-Werke, Bundesrat billigt..., DHL über Herausforderungen bei..., Lyten plant Rechenzentrum in Heide, Dürr und UniverCell erproben..., EMP und Foxconn gründen Joint..., Kim Long Motor eröffnet..., Hubber plant exklusive..., Tata setzt bei Avinya auf...
+
+Quellen (electrive):
+- Geely übernimmt Volvo-Werke: https://www.electrive.net/2026/12/18/geely-kauft-volvo-die-fabrik-in-chengdu-und-die-mehrheit-am-werk-in-gent-ab/
+- Bundesrat billigt Netzanschluss und EmoG: https://www.electrive.net/2026/12/18/bundesrat-netzanschlusspaket-emog/
+- DHL über Herausforderungen bei E-Lkw: https://www.electrive.net/2026/12/19/dhl-elektro-lkw-vortrag/
+- Lyten plant Rechenzentrum in Heide: https://www.electrive.net/2026/12/18/lyten-plant-auf-northvolt-gelaende-zuerst-ein-rechenzentrum/
+- Dürr und UniverCell erproben...: https://www.electrive.net/2026/12/18/duerr-univercell-beschichtet-batterie/
+- EMP und Foxconn gründen Joint Venture: https://www.electrive.net/2026/12/18/emp-auto-gegruendet/
+- Kim Long Motor eröffnet Batteriewerk...: https://www.electrive.net/2026/12/18/kim-long-motor-batteriewerk-byd/
+- Hubber plant exklusive...: https://www.electrive.com/2026/12/18/hubber-plots-30-members-only-ev-charging-hubs-across-london-by-2028/
+- Tata setzt bei Avinya auf China-Plattform: https://www.electrive.com/2026/12/18/tata-motors-turns-to-china-for-new-premium-ev-brand-avinya/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Mon, 21 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-21.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-21.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-21.mp3" type="audio/mpeg" length="4581293" />
+      <itunes:title>electrive kompakt - 21.12.2026: Geely übernimmt Volvo-Werke, Gesetzespaket im Bundesrat und DHL-Lkw</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>11</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:46</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 18.12.2026: US-Verbot für China-Autos, Twingo im Crashtest und Megawatt-Laden bei EnBW</title>
       <description>Themen: US-Verbot China-Autos, NCAP-Test Renault Twingo, Mennekes AFIR Wallboxen, Neuer Hyundai Entwicklungschef, Ladepreissenkung Leipzig, EnBW Megawatt-Ladepark, Hyundai Tesla Supercharger, Voltera Robotaxi-Laden USA, Green SM E-Taxis Stockholm

@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:52:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:29:57 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-21: Geely Takes Volvo Plants, Lyten Eyes Heide, and Kim Long BYD Cells</title>
+      <description>Topics: Geely acquires Volvo plants, GM adds Red E fast chargers, Lyten takes Northvolt site, Kim Long opens BYD battery plant, EMP and Foxconn form Polish JV, Tata turns to China for Avinya, Hubber plans London fleet charging, Equipmake and Hillcrest 800V..., Dürr and UniverCell test dry...
+
+Sources (electrive):
+- Geely acquires Volvo plants: https://www.electrive.com/2026/12/18/geely-acquires-volvos-chengdu-plant-and-majority-stake-in-ghent-factory/
+- GM adds Red E fast chargers: https://www.electrive.com/2026/12/19/gm-adds-around-900-red-e-fast-chargers-to-energy-pass-network/
+- Lyten takes Northvolt site: https://www.electrive.com/2026/12/18/lyten-to-build-data-centre-on-northvolt-site/
+- Kim Long opens BYD battery plant: https://www.electrive.com/2026/12/18/kim-long-motor-opens-battery-plant-with-byd-technology-in-vietnam/
+- EMP and Foxconn form Polish JV: https://www.electrive.com/2026/12/18/emp-and-foxconn-establish-joint-venture-for-polish-ev-plant/
+- Tata turns to China for Avinya: https://www.electrive.com/2026/12/18/tata-motors-turns-to-china-for-new-premium-ev-brand-avinya/
+- Hubber plans London fleet charging: https://www.electrive.com/2026/12/18/hubber-plots-30-members-only-ev-charging-hubs-across-london-by-2028/
+- Equipmake and Hillcrest 800V inverter: https://www.electrive.com/2026/12/19/equipmake-and-hillcrest-target-smaller-batteries-with-new-800v-inverter/
+- Dürr and UniverCell test dry coating: https://www.electrive.net/2026/12/18/duerr-univercell-beschichtet-batterie/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Mon, 21 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-21.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-21.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-21.mp3" type="audio/mpeg" length="3585296" />
+      <itunes:title>electrive compact - 2026-12-21: Geely Takes Volvo Plants, Lyten Eyes Heide, and Kim Long BYD Cells</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>11</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>03:44</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-18: US Senate China Car Ban, EU-India Trade Deal, and Renault Twingo Euro NCAP</title>
       <description>Topics: US Senate China car ban, EU and India trade deal, Renault Twingo Euro NCAP, Renault Douai plant output, Voltera US charging hubs, CATL solid-state patents, Janus Electric truck corridor, EnBW Giengen megawatt park, ACEA EU EV stock
