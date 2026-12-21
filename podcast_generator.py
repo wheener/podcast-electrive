@@ -762,6 +762,16 @@ def clean_solo_script(raw_text: str) -> str:
     while cleaned_lines and cleaned_lines[-1] in all_markers:
         cleaned_lines.pop()
 
+    intro_anchor_re = re.compile(
+        r'^["„]?\s*(?:willkommen bei electrive|welcome to electrive)\b',
+        re.IGNORECASE,
+    )
+    for idx, line in enumerate(cleaned_lines):
+        if idx > 0 and intro_anchor_re.match(line):
+            if idx <= max(10, len(cleaned_lines) // 2):
+                cleaned_lines = cleaned_lines[idx:]
+            break
+
     return "\n".join(cleaned_lines)
 
 
@@ -1029,6 +1039,7 @@ Perform a SURGICAL FACT CHECK - do NOT shorten or add filler paragraphs to chang
 4. Keep pure spoken text without speaker prefixes, without Markdown, without bracketed chime markers, and without repeated "According to electrive.com" phrasing.
 5. Keep the 1-sentence topic overview in the Intro intact and verify that its topics match the stories actually covered in the script.
 6. Keep the short AI-generation disclosure sentence in the Outro intact.
+7. Output ONLY the corrected spoken script itself, starting directly with "Welcome to electrive compact". Do NOT include any preamble, summary of checks, list of edits, or meta-commentary before or after the script.
 """
     else:
         datum = today.strftime("%d.%m.%Y")
@@ -1053,6 +1064,7 @@ Führe eine CHIRURGISCHE FAKTENPRÜFUNG durch - kürze den Text NICHT pauschal e
 4. Behalte reinen Sprechtext ohne Sprechernamen, ohne Markdown, ohne Chime-Marker und ohne wiederholte "Wie electrive.net berichtet"-Phrasen.
 5. Behalte den knappen 1-Satz-Themenüberblick im Intro bei und stelle sicher, dass die genannten Themen exakt zu den tatsächlich behandelten Meldungen im Skript passen.
 6. Behalte den Hinweis im Outro bei, dass der Podcast mit künstlicher Intelligenz erstellt wurde.
+7. Gib AUSSCHLIESSLICH das korrigierte, reine Sprechskript zurück - beginnend direkt mit "Willkommen bei electrive kompakt". Keinerlei Vorwort, keine Zusammenfassung der Prüfungen, keine Änderungsliste und keine Meta-Kommentare vor oder nach dem Skript.
 """
     raw_checked = call_llm(prompt, max_tokens=16384)
     checked = clean_solo_script(raw_checked)
