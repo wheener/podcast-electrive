@@ -1,6 +1,7 @@
 """
 Erzeugt lizenzfreie Audio-Elemente für "electrive kompakt":
-  - jingle.mp3: Intro-/Outro-Jingle (ca. 2,8s, E4-G4-B4-D5)
+  - jingle.mp3: Clean-Tech EV-Startup-Chime / Marimba + Sub-Bass (ca. 3,0s, Aadd9, Stereo)
+    (benötigt lokal numpy + scipy für den Raumhall und die Filterung)
   - section_chime.mp3: Harmonischer Sektions-Übergang vor "Kurz gemeldet." (ca. 0,98s)
   - news_chime.mp3: Sanfter, ausklingender 2-Ton-Trenner zwischen News-Items (ca. 0,72s)
 """
@@ -66,16 +67,157 @@ def _write_wav_from_notes(
 
 
 def synthesize_electrive_jingle_wav(output_wav: Path) -> None:
-    """Warmer, aufsteigender 4-Klang für Intro und Outro (2,8s)."""
+    """Clean-Tech EV-Startup-Chime in Aadd9 (Marimba/Glas + Sub-Bass + mono-sicherer Hall, 3,0s)."""
+    import numpy as np
+    from scipy import signal
+
+    duration = 3.0
+    n_total = int(SAMPLE_RATE * duration)
+    mix = np.zeros((n_total, 2), dtype=np.float64)
+
+    def butter_lowpass(x: np.ndarray, cutoff_hz: float, order: int = 2) -> np.ndarray:
+        wn = min(0.95, max(0.001, cutoff_hz / (0.5 * SAMPLE_RATE)))
+        sos = signal.butter(order, wn, btype="low", output="sos")
+        return signal.sosfilt(sos, x, axis=0)
+
+    def pan_stereo(mono: np.ndarray, pan: float = 0.0) -> np.ndarray:
+        angle = (float(np.clip(pan, -1.0, 1.0)) + 1.0) * (np.pi / 4.0)
+        return np.stack([mono * np.cos(angle), mono * np.sin(angle)], axis=1)
+
+    def comb_filter(x: np.ndarray, delay_samples: int, feedback: float, damp: float = 0.30) -> np.ndarray:
+        y = np.zeros_like(x, dtype=np.float64)
+        buf = np.zeros(delay_samples, dtype=np.float64)
+        idx = 0
+        lp = 0.0
+        one_minus_damp = 1.0 - damp
+        for i in range(len(x)):
+            out = buf[idx]
+            lp = out * one_minus_damp + lp * damp
+            buf[idx] = x[i] + lp * feedback
+            y[i] = out
+            idx = 0 if idx + 1 >= delay_samples else idx + 1
+        return y
+
+    def allpass_filter(x: np.ndarray, delay_samples: int, gain: float = 0.5) -> np.ndarray:
+        b = np.zeros(delay_samples + 1, dtype=np.float64)
+        a = np.zeros(delay_samples + 1, dtype=np.float64)
+        b[0] = -gain
+        b[delay_samples] = 1.0
+        a[0] = 1.0
+        a[delay_samples] = -gain
+        return signal.lfilter(b, a, x)
+
+    def marimba_glass_note(freq: float, vel: float, length_sec: float) -> np.ndarray:
+        n = int(SAMPLE_RATE * length_sec)
+        t = np.arange(n, dtype=np.float64) / SAMPLE_RATE
+        attack = 1.0 - np.exp(-t / 0.0010)
+        body_decay = 0.48 + 0.36 * (440.0 / max(180.0, freq)) ** 0.50
+        mono = (
+            0.78 * attack * np.exp(-t / body_decay) * np.sin(2.0 * np.pi * freq * t)
+            + 0.14 * attack * np.exp(-t / (body_decay * 0.42)) * np.sin(2.0 * np.pi * (2.0 * freq) * t)
+            + 0.16 * attack * np.exp(-t / 0.090) * np.sin(2.0 * np.pi * (4.0 * freq) * t)
+            + 0.08 * attack * np.exp(-t / 0.025) * np.sin(2.0 * np.pi * (2.76 * freq) * t)
+        )
+        return mono * vel
+
+    def sub_pad_note(freq: float, amp: float, length_sec: float) -> np.ndarray:
+        n = int(SAMPLE_RATE * length_sec)
+        t = np.arange(n, dtype=np.float64) / SAMPLE_RATE
+        fade_in = int(SAMPLE_RATE * 0.180)
+        env = np.exp(-t / 1.45)
+        if 0 < fade_in < n:
+            env[:fade_in] *= 0.5 * (1.0 - np.cos(np.pi * np.arange(fade_in) / fade_in))
+        tri = signal.sawtooth(2.0 * np.pi * freq * t, width=0.5)
+        return (0.76 * np.sin(2.0 * np.pi * freq * t) + 0.24 * tri) * env * amp
+
+    def add_stereo(note_stereo: np.ndarray, start_sec: float) -> None:
+        s = int(SAMPLE_RATE * start_sec)
+        e = min(n_total, s + len(note_stereo))
+        if s < n_total:
+            mix[s:e] += note_stereo[: e - s]
+
     notes = [
-        (0.00, 1.35, 329.63, 0.24),  # E4
-        (0.22, 1.55, 392.00, 0.24),  # G4
-        (0.44, 1.80, 493.88, 0.26),  # B4
-        (0.68, 2.10, 587.33, 0.28),  # D5
+        (0.040, 220.00, 0.58, 1.80, -0.10),  # A3
+        (0.040, 329.63, 0.64, 1.85, 0.06),   # E4
+        (0.200, 493.88, 0.68, 1.90, 0.10),   # B4
+        (0.360, 554.37, 0.74, 1.95, -0.06),  # C#5
+        (0.560, 659.25, 0.80, 2.25, 0.08),   # E5
+        (0.560, 880.00, 0.42, 2.25, 0.14),   # A5
     ]
-    _write_wav_from_notes(
-        output_wav, duration=2.8, notes=notes, peak_level=0.65, fade_in_sec=0.04, fade_out_sec=0.45, decay_rate=2.3
+    for start_t, freq, vel, length_t, pan in notes:
+        add_stereo(pan_stereo(marimba_glass_note(freq, vel, length_t), pan), start_t)
+
+    pad_len = duration - 0.50
+    pad_mono = (
+        sub_pad_note(110.00, 0.44, pad_len)    # A2
+        + sub_pad_note(164.81, 0.28, pad_len)  # E3
+        + sub_pad_note(220.00, 0.22, pad_len)  # A3
     )
+    add_stereo(butter_lowpass(pan_stereo(pad_mono, 0.0), 550.0, order=2), 0.50)
+
+    # Mono-sicherer Raumhall (identische Polarität L/R)
+    mono_in = 0.5 * (mix[:, 0] + mix[:, 1])
+    early_l = np.zeros(n_total, dtype=np.float64)
+    early_r = np.zeros(n_total, dtype=np.float64)
+    for ms, gl, gr in [(11.3, 0.28, 0.20), (17.9, 0.18, 0.26), (26.4, 0.20, 0.16), (34.7, 0.14, 0.19)]:
+        d = int(SAMPLE_RATE * ms / 1000.0)
+        if d < n_total:
+            early_l[d:] += mono_in[: n_total - d] * gl
+            early_r[d:] += mono_in[: n_total - d] * gr
+
+    pre_d = int(SAMPLE_RATE * 0.014)
+    tail_in = np.zeros(n_total, dtype=np.float64)
+    if pre_d < n_total:
+        tail_in[pre_d:] = mono_in[: n_total - pre_d]
+
+    rev_l = np.zeros(n_total, dtype=np.float64)
+    rev_r = np.zeros(n_total, dtype=np.float64)
+    for ml, mr in zip([29.7, 37.1, 41.1, 43.7], [31.1, 38.3, 42.3, 45.1]):
+        rev_l += comb_filter(tail_in, int(SAMPLE_RATE * ml / 1000.0), 0.76, damp=0.30)
+        rev_r += comb_filter(tail_in, int(SAMPLE_RATE * mr / 1000.0), 0.76, damp=0.30)
+    rev_l *= 0.25
+    rev_r *= 0.25
+    for ap_ms, g in [(5.0, 0.45), (1.7, 0.38)]:
+        rev_l = allpass_filter(rev_l, int(SAMPLE_RATE * ap_ms / 1000.0), gain=g)
+        rev_r = allpass_filter(rev_r, int(SAMPLE_RATE * (ap_ms + 0.4) / 1000.0), gain=g)
+
+    wet = 0.24
+    wet_sig = butter_lowpass(
+        np.stack([0.45 * early_l + 0.75 * rev_l, 0.45 * early_r + 0.75 * rev_r], axis=1),
+        5200.0,
+        order=2,
+    )
+    stereo = (1.0 - wet * 0.35) * mix + wet * wet_sig
+
+    # Fades & Normalisierung (Peak <= 0,82)
+    fi = int(SAMPLE_RATE * 0.005)
+    fo = int(SAMPLE_RATE * 0.45)
+    win_in = 0.5 * (1.0 - np.cos(np.pi * np.arange(fi) / fi))
+    win_out = 0.5 * (1.0 + np.cos(np.pi * np.arange(fo) / fo))
+    stereo[:fi] *= win_in[:, None]
+    stereo[n_total - fo :] *= win_out[:, None]
+    stereo -= np.mean(stereo, axis=0, keepdims=True)
+    rms = float(np.sqrt(np.mean(stereo ** 2)))
+    if rms > 1e-8:
+        stereo *= 0.155 / rms
+    max_peak = 0.82
+    peak = float(np.max(np.abs(stereo)))
+    if peak > max_peak:
+        drive = 1.35
+        stereo = np.tanh(stereo * drive / max_peak) * (max_peak / np.tanh(drive))
+        new_peak = float(np.max(np.abs(stereo)))
+        if new_peak > max_peak:
+            stereo *= max_peak / new_peak
+    stereo[:fi] *= win_in[:, None]
+    stereo[n_total - fo :] *= win_out[:, None]
+
+    output_wav.parent.mkdir(parents=True, exist_ok=True)
+    pcm = np.clip(stereo * 32767.0, -32767.0, 32767.0).astype("<i2")
+    with wave.open(str(output_wav), "wb") as wf:
+        wf.setnchannels(2)
+        wf.setsampwidth(2)
+        wf.setframerate(SAMPLE_RATE)
+        wf.writeframes(pcm.tobytes())
 
 
 def synthesize_section_chime_wav(output_wav: Path) -> None:
