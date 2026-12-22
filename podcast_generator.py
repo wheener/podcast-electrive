@@ -27,6 +27,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import uuid
 import wave
 import xml.etree.ElementTree as ET
 from calendar import timegm
@@ -1988,7 +1989,9 @@ def rebuild_rss_feed(docs_dir: Path | None = None, lang: str = "de") -> None:
     cover_file = prepare_cover_in_docs(target_docs)
     cover_url = f"{feed_base_url}/{cover_file}"
     itunes_ns = "http://www.itunes.com/dtds/podcast-1.0.dtd"
+    podcast_ns = "https://podcastindex.org/namespace/1.0"
     ET.register_namespace("itunes", itunes_ns)
+    ET.register_namespace("podcast", podcast_ns)
 
     def itag(parent: ET.Element, name: str, text: str | None = None, **attrs: str) -> ET.Element:
         el = ET.SubElement(parent, f"{{{itunes_ns}}}{name}")
@@ -1998,10 +2001,17 @@ def rebuild_rss_feed(docs_dir: Path | None = None, lang: str = "de") -> None:
             el.set(k, v)
         return el
 
+    def compute_podcast_guid(feed_url: str) -> str:
+        """Berechnet die deterministische Podcasting-2.0-GUID (UUIDv5) aus der Feed-URL."""
+        normalized = re.sub(r"^https?://", "", feed_url.strip(), flags=re.IGNORECASE).rstrip("/")
+        ns = uuid.UUID("ead4c236-bf58-58c6-a2c6-a6b28d128cb6")
+        return str(uuid.uuid5(ns, normalized))
+
     root = ET.Element("rss", version="2.0")
     channel = ET.SubElement(root, "channel")
     ET.SubElement(channel, "title").text = podcast_title
     ET.SubElement(channel, "link").text = feed_base_url
+    ET.SubElement(channel, f"{{{podcast_ns}}}guid").text = compute_podcast_guid(f"{feed_base_url}/feed.xml")
     ET.SubElement(channel, "description").text = podcast_desc
     ET.SubElement(channel, "language").text = cfg["lang"]
     ET.SubElement(channel, "lastBuildDate").text = formatdate(usegmt=True)
