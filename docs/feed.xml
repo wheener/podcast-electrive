@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive</link>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:55:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:18:32 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 22.12.2026: Bundesrat will Made in Europe-Regel, Lidl senkt Ladepreise und MAN investiert</title>
+      <description>Themen: Made in Europe-Förderung, Lidl und Kaufland Ladepreise, MAN Tarifvertrag MAN2030+, The Mobility House kauft..., Dänemark erreicht E-Auto-Ziel, Nio 10.000 Standorte, Posco Graphit-Vertrag, BYD Racco in Japan, Renault und Tohmo V2G, VAG Freiburg kauft eCitaro
+
+Quellen (electrive):
+- Made in Europe-Förderung: https://www.electrive.net/2026/12/21/bundesrat-fordert-made-in-europe-regel-fuer-e-auto-foerderung/
+- Lidl und Kaufland Ladepreise: https://www.electrive.net/2026/12/21/kaufland-und-lidl-senken-ladepreise-um-2-cent-kwh/
+- MAN Tarifvertrag MAN2030+: https://www.electrive.net/2026/12/21/man-besiegel-tarifvertrag-investition/
+- The Mobility House kauft Sonnen eServices: https://www.electrive.net/2026/12/21/the-mobility-house-kauft-sonnen-eservices/
+- Dänemark erreicht E-Auto-Ziel: https://www.electrive.net/2026/12/21/daenemark-erreicht-elektroauto-ziel-fuer-2030-drei-jahre-frueher-als-geplant/
+- Nio 10.000 Standorte: https://www.electrive.net/2026/12/21/nios-batteriewechsel-und-ladenetz-erreicht-10-000-standorte/
+- Posco Graphit-Vertrag: https://www.electrive.net/2026/12/21/posco-future-m-schliesst-graphit-vertrag-ueber-rund-295-millionen-euro/
+- BYD Racco in Japan: https://www.electrive.com/2026/12/21/byd-faces-uphill-battle-to-gain-a-foothold-in-japans-kei-car-market/
+- Renault und Tohmo V2G: https://www.electrive.net/2026/12/21/renault-und-tohmo-bringen-bidirektionales-laden-in-mehrfamilienhaeuser/
+- VAG Freiburg kauft eCitaro: https://www.electrive.net/2026/12/21/neue-ecitaro-fuer-freiburg-vag-bestellt-25-e-busse-bei-daimler-buses/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Tue, 22 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-22.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-22.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-22.mp3" type="audio/mpeg" length="3932621" />
+      <itunes:title>electrive kompakt - 22.12.2026: Bundesrat will Made in Europe-Regel, Lidl senkt Ladepreise und MAN investiert</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>12</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:06</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 21.12.2026: Geely übernimmt Volvo-Werke, Gesetzespaket im Bundesrat und DHL-Lkw</title>
       <description>Themen: Geely übernimmt Volvo-Werke, Bundesrat billigt..., DHL über Herausforderungen bei..., Lyten plant Rechenzentrum in Heide, Dürr und UniverCell erproben..., EMP und Foxconn gründen Joint..., Kim Long Motor eröffnet..., Hubber plant exklusive..., Tata setzt bei Avinya auf...

@@ -5,7 +5,7 @@
     <link>https://wheener.github.io/podcast-electrive/en</link>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:55:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:19:34 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,35 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-22: MAN’s €1B Deal, EU Delays 2035 Vote, Denmark Hits EV Goal</title>
+      <description>Topics: MAN €1B Germany investment, EU delays 2035 CO2 vote, Denmark hits 2030 EV target, Nio reaches 10,000 chargers, Posco €295M graphite deal, Renault V2G in France, Kaufland and Lidl cut rates, BYD struggles in Japan, Bundesrat Made in Europe, Hanoi adds 57 e-buses
+
+Sources (electrive):
+- MAN €1B Germany investment: https://www.electrive.com/2026/12/21/man-secures-collective-agreement-for-billion-euro-investments/
+- EU delays 2035 CO2 vote: https://www.electrive.net/2026/12/21/verbrenner-aus-entscheidung-2027/
+- Denmark hits 2030 EV target: https://www.electrive.com/2026/12/21/denmark-reaches-2030-electric-car-target-three-years-early/
+- Nio reaches 10,000 chargers: https://www.electrive.com/2026/12/21/nios-battery-swap-and-charging-network-reaches-10000-locations/
+- Posco €295M graphite deal: https://www.electrive.com/2026/12/21/posco-future-m-signs-graphite-contract-worth-around-e295-million-euros/
+- Renault V2G in France: https://www.electrive.com/2026/12/21/renault-and-tohmo-bring-bidirectional-charging-to-multi-family-homes/
+- Kaufland and Lidl cut rates: https://www.electrive.net/2026/12/21/kaufland-und-lidl-senken-ladepreise-um-2-cent-kwh/
+- BYD struggles in Japan: https://www.electrive.com/2026/12/21/byd-faces-uphill-battle-to-gain-a-foothold-in-japans-kei-car-market/
+- Bundesrat Made in Europe: https://www.electrive.net/2026/12/21/bundesrat-fordert-made-in-europe-regel-fuer-e-auto-foerderung/
+- Hanoi adds 57 e-buses: https://www.electrive.com/2026/12/21/transerco-replaces-diesel-buses-on-six-hanoi-routes-with-57-evs/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Tue, 22 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-22.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-22.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-22.mp3" type="audio/mpeg" length="3626256" />
+      <itunes:title>electrive compact - 2026-12-22: MAN’s €1B Deal, EU Delays 2035 Vote, Denmark Hits EV Goal</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>12</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>03:47</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-21: Geely Takes Volvo Plants, Lyten Eyes Heide, and Kim Long BYD Cells</title>
       <description>Topics: Geely acquires Volvo plants, GM adds Red E fast chargers, Lyten takes Northvolt site, Kim Long opens BYD battery plant, EMP and Foxconn form Polish JV, Tata turns to China for Avinya, Hubber plans London fleet charging, Equipmake and Hillcrest 800V..., Dürr and UniverCell test dry...
