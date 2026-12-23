@@ -1,11 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>electrive kompakt</title>
     <link>https://wheener.github.io/podcast-electrive</link>
+    <podcast:guid>97de2991-93e5-57ac-ac93-f4b2792f417d</podcast:guid>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:18:40 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +17,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 23.12.2026: Keine Brexit-Zölle, BMW i4 endet und E-Auto-Rekord</title>
+      <description>Themen: Keine Brexit-Zölle auf E-Autos, Über 300.000 neue E-Autos, BMW i4 eingestellt, Jaguar I-Pace Akku-Sperre, Renault wartet auf Verkor, Toyota bei Cellcentric genehmigt, Erster MAN eTGL ausgeliefert, Hamburg kauft 280 E-Busse, Ladepark in Neustrelitz, E-Schlepper in Göteborg
+
+Quellen (electrive):
+- Keine Brexit-Zölle auf E-Autos: https://www.electrive.net/2026/12/22/keine-brexit-zoelle-auf-e-autos-eu-und-grossbritannien-melden-einigung/
+- Über 300.000 neue E-Autos: https://www.electrive.net/2026/12/22/acea-verzeichnet-erstmals-ueber-300-000-neue-e-autos-auf-monatsbasis/
+- BMW i4 eingestellt: https://www.electrive.net/2026/12/22/produktion-des-aussendienstler-lieblings-bmw-i4-eingestellt/
+- Jaguar I-Pace Akku-Sperre: https://www.electrive.net/2026/12/22/brandgefahr-jaguar-i-pace-erhaelt-akku-sperre-fuer-laden-ueber-90-prozent/
+- Renault wartet auf Verkor: https://www.electrive.net/2026/12/22/enault-chef-verliert-geduld-verkor/
+- Toyota bei Cellcentric genehmigt: https://www.electrive.net/2026/12/22/eu-kommission-toyota-cellcentric/
+- Erster MAN eTGL ausgeliefert: https://www.electrive.net/2026/12/22/e-lkw-fuer-jordan-man-uebergibt-etgl-an-ersten-kunden-in-deutschland/
+- Hamburg kauft 280 E-Busse: https://www.electrive.net/2026/12/22/hamburg-beschaft-280-elektrobusse/
+- Ladepark in Neustrelitz: https://www.electrive.net/2026/12/22/stadtwerke-neustrelitz-eroeffnen-schnelllladepark-an-der-b96/
+- E-Schlepper in Göteborg: https://www.electrive.net/2026/12/22/e-begleitschlepper-goeteborg/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Wed, 23 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-23.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-23.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-23.mp3" type="audio/mpeg" length="4323830" />
+      <itunes:title>electrive kompakt - 23.12.2026: Keine Brexit-Zölle, BMW i4 endet und E-Auto-Rekord</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>13</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:30</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 22.12.2026: Bundesrat will Made in Europe-Regel, Lidl senkt Ladepreise und MAN investiert</title>
       <description>Themen: Made in Europe-Förderung, Lidl und Kaufland Ladepreise, MAN Tarifvertrag MAN2030+, The Mobility House kauft..., Dänemark erreicht E-Auto-Ziel, Nio 10.000 Standorte, Posco Graphit-Vertrag, BYD Racco in Japan, Renault und Tohmo V2G, VAG Freiburg kauft eCitaro

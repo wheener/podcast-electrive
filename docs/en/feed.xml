@@ -1,11 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>electrive compact</title>
     <link>https://wheener.github.io/podcast-electrive/en</link>
+    <podcast:guid>fa71fd4b-c37a-5835-b566-610935e3a453</podcast:guid>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:21:32 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +17,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-23: EU EV Registrations Hit Record, UK-EU Pause Tariffs &amp; BMW i4 Ends</title>
+      <description>Topics: Record EU EV registrations, UK-EU EV tariff pause, BMW i4 production ends, Renault awaits Verkor batteries, Jaguar I-Pace battery lock, Toyota joins Cellcentric, MAN delivers first eTGL, Hamburg orders 280 e-buses, Gothenburg electric escort tug
+
+Sources (electrive):
+- Record EU EV registrations: https://www.electrive.com/2026/12/22/record-300000-new-electric-cars-registered-last-month/
+- UK-EU EV tariff pause: https://www.electrive.com/2026/12/22/uk-eu-to-pause-new-ev-export-tariffs/
+- BMW i4 production ends: https://www.electrive.com/2026/12/22/bmw-i4-production-ends-as-fleet-favourite-discontinued/
+- Renault awaits Verkor batteries: https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/
+- Jaguar I-Pace battery lock: https://www.electrive.com/2026/12/22/jaguar-i-pace-receives-battery-lock-amid-fire-risk-concerns/
+- Toyota joins Cellcentric: https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/
+- MAN delivers first eTGL: https://www.electrive.com/2026/12/22/man-delivers-etgl-battery-electric-truck-to-first-german-customers/
+- Hamburg orders 280 e-buses: https://www.electrive.com/2026/12/22/hamburg-to-procure-280-additional-battery-electric-buses-by-2030/
+- Gothenburg electric escort tug: https://www.electrive.com/2026/12/22/electric-escort-tug-with-5913-kwh-battery-enters-service-in-gothenburg/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Wed, 23 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-23.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-23.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-23.mp3" type="audio/mpeg" length="4119448" />
+      <itunes:title>electrive compact - 2026-12-23: EU EV Registrations Hit Record, UK-EU Pause Tariffs &amp; BMW i4 Ends</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>13</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:17</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-22: MAN’s €1B Deal, EU Delays 2035 Vote, Denmark Hits EV Goal</title>
       <description>Topics: MAN €1B Germany investment, EU delays 2035 CO2 vote, Denmark hits 2030 EV target, Nio reaches 10,000 chargers, Posco €295M graphite deal, Renault V2G in France, Kaufland and Lidl cut rates, BYD struggles in Japan, Bundesrat Made in Europe, Hanoi adds 57 e-buses
