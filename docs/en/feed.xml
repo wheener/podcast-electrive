@@ -6,7 +6,7 @@
     <podcast:guid>fa71fd4b-c37a-5835-b566-610935e3a453</podcast:guid>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:30:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:19:33 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,34 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-24: Tesla V2L and TAD in Europe, Nio CATL Deal, and UK Charging</title>
+      <description>Topics: Tesla Model Y and 3 V2L, Germany approves Tesla TAD, Nio adopts 46mm CATL cells, Slate starts pickup production, UK adds £6M charging funds, Ulm reaches 74 electric buses, Mobility House buys Sonnen..., Austria allows 24/7 customer..., EV delivery delays threaten...
+
+Sources (electrive):
+- Tesla Model Y and 3 V2L: https://www.electrive.com/2026/12/23/new-tesla-model-y-and-model-3-are-now-v2l-capable/
+- Germany approves Tesla TAD: https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/
+- Nio adopts 46mm CATL cells: https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/
+- Slate starts pickup production: https://www.electrive.com/2026/12/23/slate-begins-production-of-its-affordable-electric-pickup/
+- UK adds £6M charging funds: https://www.electrive.com/2026/12/22/uk-announces-6-million-additional-funding-for-public-ev-charging/
+- Ulm reaches 74 electric buses: https://www.electrive.com/2026/12/22/ulm-and-neu-ulm-start-the-new-year-with-74-electric-buses/
+- Mobility House buys Sonnen eServices: https://www.electrive.com/2026/12/21/the-mobility-house-acquires-sonnen-eservices/
+- Austria allows 24/7 customer charging: https://www.electrive.net/2026/12/23/oesterreich-gruenes-licht-fuer-24-7-nutzung-von-ladesaeulen-auf-kundenparkplaetzen/
+- EV delivery delays threaten subsidies: https://www.electrive.net/2026/12/23/lange-lieferzeiten-bei-guenstigen-e-autos-foerdertopf-bis-dahin-leer/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-24.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-24.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-24.mp3" type="audio/mpeg" length="3987373" />
+      <itunes:title>electrive compact - 2026-12-24: Tesla V2L and TAD in Europe, Nio CATL Deal, and UK Charging</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>14</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:09</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-23: EU EV Registrations Hit Record, UK-EU Pause Tariffs &amp; BMW i4 Ends</title>
       <description>Topics: Record EU EV registrations, UK-EU EV tariff pause, BMW i4 production ends, Renault awaits Verkor batteries, Jaguar I-Pace battery lock, Toyota joins Cellcentric, MAN delivers first eTGL, Hamburg orders 280 e-buses, Gothenburg electric escort tug

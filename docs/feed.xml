@@ -6,7 +6,7 @@
     <podcast:guid>97de2991-93e5-57ac-ac93-f4b2792f417d</podcast:guid>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:30:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:18:16 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 24.12.2026: Tesla TAD, 24/7-Laden in Österreich und Nio-Zellen von CATL</title>
+      <description>Themen: Tesla TAD in Deutschland, 24/7-Laden in Österreich, Lieferzeiten und Fördertopf, Nio nutzt 46er-Zellen, Slate startet E-Pickup-Bau, Transgourmet kauft E-Lkw, Ulm erhält 74 E-Busse, Hamburg stoppt Shuttle ahoi, Sozialklimaplan in Kroatien, Indien plant E-Lkw-Zölle
+
+Quellen (electrive):
+- Tesla TAD in Deutschland: https://www.electrive.net/2026/12/23/tesla-assisted-driving-deutschland/
+- 24/7-Laden in Österreich: https://www.electrive.net/2026/12/23/oesterreich-gruenes-licht-fuer-24-7-nutzung-von-ladesaeulen-auf-kundenparkplaetzen/
+- Lieferzeiten und Fördertopf: https://www.electrive.net/2026/12/23/lange-lieferzeiten-bei-guenstigen-e-autos-foerdertopf-bis-dahin-leer/
+- Nio nutzt 46er-Zellen: https://www.electrive.net/2026/12/23/nio-will-ab-2028-auf-46er-zellen-von-catl-umsteigen/
+- Slate startet E-Pickup-Bau: https://www.electrive.net/2026/12/23/slate-startet-produktion-e-pickup/
+- Transgourmet kauft E-Lkw: https://www.electrive.net/2026/12/22/transgourmet-10-e-lkw-renault-trucks/
+- Ulm erhält 74 E-Busse: https://www.electrive.net/2026/12/22/ulm-und-neu-ulm-startet-74-e-busse/
+- Hamburg stoppt Shuttle ahoi: https://www.electrive.net/2026/12/22/hamburg-autonomes-shuttle-projekt-ein/
+- Sozialklimaplan in Kroatien: https://www.electrive.net/2026/12/21/sozialklimaplan-kroatien-und-niederlande-fuehren-emobility-foerderung-ein/
+- Indien plant E-Lkw-Zölle: https://www.electrive.com/2026/12/23/india-considers-raising-import-duty-on-electric-trucks/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-24.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-24.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-24.mp3" type="audio/mpeg" length="3996986" />
+      <itunes:title>electrive kompakt - 24.12.2026: Tesla TAD, 24/7-Laden in Österreich und Nio-Zellen von CATL</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>14</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:10</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 23.12.2026: Keine Brexit-Zölle, BMW i4 endet und E-Auto-Rekord</title>
       <description>Themen: Keine Brexit-Zölle auf E-Autos, Über 300.000 neue E-Autos, BMW i4 eingestellt, Jaguar I-Pace Akku-Sperre, Renault wartet auf Verkor, Toyota bei Cellcentric genehmigt, Erster MAN eTGL ausgeliefert, Hamburg kauft 280 E-Busse, Ladepark in Neustrelitz, E-Schlepper in Göteborg
