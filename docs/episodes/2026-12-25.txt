@@ -1,0 +1,17 @@
+TITEL: Robotaxis in Berlin, Tesla V2L und Brennstoffzellen-Forschung
+TOP-THEMEN:
+- Robotaxis für Berlin (https://www.electrive.net/2026/12/24/verne-pony-ai-uber-robotaxi-berlin/)
+- Tesla Model 3 und Y V2L (https://www.electrive.net/2026/12/23/neue-tesla-model-y-und-model-3-sind-ab-sofort-v2l-faehig/)
+- Langlebigere Brennstoffzellen (https://www.electrive.net/2026/12/21/realhyfc-forschung-brennstoffzelle/)
+- Bus-Ladesystem in Auckland (https://www.electrive.com/2026/12/23/auckland-depot-upgraded-with-automatic-overhead-charging-system/)
+- Hyundai Wasserstoff-Überlandbus (https://www.electrive.com/2026/12/22/hyundai-launches-new-hydrogen-intercity-bus-in-south-korea/)
+- Großbritannien fördert Schnellladen (https://www.electrive.com/2026/12/22/uk-announces-6-million-additional-funding-for-public-ev-charging/)
+===
+Willkommen bei electrive kompakt, dem E-Mobilitäts-Briefing für heute, den fünfundzwanzigsten Dezember zweitausendsechsundzwanzig, auf Basis der Meldungen von electrive. Heute geht es unter anderem um ein geplantes Robotaxi-Angebot in Berlin, bidirektionales Laden bei Tesla sowie neue Fördermittel für Schnelllader in Großbritannien.
+Der kroatische Robotaxi-Anbieter Verne, der chinesische Spezialist für autonomes Fahren Pony.ai und der Fahrtenvermittler Uber wollen gemeinsam einen Robotaxi-Service in Berlin aufbauen. Erste nichtkommerzielle Testfahrten sind für das Frühjahr zweitausendsiebenundzwanzig geplant. Eine bundesweit gültige Erprobungsgenehmigung für Level vier des Kraftfahrt-Bundesamtes liegt bereits vor.
+Weiter zu Tesla: Der Hersteller führt bei seinen Volumenmodellen in Europa eine bidirektionale Ladefunktion ein. Damit sind neue Model drei und Model Y nun zunächst V2L-fähig. Sie können also externe Geräte mit Strom aus ihrer Antriebsbatterie speisen. Die Funktion wird laut Tesla ab der Software-Version zweitausendsechsundzwanzig Punkt zweiundvierzig Punkt drei und höher für geeignete Fahrzeuge freigeschaltet.
+Nächstes Thema, Brennstoffzellen für den Schwerlastverkehr: Das europäische Forschungsprojekt RealHyFC hat seine Ergebnisse zur Weiterentwicklung dieser Technologie vorgestellt. Im Mittelpunkt stehen die Untersuchung unterschiedlicher Bipolarplatten-Technologien sowie neue Diagnose- und Steuerungsverfahren. Ziel ist es, die Lebensdauer und Zuverlässigkeit von Brennstoffzellenstacks zu verbessern.
+Beim Ladeinfrastruktur-Ausbau für Busse in Neuseeland: Der größte Busbetreiber Australiens und Neuseelands, Kinetic, hat im Zentrum von Auckland ein automatisiertes Oberleitungs-Ladesystem installiert. Damit rüstet das Unternehmen sein Halsey Street City Depot auf. Das neue Portalladesystem kann bis zu achtzehn Elektrobusse gleichzeitig laden.
+Weiter nach Südkorea: Hyundai hat dort seinen dritten Wasserstoffbus mit dem Namen Elec City Fuel Cell auf den Markt gebracht. Nach Angaben des Herstellers handelt es sich bei dem neuen Modell um den ersten Niederflur-Überlandbus des Landes mit Wasserstoff-Elektro-Antrieb.
+Und zum Schluss nach Großbritannien: Die britische Regierung hat weitere sechs Millionen Pfund für den Ausbau der Schnell- und Ultraschnellladeinfrastruktur entlang der wichtigsten Autobahnen in England zugesagt. Die Fördermittel fließen gezielt in die Regionen Yorkshire, East und West Midlands sowie in den Südosten, Südwesten und Nordwesten des Landes.
+Dieser Podcast wurde vollständig mit künstlicher Intelligenz auf Basis öffentlicher Meldungen erstellt. Alle Links zu den Artikeln auf electrive stehen in den Shownotes. Bis zur nächsten Ausgabe.

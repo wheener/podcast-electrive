@@ -6,7 +6,7 @@
     <podcast:guid>97de2991-93e5-57ac-ac93-f4b2792f417d</podcast:guid>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:17:47 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,31 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 25.12.2026: Robotaxis in Berlin, Tesla V2L und Brennstoffzellen-Forschung</title>
+      <description>Themen: Robotaxis für Berlin, Tesla Model 3 und Y V2L, Langlebigere Brennstoffzellen, Bus-Ladesystem in Auckland, Hyundai Wasserstoff-Überlandbus, Großbritannien fördert...
+
+Quellen (electrive):
+- Robotaxis für Berlin: https://www.electrive.net/2026/12/24/verne-pony-ai-uber-robotaxi-berlin/
+- Tesla Model 3 und Y V2L: https://www.electrive.net/2026/12/23/neue-tesla-model-y-und-model-3-sind-ab-sofort-v2l-faehig/
+- Langlebigere Brennstoffzellen: https://www.electrive.net/2026/12/21/realhyfc-forschung-brennstoffzelle/
+- Bus-Ladesystem in Auckland: https://www.electrive.com/2026/12/23/auckland-depot-upgraded-with-automatic-overhead-charging-system/
+- Hyundai Wasserstoff-Überlandbus: https://www.electrive.com/2026/12/22/hyundai-launches-new-hydrogen-intercity-bus-in-south-korea/
+- Großbritannien fördert Schnellladen: https://www.electrive.com/2026/12/22/uk-announces-6-million-additional-funding-for-public-ev-charging/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Fri, 25 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-25.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-25.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-25.mp3" type="audio/mpeg" length="2519501" />
+      <itunes:title>electrive kompakt - 25.12.2026: Robotaxis in Berlin, Tesla V2L und Brennstoffzellen-Forschung</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>15</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>02:37</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 24.12.2026: Tesla TAD, 24/7-Laden in Österreich und Nio-Zellen von CATL</title>
       <description>Themen: Tesla TAD in Deutschland, 24/7-Laden in Österreich, Lieferzeiten und Fördertopf, Nio nutzt 46er-Zellen, Slate startet E-Pickup-Bau, Transgourmet kauft E-Lkw, Ulm erhält 74 E-Busse, Hamburg stoppt Shuttle ahoi, Sozialklimaplan in Kroatien, Indien plant E-Lkw-Zölle
