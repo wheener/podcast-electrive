@@ -6,7 +6,7 @@
     <podcast:guid>fa71fd4b-c37a-5835-b566-610935e3a453</podcast:guid>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:51:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:35:38 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,29 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-28: Solaris Buses for Gdynia, Logistik in XXL Fleet, Depot Charging Strategies</title>
+      <description>Topics: 2026 Year in Review, Solaris Buses for Gdynia, Logistik in XXL E-Trucks, Depot Charging Optimization
+
+Sources (electrive):
+- 2026 Year in Review: https://www.electrive.com/2026/12/27/the-year-in-electric-mobility-rediscover-2026s-most-popular-articles/
+- Solaris Buses for Gdynia: https://www.electrive.com/2026/12/25/solaris-wins-contract-for-20-electric-buses-for-gdynia/
+- Logistik in XXL E-Trucks: https://www.electrive.net/2026/12/27/einfach-mal-machen-logistik-in-xxl-betreibt-schon-54-e-lkw/
+- Depot Charging Optimization: https://www.electrive.net/2026/12/26/betrieb-von-e-lkw-depots/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Mon, 28 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-28.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-28.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-28.mp3" type="audio/mpeg" length="2713852" />
+      <itunes:title>electrive compact - 2026-12-28: Solaris Buses for Gdynia, Logistik in XXL Fleet, Depot Charging Strategies</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>16</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>02:50</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-25: Robotaxis for Berlin, Auckland Bus Gantry, and Indian Truck Tariffs</title>
       <description>Topics: Berlin Robotaxi Plans, Auckland Bus Depot Charging, India Electric Truck Tariffs, Hyundai Hydrogen Intercity Bus, Hamburg Cancels Autonomous Shuttle, Burger Group Electric Drive Shift, 4 Gen Logistics Electric Fleet, RealHyFC Heavy-Duty Research, Transgourmet Adds Renault..., Neustrelitz B96 Fast-Charging Hub

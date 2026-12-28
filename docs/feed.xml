@@ -6,7 +6,7 @@
     <podcast:guid>97de2991-93e5-57ac-ac93-f4b2792f417d</podcast:guid>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:51:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:22:26 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,30 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 28.12.2026: E-Lkw bei Logistik in XXL, Depot-Laden, Solaris in Gdynia &amp; Jahresrückblick</title>
+      <description>Themen: Jahresrückblick 2026, 54 E-Lkw bei Logistik in XXL, Ladeleistung in E-Lkw-Depots, 20 Solaris E-Busse für Gdynia, Beliebteste Artikel 2026 auf...
+
+Quellen (electrive):
+- Jahresrückblick 2026: https://www.electrive.net/2026/12/27/jahresrueckblick-2026-die-meistgelesenen-beitraege/
+- 54 E-Lkw bei Logistik in XXL: https://www.electrive.net/2026/12/27/einfach-mal-machen-logistik-in-xxl-betreibt-schon-54-e-lkw/
+- Ladeleistung in E-Lkw-Depots: https://www.electrive.net/2026/12/26/betrieb-von-e-lkw-depots/
+- 20 Solaris E-Busse für Gdynia: https://www.electrive.net/2026/12/25/20-e-busse-fuer-gdynia-solaris-erhaelt-zuschlag/
+- Beliebteste Artikel 2026 auf Englisch: https://www.electrive.com/2026/12/27/the-year-in-electric-mobility-rediscover-2026s-most-popular-articles/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Mon, 28 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-28.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-28.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-28.mp3" type="audio/mpeg" length="2692118" />
+      <itunes:title>electrive kompakt - 28.12.2026: E-Lkw bei Logistik in XXL, Depot-Laden, Solaris in Gdynia &amp; Jahresrückblick</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>16</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>02:48</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 25.12.2026: Robotaxis in Berlin, Tesla V2L und Brennstoffzellen-Forschung</title>
       <description>Themen: Robotaxis für Berlin, Tesla Model 3 und Y V2L, Langlebigere Brennstoffzellen, Bus-Ladesystem in Auckland, Hyundai Wasserstoff-Überlandbus, Großbritannien fördert...
