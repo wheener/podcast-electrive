@@ -6,7 +6,7 @@
     <podcast:guid>97de2991-93e5-57ac-ac93-f4b2792f417d</podcast:guid>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:57:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:21:50 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,35 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 29.12.2026: ACEA-Rekord, BMW i4-Aus und Verkor-Verzögerung bei Renault</title>
+      <description>Themen: Testfahrt Omoda 4 EV, Produktionsende BMW i4, Hamburg beschafft E-Busse, E-Schlepper in Göteborg, Jaguar I-Pace Drosselung, Verkor-Verzögerung bei Renault, MAN liefert eTGL aus, Toyota-Einstieg bei Cellcentric, ACEA-Neuzulassungsrekord, Zollverschiebung zwischen EU...
+
+Quellen (electrive):
+- Testfahrt Omoda 4 EV: https://www.electrive.net/2026/12/28/testfahrt-im-omoda-4-ev-china-technik-mit-hessischem-feinschliff/
+- Produktionsende BMW i4: https://www.electrive.com/2026/12/22/bmw-i4-production-ends-as-fleet-favourite-discontinued/
+- Hamburg beschafft E-Busse: https://www.electrive.com/2026/12/22/hamburg-to-procure-280-additional-battery-electric-buses-by-2030/
+- E-Schlepper in Göteborg: https://www.electrive.com/2026/12/22/electric-escort-tug-with-5913-kwh-battery-enters-service-in-gothenburg/
+- Jaguar I-Pace Drosselung: https://www.electrive.com/2026/12/22/jaguar-i-pace-receives-battery-lock-amid-fire-risk-concerns/
+- Verkor-Verzögerung bei Renault: https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/
+- MAN liefert eTGL aus: https://www.electrive.com/2026/12/22/man-delivers-etgl-battery-electric-truck-to-first-german-customers/
+- Toyota-Einstieg bei Cellcentric: https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/
+- ACEA-Neuzulassungsrekord: https://www.electrive.com/2026/12/22/record-300000-new-electric-cars-registered-last-month/
+- Zollverschiebung zwischen EU und UK: https://www.electrive.com/2026/12/22/uk-eu-to-pause-new-ev-export-tariffs/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Tue, 29 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-29.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-29.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-29.mp3" type="audio/mpeg" length="5748653" />
+      <itunes:title>electrive kompakt - 29.12.2026: ACEA-Rekord, BMW i4-Aus und Verkor-Verzögerung bei Renault</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>17</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>05:59</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 28.12.2026: E-Lkw bei Logistik in XXL, Depot-Laden, Solaris in Gdynia &amp; Jahresrückblick</title>
       <description>Themen: Jahresrückblick 2026, 54 E-Lkw bei Logistik in XXL, Ladeleistung in E-Lkw-Depots, 20 Solaris E-Busse für Gdynia, Beliebteste Artikel 2026 auf...

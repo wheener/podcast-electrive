@@ -6,7 +6,7 @@
     <podcast:guid>fa71fd4b-c37a-5835-b566-610935e3a453</podcast:guid>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:57:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:27:51 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,33 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-29: European EV Registrations Surge Past 300,000 as BMW i4 Production Ends</title>
+      <description>Topics: Omoda 4 EV drive, BMW i4 end, Electric tugboat, Jaguar I-Pace limit, Hamburg bus fleet, EU EV sales record, Toyota Cellcentric stake, Renault Verkor batteries
+
+Sources (electrive):
+- Omoda 4 EV drive: https://www.electrive.net/2026/12/28/testfahrt-im-omoda-4-ev-china-technik-mit-hessischem-feinschliff/
+- BMW i4 end: https://www.electrive.net/2026/12/22/produktion-des-aussendienstler-lieblings-bmw-i4-eingestellt/
+- Electric tugboat: https://www.electrive.net/2026/12/22/e-begleitschlepper-goeteborg/
+- Jaguar I-Pace limit: https://www.electrive.net/2026/12/22/brandgefahr-jaguar-i-pace-erhaelt-akku-sperre-fuer-laden-ueber-90-prozent/
+- Hamburg bus fleet: https://www.electrive.net/2026/12/22/hamburg-beschaft-280-elektrobusse/
+- EU EV sales record: https://www.electrive.net/2026/12/22/acea-verzeichnet-erstmals-ueber-300-000-neue-e-autos-auf-monatsbasis/
+- Toyota Cellcentric stake: https://www.electrive.net/2026/12/22/eu-kommission-toyota-cellcentric/
+- Renault Verkor batteries: https://www.electrive.net/2026/12/22/enault-chef-verliert-geduld-verkor/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Tue, 29 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-29.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-29.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-29.mp3" type="audio/mpeg" length="4699158" />
+      <itunes:title>electrive compact - 2026-12-29: European EV Registrations Surge Past 300,000 as BMW i4 Production Ends</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>17</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:54</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-28: Solaris Buses for Gdynia, Logistik in XXL Fleet, Depot Charging Strategies</title>
       <description>Topics: 2026 Year in Review, Solaris Buses for Gdynia, Logistik in XXL E-Trucks, Depot Charging Optimization
