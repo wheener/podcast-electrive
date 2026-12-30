@@ -6,7 +6,7 @@
     <podcast:guid>97de2991-93e5-57ac-ac93-f4b2792f417d</podcast:guid>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:22:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:18:57 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,34 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 30.12.2026: VW ID. Up, Alpine A390 Rückruf und Tesla-Assistenzsystem in Deutschland</title>
+      <description>Themen: VW nennt Kleinwagen ID. Up, Fahrverbot für Alpine A390, NRW fördert Bus-Betriebshof, Eranovum nutzt Ampeco, Test der elektrischen Mercedes..., BYD Flash Charging für E-Lkw, Tesla TAD in Deutschland..., Nio nutzt 46-mm-Zellen von CATL, Slate startet Pickup-Produktion
+
+Quellen (electrive):
+- VW nennt Kleinwagen ID. Up: https://www.electrive.net/2026/12/29/volkswagen-bestaetigt-namen-elektrischer-kleinwagen-kommt-als-id-up/
+- Fahrverbot für Alpine A390: https://www.electrive.net/2026/12/29/alpine-a390-rueckruf-hersteller-erteilt-fahrverbot-fuer-das-e-suv/
+- NRW fördert Bus-Betriebshof: https://www.electrive.net/2026/12/29/nrw-foerdert-e-bus-betriebshof-new/
+- Eranovum nutzt Ampeco: https://www.electrive.net/2026/12/29/eranovum-nutzt-nun-ampeco-zentrale-steuerung-von-ladepunkten-in-drei-laendern/
+- Test der elektrischen Mercedes C-Klasse: https://www.electrive.com/2026/12/29/electric-mercedes-c-class-review-510-kilometre-range-in-winter/
+- BYD Flash Charging für E-Lkw: https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/
+- Tesla TAD in Deutschland zugelassen: https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/
+- Nio nutzt 46-mm-Zellen von CATL: https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/
+- Slate startet Pickup-Produktion: https://www.electrive.com/2026/12/23/slate-begins-production-of-its-affordable-electric-pickup/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Wed, 30 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2026-12-30.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2026-12-30.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2026-12-30.mp3" type="audio/mpeg" length="4047559" />
+      <itunes:title>electrive kompakt - 30.12.2026: VW ID. Up, Alpine A390 Rückruf und Tesla-Assistenzsystem in Deutschland</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>18</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:13</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 29.12.2026: ACEA-Rekord, BMW i4-Aus und Verkor-Verzögerung bei Renault</title>
       <description>Themen: Testfahrt Omoda 4 EV, Produktionsende BMW i4, Hamburg beschafft E-Busse, E-Schlepper in Göteborg, Jaguar I-Pace Drosselung, Verkor-Verzögerung bei Renault, MAN liefert eTGL aus, Toyota-Einstieg bei Cellcentric, ACEA-Neuzulassungsrekord, Zollverschiebung zwischen EU...

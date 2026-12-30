@@ -6,7 +6,7 @@
     <podcast:guid>fa71fd4b-c37a-5835-b566-610935e3a453</podcast:guid>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:22:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:22:37 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,35 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-30: VW ID. Up, EU-UK Tariff Deal, Alpine Recall, and BYD Flash Charging</title>
+      <description>Topics: VW ID. Up confirmed, EU-UK Brexit tariff deal, Alpine A390 driving ban, Electric Mercedes C-Class review, Tesla Model 3 and Y V2L, Nio switches to CATL 46-cells, BYD Flash Charging truck, Canada $1B bus funding, Eranovum adopts Ampeco platform, Slate starts pickup production
+
+Sources (electrive):
+- VW ID. Up confirmed: https://www.electrive.com/2026/12/29/id-up-vw-confirms-name-of-latest-compact-ev/
+- EU-UK Brexit tariff deal: https://www.electrive.net/2026/12/22/keine-brexit-zoelle-auf-e-autos-eu-und-grossbritannien-melden-einigung/
+- Alpine A390 driving ban: https://www.electrive.com/2026/12/29/alpine-a390-recall-manufacturer-issues-immediate-driving-ban-for-esuv/
+- Electric Mercedes C-Class review: https://www.electrive.com/2026/12/29/electric-mercedes-c-class-review-510-kilometre-range-in-winter/
+- Tesla Model 3 and Y V2L: https://www.electrive.net/2026/12/23/neue-tesla-model-y-und-model-3-sind-ab-sofort-v2l-faehig/
+- Nio switches to CATL 46-cells: https://www.electrive.net/2026/12/23/nio-will-ab-2028-auf-46er-zellen-von-catl-umsteigen/
+- BYD Flash Charging truck: https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/
+- Canada $1B bus funding: https://www.electrive.com/2026/12/29/canada-launches-1-billion-funding-round-for-zero-emission-public-transport/
+- Eranovum adopts Ampeco platform: https://www.electrive.com/2026/12/29/eranovum-adopts-ampeco-charging-point-management-in-three-countries/
+- Slate starts pickup production: https://www.electrive.net/2026/12/23/slate-startet-produktion-e-pickup/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Wed, 30 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-30.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-30.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-30.mp3" type="audio/mpeg" length="3924261" />
+      <itunes:title>electrive compact - 2026-12-30: VW ID. Up, EU-UK Tariff Deal, Alpine Recall, and BYD Flash Charging</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>18</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>04:05</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-29: European EV Registrations Surge Past 300,000 as BMW i4 Production Ends</title>
       <description>Topics: Omoda 4 EV drive, BMW i4 end, Electric tugboat, Jaguar I-Pace limit, Hamburg bus fleet, EU EV sales record, Toyota Cellcentric stake, Renault Verkor batteries
