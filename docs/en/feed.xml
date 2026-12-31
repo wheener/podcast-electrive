@@ -6,7 +6,7 @@
     <podcast:guid>fa71fd4b-c37a-5835-b566-610935e3a453</podcast:guid>
     <description>Weekday e-mobility news briefing based on current reporting from electrive - concise and paced by story substance. All original articles are linked in the show notes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:58:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:24:30 GMT</lastBuildDate>
     <itunes:author>electrive compact (AI Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,31 @@
       <title>electrive compact</title>
       <link>https://wheener.github.io/podcast-electrive/en</link>
     </image>
+    <item>
+      <title>electrive compact - 2026-12-31: China NEV Subsidies, Tesla TAD in Germany, and 74 eCitaros for Ulm</title>
+      <description>Topics: Citroen Saxo Electric 30th..., China NEV subsidies 2027, Zwickau electric bus charging park, NRW 50M euro bus depot, Tesla TAD approved in Germany, 74 eCitaros for Ulm and Neu-Ulm
+
+Sources (electrive):
+- Citroen Saxo Electric 30th birthday: https://www.electrive.com/2026/12/29/citroen-saxo-electric-celebrates-its-30th-birthday/
+- China NEV subsidies 2027: https://www.electrive.net/2026/12/30/nev-foerderung-in-china-auch-ohne-altautoabgabe-wieder-moeglich/
+- Zwickau electric bus charging park: https://www.electrive.net/2026/12/30/zwickau-eroeffnet-elektrobus-ladepark/
+- NRW 50M euro bus depot: https://www.electrive.net/2026/12/29/nrw-foerdert-e-bus-betriebshof-new/
+- Tesla TAD approved in Germany: https://www.electrive.net/2026/12/23/tesla-assisted-driving-deutschland/
+- 74 eCitaros for Ulm and Neu-Ulm: https://www.electrive.net/2026/12/22/ulm-und-neu-ulm-startet-74-e-busse/
+
+Note: AI-generated briefing based on public RSS reports from electrive.</description>
+      <pubDate>Thu, 31 Dec 2026 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/en/episodes/2026-12-31.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/en/episodes/2026-12-31.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/en/episodes/2026-12-31.mp3" type="audio/mpeg" length="2334345" />
+      <itunes:title>electrive compact - 2026-12-31: China NEV Subsidies, Tesla TAD in Germany, and 74 eCitaros for Ulm</itunes:title>
+      <itunes:author>electrive compact (AI Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>19</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/en/cover_b06d9bcd.jpg" />
+      <itunes:duration>02:26</itunes:duration>
+    </item>
     <item>
       <title>electrive compact - 2026-12-30: VW ID. Up, EU-UK Tariff Deal, Alpine Recall, and BYD Flash Charging</title>
       <description>Topics: VW ID. Up confirmed, EU-UK Brexit tariff deal, Alpine A390 driving ban, Electric Mercedes C-Class review, Tesla Model 3 and Y V2L, Nio switches to CATL 46-cells, BYD Flash Charging truck, Canada $1B bus funding, Eranovum adopts Ampeco platform, Slate starts pickup production
