@@ -6,7 +6,7 @@
     <podcast:guid>97de2991-93e5-57ac-ac93-f4b2792f417d</podcast:guid>
     <description>Werktägliches E-Mobilitäts-Briefing auf Basis aktueller Meldungen von electrive - kompakt und nach Informationsgehalt gewichtet. Alle Originalartikel sind in den Shownotes verlinkt.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:19:40 GMT</lastBuildDate>
     <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,26 @@
       <title>electrive kompakt</title>
       <link>https://wheener.github.io/podcast-electrive</link>
     </image>
+    <item>
+      <title>electrive kompakt - 01.01.2027: Jetta M6 im ersten Fahrbericht: Elektro-Limousine für China</title>
+      <description>Themen: Jetta M6 Testfahrt
+
+Quellen (electrive):
+- Jetta M6 Testfahrt: https://www.electrive.net/2026/12/31/erste-testfahrt-mit-dem-jetta-m6-sehr-viel-auto-fuer-sehr-wenig-geld/
+
+Hinweis: Automatisch generierte Zusammenfassung auf Basis öffentlicher RSS-Meldungen von electrive.</description>
+      <pubDate>Fri, 01 Jan 2027 05:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://wheener.github.io/podcast-electrive/episodes/2027-01-01.mp3</guid>
+      <link>https://wheener.github.io/podcast-electrive/episodes/2027-01-01.mp3</link>
+      <enclosure url="https://op3.dev/e/wheener.github.io/podcast-electrive/episodes/2027-01-01.mp3" type="audio/mpeg" length="1075870" />
+      <itunes:title>electrive kompakt - 01.01.2027: Jetta M6 im ersten Fahrbericht: Elektro-Limousine für China</itunes:title>
+      <itunes:author>electrive kompakt (KI-Briefing)</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>20</itunes:episode>
+      <itunes:image href="https://wheener.github.io/podcast-electrive/cover_b06d9bcd.jpg" />
+      <itunes:duration>01:07</itunes:duration>
+    </item>
     <item>
       <title>electrive kompakt - 31.12.2026: China-Förderung 2027, Tesla V2L und 74 E-Busse für Ulm</title>
       <description>Themen: NEV-Förderung in China, E-Bus-Ladepark in Zwickau, 30 Jahre Citroën Saxo Electric, Kanada fördert E-Busse, Tesla Model 3 und Y mit V2L, 74 E-Busse für Ulm, Transformation der Burger Group
